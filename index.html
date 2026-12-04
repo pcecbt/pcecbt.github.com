@@ -1,0 +1,2740 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>pcecbt - Offline Computer-Based Testing Platform</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Animated Multicolor Gradient & Glow on Hover */
+    @keyframes rainbowShift {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    .multicolor-download-btn {
+      position: relative;
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: #ffffff;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .multicolor-download-btn::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        90deg,
+        #ef4444,
+        #f97316,
+        #eab308,
+        #22c55e,
+        #06b6d4,
+        #3b82f6,
+        #8b5cf6,
+        #ec4899,
+        #ef4444
+      );
+      background-size: 300% 300%;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: -1;
+      animation: rainbowShift 3.5s ease infinite;
+    }
+
+    .multicolor-download-btn:hover,
+    .multicolor-download-btn:focus-visible {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow:
+        0 12px 28px -4px rgba(59, 130, 246, 0.45),
+        0 0 22px rgba(236, 72, 153, 0.45),
+        0 0 36px rgba(34, 197, 94, 0.35);
+    }
+
+    .multicolor-download-btn:hover::before,
+    .multicolor-download-btn:focus-visible::before {
+      opacity: 1;
+    }
+
+    .multicolor-download-btn:active {
+      transform: translateY(0) scale(0.99);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-xl bg-blue-900 text-white flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:bg-blue-700 transition">
+          P
+        </div>
+        <span class="text-xl font-extrabold tracking-tight text-slate-900 lowercase">pcecbt</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#features" class="hover:text-blue-700 transition">Features</a>
+        <a href="#how-it-works" class="hover:text-blue-700 transition">How It Works</a>
+        <a href="#package-details" class="hover:text-blue-700 transition">Included Exam</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button
+          type="button"
+          data-download-trigger="true"
+          class="multicolor-download-btn px-4 py-2.5 rounded-xl text-sm font-semibold shadow-sm flex items-center gap-2 cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+          </svg>
+          <span>Download CBT</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-14 pb-20 sm:pt-20 sm:pb-28 bg-gradient-to-b from-blue-50/70 via-white to-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/80 border border-blue-200 text-blue-900 text-xs font-semibold mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        100% Offline • Zero Internet Required • Single-File Portable App
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 max-w-4xl mx-auto leading-tight">
+        Fast, Reliable Offline Computer-Based Testing with
+        <span class="text-blue-700">pcecbt</span>
+      </h1>
+
+      <p class="mt-6 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+        Run full-featured school examinations and practice tests anywhere—even without Wi-Fi or mobile data. Download the complete standalone CBT application file and open it directly in any browser on mobile phones, tablets, or desktop computers.
+      </p>
+
+      <!-- Primary CTA Download Area -->
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button
+          type="button"
+          id="primaryDownloadBtn"
+          data-download-trigger="true"
+          class="multicolor-download-btn w-full sm:w-auto px-8 py-4 rounded-2xl text-base sm:text-lg font-bold shadow-lg flex items-center justify-center gap-3 cursor-pointer"
+        >
+          <svg class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+          </svg>
+          <span>Download Offline CBT File (.html)</span>
+        </button>
+
+        <a
+          href="#features"
+          class="w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-semibold text-slate-700 bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition shadow-sm"
+        >
+          Explore Capabilities
+        </a>
+      </div>
+
+      <!-- Download Feedback Banner -->
+      <div id="downloadToast" class="hidden mt-5 max-w-xl mx-auto px-4 py-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium shadow-sm">
+        Downloading <strong>pce_cbt_first_term_examination_gsm_repair.html</strong>... Open the downloaded file in Chrome, Safari, or Edge to begin testing offline!
+      </div>
+
+      <p class="mt-4 text-xs text-slate-500">
+        File: <code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-700 font-mono">pce_cbt_first_term_examination_gsm_repair.html</code> • Ready to share via WhatsApp, Xender, or Bluetooth
+      </p>
+
+      <!-- App Preview Mockup Card -->
+      <div class="mt-14 max-w-4xl mx-auto bg-white rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden text-left">
+        <div class="bg-blue-950 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-base font-bold">PCE-CBT</div>
+            <div class="text-xs text-blue-200">First Term Examination - GSM REPAIR (60 Questions Ready)</div>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-3 py-1 rounded-full bg-white text-blue-950 text-xs font-bold">Calculator</span>
+            <span class="px-3 py-1 rounded-full bg-blue-900 border border-blue-400 text-xs font-bold">30:00</span>
+          </div>
+        </div>
+        <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 bg-slate-50/60">
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+            <div class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-1">Student Portal</div>
+            <div class="font-bold text-slate-900">Quick Registration</div>
+            <p class="text-xs text-slate-600 mt-1">Students enter Name, School, Class, and select timed or untimed practice mode.</p>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+            <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">Exam Engine</div>
+            <div class="font-bold text-slate-900">60-Question Palette</div>
+            <p class="text-xs text-slate-600 mt-1">Instant jump grid, auto-submit on timeout, and scientific degree calculator.</p>
+          </div>
+          <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+            <div class="text-xs font-bold uppercase tracking-wider text-purple-700 mb-1">Teacher Admin</div>
+            <div class="font-bold text-slate-900">Built-In Question Builder</div>
+            <p class="text-xs text-slate-600 mt-1">Paste raw questions &amp; answers to generate new shareable offline exam files.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Features Grid -->
+  <section id="features" class="py-20 bg-white border-t border-slate-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Everything Needed for Seamless Offline Exams</h2>
+        <p class="mt-3 text-slate-600 text-base">
+          Engineered specifically for schools, training centers, and students to conduct assessments without network interruptions.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Feature 1 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 transition">
+          <div class="w-11 h-11 rounded-xl bg-blue-600 text-white flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636a9 9 0 010 12.728m0 0l-2.829-2.829m2.829 2.829L21 21M15.536 8.464a5 5 0 010 7.072m0 0l-2.829-2.829m-4.243 2.829a4.978 4.978 0 01-1.414-2.83m-1.414 5.658a9 9 0 01-2.167-9.238m7.824 2.167a1 1 0 111.414 1.414m-1.414-1.414L3 3" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">100% Offline Operation</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Zero server dependencies or internet data required. Once downloaded, the HTML application runs locally on any device forever.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 transition">
+          <div class="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Built-In Scientific Calculator</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Includes an integrated Math &amp; Physics calculator (sin, cos, tan, sqrt, log, ln, powers, and physical constants like g and c).
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 transition">
+          <div class="w-11 h-11 rounded-xl bg-indigo-600 text-white flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Instant Grading &amp; Corrections</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Automatic score calculation, percentage grading (A1–F9), and question-by-question answer review immediately after submission.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 transition">
+          <div class="w-11 h-11 rounded-xl bg-purple-600 text-white flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Admin Question Builder</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Password-protected teacher setup allows pasting raw questions and answer keys to export customized shareable CBT HTML files.
+          </p>
+        </div>
+
+        <!-- Feature 5 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 transition">
+          <div class="w-11 h-11 rounded-xl bg-amber-600 text-white flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Score History &amp; Result Sharing</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Saves local student exam records automatically and lets students share formatted result summaries via WhatsApp or clipboard.
+          </p>
+        </div>
+
+        <!-- Feature 6 -->
+        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200/80 hover:border-blue-300 transition">
+          <div class="w-11 h-11 rounded-xl bg-cyan-600 text-white flex items-center justify-center mb-4 shadow-sm">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Mobile &amp; Desktop Compatible</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+            Touch-optimized interface designed for Android, iOS, Windows, and macOS browsers—easily distributed via Xender or Bluetooth.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works & Included Package -->
+  <section id="how-it-works" class="py-20 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold text-slate-900">How to Use pcecbt Offline</h2>
+          <p class="mt-3 text-slate-600">
+            Get started in three simple steps without installing heavy software or configuring servers.
+          </p>
+
+          <div class="mt-8 space-y-6">
+            <div class="flex gap-4">
+              <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center shrink-0">1</div>
+              <div>
+                <h4 class="font-bold text-slate-900">Download the Standalone HTML File</h4>
+                <p class="text-sm text-slate-600 mt-1">Click any download button on this page to save <code class="text-xs bg-slate-200/80 px-1.5 py-0.5 rounded">pce_cbt_first_term_examination_gsm_repair.html</code> to your device.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center shrink-0">2</div>
+              <div>
+                <h4 class="font-bold text-slate-900">Open in Any Browser or Share Offline</h4>
+                <p class="text-sm text-slate-600 mt-1">Tap the file in your Downloads folder to launch in Chrome, Safari, or Edge—or send it directly to students via WhatsApp, Xender, or Bluetooth.</p>
+              </div>
+            </div>
+
+            <div class="flex gap-4">
+              <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center shrink-0">3</div>
+              <div>
+                <h4 class="font-bold text-slate-900">Take Exams or Customize Questions</h4>
+                <p class="text-sm text-slate-600 mt-1">Students can start testing immediately, while teachers can unlock Admin Setup to load custom subjects and export new exam files.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Details Card -->
+        <div id="package-details" class="bg-white rounded-3xl p-8 border border-slate-200 shadow-lg">
+          <div class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-800 text-xs font-bold mb-3">
+            Ready-to-Run CBT Package
+          </div>
+          <h3 class="text-2xl font-extrabold text-slate-900">First Term Examination - GSM REPAIR</h3>
+          <p class="mt-2 text-sm text-slate-600">
+            Pre-loaded with 60 multiple-choice questions covering computer input/output devices, peripherals, internal hardware components, and system architecture.
+          </p>
+
+          <ul class="mt-6 space-y-3 text-sm text-slate-700">
+            <li class="flex items-center gap-2.5">
+              <span class="text-emerald-600 font-bold">✓</span>
+              <span><strong>60 Complete Questions</strong> with verified answer key</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-emerald-600 font-bold">✓</span>
+              <span><strong>Selectable Timers:</strong> 20, 25, 30, 40 mins or Untimed Practice</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-emerald-600 font-bold">✓</span>
+              <span><strong>Question Shuffle Option</strong> &amp; instant answer review</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <span class="text-emerald-600 font-bold">✓</span>
+              <span><strong>Self-Contained Single File</strong> (No external scripts needed)</span>
+            </li>
+          </ul>
+
+          <div class="mt-8">
+            <button
+              type="button"
+              data-download-trigger="true"
+              class="multicolor-download-btn w-full py-4 px-6 rounded-2xl text-base font-bold shadow-md flex items-center justify-center gap-2.5 cursor-pointer"
+            >
+              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+              </svg>
+              <span>Download pce_cbt_first_term_examination_gsm_repair.html</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-10 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center font-extrabold">P</div>
+        <span class="font-bold text-white text-base lowercase">pcecbt</span>
+        <span class="text-slate-500">|</span>
+        <span class="text-slate-400">Offline Computer-Based Testing Platform</span>
+      </div>
+      <div class="text-slate-400 text-xs text-center sm:text-right">
+        Support: WhatsApp <strong class="text-slate-200">09044186277</strong> • Email <strong class="text-slate-200">bazewilson2@gmail.com</strong>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Exact Embedded Offline CBT HTML Source (Stored safely inside non-executed template tag) -->
+  <template id="embeddedCbtSource"><!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCE_CBT.com</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: rgba(37, 99, 235, 0.2);
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f1f5f9;
+      color: #0f172a;
+      line-height: 1.5;
+      padding: 12px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+    }
+    .header {
+      background: #1e3a8a;
+      color: #ffffff;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .header h1 {
+      font-size: 1.25rem;
+      font-weight: bold;
+    }
+    .header p {
+      font-size: 0.85rem;
+      color: #dbeafe;
+    }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .timer-badge {
+      background: #172554;
+      border: 1px solid #60a5fa;
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    .calc-toggle-btn {
+      background: #ffffff;
+      color: #1e3a8a;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 0.85rem;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .section {
+      padding: 20px;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+    .checkbox-row input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      cursor: pointer;
+    }
+    .checkbox-row label {
+      margin-bottom: 0;
+      cursor: pointer;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+      color: #1e293b;
+    }
+    input[type="text"],
+    input[type="number"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 1rem;
+      background: #f8fafc;
+      font-family: inherit;
+    }
+    textarea {
+      min-height: 180px;
+      font-family: monospace;
+      font-size: 0.85rem;
+    }
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #2563eb;
+      background: #ffffff;
+    }
+    .error-msg {
+      background: #fee2e2;
+      color: #991b1b;
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.98rem;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+      touch-action: manipulation;
+      user-select: none;
+    }
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: #2563eb;
+      color: #ffffff;
+      width: 100%;
+    }
+    .btn-primary:active {
+      background: #1d4ed8;
+    }
+    .btn-secondary {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .btn-success {
+      background: #16a34a;
+      color: #ffffff;
+    }
+    .btn-danger {
+      background: #dc2626;
+      color: #ffffff;
+    }
+    .btn-outline {
+      background: #ffffff;
+      color: #1e3a8a;
+      border: 1px solid #93c5fd;
+    }
+    .action-row {
+      margin-top: 12px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .action-row .btn {
+      flex: 1;
+      min-width: 140px;
+      font-size: 0.9rem;
+      padding: 11px 12px;
+    }
+    .teacher-panel {
+      margin-top: 22px;
+      padding: 16px;
+      background: #f8fafc;
+      border: 2px dashed #94a3b8;
+      border-radius: 10px;
+    }
+    .teacher-panel h3 {
+      font-size: 1rem;
+      color: #1e3a8a;
+      margin-bottom: 10px;
+    }
+    .admin-contact-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 14px;
+      font-size: 0.86rem;
+      color: #0f172a;
+    }
+    .sub-box {
+      margin-top: 14px;
+      margin-bottom: 16px;
+      padding: 12px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+    }
+    .teacher-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .teacher-btns .btn {
+      flex: 1;
+      min-width: 145px;
+      font-size: 0.9rem;
+      padding: 11px 12px;
+    }
+    .student-bar {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      font-size: 0.88rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .calc-box {
+      background: #0f172a;
+      color: #f8fafc;
+      border: 2px solid #334155;
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .calc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: #93c5fd;
+    }
+    .calc-screen {
+      width: 100%;
+      background: #1e293b;
+      color: #ffffff;
+      border: 1px solid #475569;
+      border-radius: 6px;
+      padding: 10px;
+      font-family: monospace;
+      font-size: 1.05rem;
+      text-align: right;
+      margin-bottom: 6px;
+    }
+    .calc-result {
+      font-family: monospace;
+      font-size: 0.92rem;
+      color: #4ade80;
+      text-align: right;
+      margin-bottom: 10px;
+      min-height: 20px;
+    }
+    .calc-constants {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .calc-const-btn {
+      background: #1e3a8a;
+      color: #dbeafe;
+      border: 1px solid #3b82f6;
+      border-radius: 5px;
+      padding: 6px 8px;
+      font-size: 0.78rem;
+      font-weight: bold;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+    .calc-btn {
+      padding: 11px 4px;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      cursor: pointer;
+      background: #334155;
+      color: #ffffff;
+      touch-action: manipulation;
+    }
+    .calc-btn:active {
+      opacity: 0.8;
+    }
+    .calc-btn.op {
+      background: #2563eb;
+    }
+    .calc-btn.fn {
+      background: #1e293b;
+      border: 1px solid #475569;
+      color: #bae6fd;
+    }
+    .calc-btn.clr {
+      background: #dc2626;
+    }
+    .calc-btn.eq {
+      background: #16a34a;
+    }
+    .topic-tag {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1e40af;
+      font-size: 0.78rem;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .question-text {
+      font-size: 1.08rem;
+      font-weight: bold;
+      margin-bottom: 16px;
+      color: #0f172a;
+    }
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      padding: 14px;
+      border: 2px solid #cbd5e1;
+      border-radius: 8px;
+      background: #ffffff;
+      font-size: 0.96rem;
+      color: #0f172a;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .option-btn.selected {
+      border-color: #2563eb;
+      background: #eff6ff;
+      font-weight: bold;
+    }
+    .nav-controls {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-controls .btn {
+      flex: 1;
+      min-width: 100px;
+    }
+    .palette-title {
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: #475569;
+      margin-bottom: 8px;
+    }
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+    }
+    @media (min-width: 540px) {
+      .palette-grid {
+        grid-template-columns: repeat(10, 1fr);
+      }
+    }
+    .palette-item {
+      padding: 9px 0;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #f8fafc;
+      font-size: 0.84rem;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+      touch-action: manipulation;
+    }
+    .palette-item.answered {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
+    }
+    .palette-item.current {
+      outline: 2px solid #0f172a;
+    }
+    .score-card {
+      text-align: center;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .score-big {
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: #1e3a8a;
+      margin: 6px 0;
+    }
+    .share-box {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .share-box .btn {
+      flex: 1;
+      min-width: 140px;
+    }
+    .review-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+    .review-correct {
+      border-left: 5px solid #16a34a;
+      background: #f0fdf4;
+    }
+    .review-wrong {
+      border-left: 5px solid #dc2626;
+      background: #fef2f2;
+    }
+    .history-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      background: #f8fafc;
+      font-size: 0.9rem;
+    }
+    .history-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-weight: bold;
+      color: #1e3a8a;
+    }
+    .history-empty {
+      text-align: center;
+      padding: 24px;
+      color: #64748b;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- HEADER -->
+    <div class="header">
+      <div>
+        <h1 id="mainSchoolHeading">PCE-CBT</h1>
+        <p id="examSubtitle">First Term Examination -GSM REPAIR</p>
+        <p><small><i><q>Have Faith In God</q></i> and Think Big!</small></p>
+      </div>
+      <div class="header-right">
+        <button type="button" id="toggleCalcBtn" class="calc-toggle-btn hidden">Calculator</button>
+        <div id="timerDisplay" class="timer-badge hidden">30:00</div>
+      </div>
+    </div>
+
+    <!-- 1. LOGIN / REGISTRATION SCREEN -->
+    <div id="loginScreen" class="section">
+      <div id="loginError" class="error-msg hidden"></div>
+
+      <div class="form-group">
+        <label for="studentName">Student Full Name</label>
+        <input type="text" id="studentName" placeholder="Enter student full name (e.g. Wilson Baze)">
+      </div>
+
+      <div class="form-group">
+        <label for="schoolName">School Name</label>
+        <input type="text" id="schoolName" placeholder="Enter school name (e.g. GHSchool Igode)">
+      </div>
+
+      <div class="form-group">
+        <label for="studentClass">Class / Level</label>
+        <input type="text" id="studentClass" placeholder="Enter class (e.g. SSS1 / JSS3)">
+      </div>
+
+      <div class="form-group">
+        <label for="examDuration">Exam Duration</label>
+        <select id="examDuration">
+          <option value="20">20 Minutes</option>
+          <option value="25">25 Minutes</option>
+          <option value="30" selected="">30 Minutes (Standard)</option>
+          <option value="40">40 Minutes</option>
+          <option value="0">Untimed (Practice Mode)</option>
+        </select>
+      </div>
+
+      <button type="button" id="startBtn" class="btn btn-primary">Start Examination</button>
+
+      <div class="action-row">
+        <button type="button" id="historyBtn" class="btn btn-outline">Score History</button>
+        <button type="button" id="shareAppBtn" class="btn btn-outline">Share CBT File</button>
+        <button type="button" id="toggleTeacherBtn" class="btn btn-secondary">Admin Setup</button>
+      </div>
+      <p id="shareStatus" style="font-size: 0.82rem; color: #16a34a; margin-top: 6px; font-weight: bold; text-align: center;"></p>
+
+      <!-- IN-PAGE ADMIN PASSWORD BOX -->
+      <div id="adminAuthBox" class="teacher-panel hidden" style="margin-top: 12px;">
+        <h3>Enter Admin Password</h3>
+        <div class="form-group">
+          <label for="adminPassInput">Password</label>
+          <input type="password" id="adminPassInput" placeholder="Enter admin password (default: 945766)">
+        </div>
+        <div class="teacher-btns">
+          <button type="button" id="confirmAdminPassBtn" class="btn btn-primary">Unlock Admin Setup</button>
+          <button type="button" id="cancelAdminPassBtn" class="btn btn-secondary">Cancel</button>
+        </div>
+      </div>
+
+      <!-- ADMIN / TEACHER SETUP PANEL -->
+      <div id="teacherPanel" class="teacher-panel hidden">
+        <h3>Admin Setup: School Name, Timer, Shuffle &amp; Question Builder</h3>
+
+        <div class="admin-contact-box">
+          <strong>Contact Details:</strong><br>
+          WhatsApp: <strong>09044186277</strong> | Email: <strong>bazewilson2@gmail.com</strong>
+        </div>
+
+        <div class="form-group">
+          <label for="adminSchoolHeadingInput">School Name (Linked to Main Header H1)</label>
+          <input type="text" id="adminSchoolHeadingInput" value="PCE-CBT" placeholder="Enter school name for main header">
+        </div>
+
+        <div class="form-group">
+          <label for="adminTimerMinutesInput">Default Exam Timer (Minutes - 0 for Untimed)</label>
+          <input type="number" id="adminTimerMinutesInput" min="0" max="300" value="30">
+        </div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="adminShuffleCheckbox">
+          <label for="adminShuffleCheckbox">Shuffle Questions on Exam Start</label>
+        </div>
+
+        <div class="teacher-btns" style="margin-bottom: 12px;">
+          <button type="button" id="openChangePassBtn" class="btn btn-outline">Change Password</button>
+        </div>
+        <p id="passChangeMsg" style="font-size: 0.84rem; margin-bottom: 10px; font-weight: bold; color: #15803d;">Admin password updated! Click 'Download Shareable .html' to save it in exported files.</p>
+
+        <div id="changePassBox" class="sub-box hidden">
+          <h3 style="margin-bottom: 8px;">Change Admin Password</h3>
+          <div class="form-group">
+            <label for="currentAdminPassInput">Current Password</label>
+            <input type="password" id="currentAdminPassInput" placeholder="Enter current password">
+          </div>
+          <div class="form-group">
+            <label for="newAdminPassInput">New Password (at least 4 characters)</label>
+            <input type="password" id="newAdminPassInput" placeholder="Enter new password">
+          </div>
+          <div class="form-group">
+            <label for="confirmNewAdminPassInput">Confirm New Password</label>
+            <input type="password" id="confirmNewAdminPassInput" placeholder="Re-enter new password">
+          </div>
+          <div class="teacher-btns">
+            <button type="button" id="changeAdminPassBtn" class="btn btn-primary">Save New Password</button>
+            <button type="button" id="cancelChangePassBtn" class="btn btn-secondary">Close</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="newSubtitleInput">Exam Header Title (Subject &amp; Class)</label>
+          <input type="text" id="newSubtitleInput" value="First Term Examination - LITERATURE IN ENGLISH SSS1">
+        </div>
+
+        <div class="form-group">
+          <label for="defaultTopicInput">Default Topic Tag</label>
+          <input type="text" id="defaultTopicInput" value="General">
+        </div>
+
+        <div class="form-group">
+          <label for="rawPasteBox">Paste Raw Questions &amp; Answer Key Below:</label>
+          <textarea id="rawPasteBox" placeholder="Paste questions 1-60, options A-D, and answer key (e.g. 1. A  2. B)..."></textarea>
+        </div>
+
+        <div class="teacher-btns">
+          <button type="button" id="applyAdminSettingsBtn" class="btn btn-secondary">Apply Admin Settings</button>
+          <button type="button" id="convertNowBtn" class="btn btn-primary">1. Convert into CBT</button>
+          <button type="button" id="downloadNewHtmlBtn" class="btn btn-success">2. Download Shareable .html</button>
+        </div>
+        <p id="converterMsg" style="font-size: 0.85rem; color: #15803d; margin-top: 8px; font-weight: bold;"></p>
+        <p style="font-size: 0.78rem; color: #475569; margin-top: 4px;">
+          After clicking <strong>Download Shareable .html</strong>, send that downloaded file via WhatsApp (as Document), Xender, or Bluetooth.<br>
+          Contact Details: WhatsApp <strong>09044186277</strong> | Email: <strong>bazewilson2@gmail.com</strong>
+        </p>
+      </div>
+    </div>
+
+    <!-- 2. EXAM SCREEN -->
+    <div id="examScreen" class="section hidden">
+      <div class="student-bar">
+        <span><strong>Name:</strong> <span id="dispName"></span></span>
+        <span><strong>School:</strong> <span id="dispSchool"></span></span>
+        <span><strong>Class:</strong> <span id="dispClass"></span></span>
+      </div>
+
+      <!-- BUILT-IN MATH & PHYSICS CALCULATOR -->
+      <div id="calcPanel" class="calc-box hidden">
+        <div class="calc-header">
+          <span>Math &amp; Physics Calculator (Deg)</span>
+          <button type="button" id="closeCalcBtn" class="calc-const-btn">Hide</button>
+        </div>
+        <input type="text" id="calcDisplay" class="calc-screen" value="" placeholder="0" readonly="">
+        <div id="calcResultLine" class="calc-result">Ans: 0</div>
+        <div class="calc-constants">
+          <button type="button" class="calc-const-btn" data-insert="9.81">g = 9.81</button>
+          <button type="button" class="calc-const-btn" data-insert="300000000">c = 3e8</button>
+          <button type="button" class="calc-const-btn" data-insert="pi">pi</button>
+          <button type="button" class="calc-const-btn" data-insert="e">e</button>
+          <button type="button" class="calc-const-btn" data-insert="ANS">ANS</button>
+        </div>
+        <div class="calc-grid">
+          <button type="button" class="calc-btn fn" data-fn="sin(">sin</button>
+          <button type="button" class="calc-btn fn" data-fn="cos(">cos</button>
+          <button type="button" class="calc-btn fn" data-fn="tan(">tan</button>
+          <button type="button" class="calc-btn fn" data-fn="sqrt(">sqrt</button>
+          <button type="button" class="calc-btn clr" data-act="clear">C</button>
+
+          <button type="button" class="calc-btn fn" data-fn="^2">x^2</button>
+          <button type="button" class="calc-btn op" data-insert="^">x^y</button>
+          <button type="button" class="calc-btn fn" data-fn="log(">log</button>
+          <button type="button" class="calc-btn fn" data-fn="ln(">ln</button>
+          <button type="button" class="calc-btn op" data-act="back">DEL</button>
+
+          <button type="button" class="calc-btn" data-insert="7">7</button>
+          <button type="button" class="calc-btn" data-insert="8">8</button>
+          <button type="button" class="calc-btn" data-insert="9">9</button>
+          <button type="button" class="calc-btn op" data-insert="/">/</button>
+          <button type="button" class="calc-btn fn" data-insert="(">(</button>
+
+          <button type="button" class="calc-btn" data-insert="4">4</button>
+          <button type="button" class="calc-btn" data-insert="5">5</button>
+          <button type="button" class="calc-btn" data-insert="6">6</button>
+          <button type="button" class="calc-btn op" data-insert="*">*</button>
+          <button type="button" class="calc-btn fn" data-insert=")">)</button>
+
+          <button type="button" class="calc-btn" data-insert="1">1</button>
+          <button type="button" class="calc-btn" data-insert="2">2</button>
+          <button type="button" class="calc-btn" data-insert="3">3</button>
+          <button type="button" class="calc-btn op" data-insert="-">-</button>
+          <button type="button" class="calc-btn eq" data-act="eval">=</button>
+
+          <button type="button" class="calc-btn" data-insert="0">0</button>
+          <button type="button" class="calc-btn" data-insert=".">.</button>
+          <button type="button" class="calc-btn fn" data-act="sign">+/-</button>
+          <button type="button" class="calc-btn op" data-insert="+">+</button>
+          <button type="button" class="calc-btn fn" data-insert="*10^">10^y</button>
+        </div>
+      </div>
+
+      <div id="topicBadge" class="topic-tag">Topic</div>
+      <div id="questionCounter" style="font-size: 0.85rem; color: #475569; margin-bottom: 4px;">Question 1 of 60</div>
+      <div id="questionText" class="question-text"></div>
+
+      <div id="optionsContainer" class="options-list"></div>
+
+      <div class="nav-controls">
+        <button type="button" id="prevBtn" class="btn btn-secondary">Previous</button>
+        <button type="button" id="nextBtn" class="btn btn-primary">Next</button>
+        <button type="button" id="submitBtn" class="btn btn-success">Submit Exams</button>
+      </div>
+
+      <div class="palette-title">Question Navigator (Tap any number to jump):</div>
+      <div id="questionPalette" class="palette-grid"></div>
+    </div>
+
+    <!-- 3. RESULT SCREEN -->
+    <div id="resultScreen" class="section hidden">
+      <div class="score-card">
+        <div style="font-size: 0.95rem; color: #475569;">Examination Completed</div>
+        <div id="finalScore" class="score-big">0 / 60</div>
+        <div id="finalPercent" style="font-size: 1.1rem; font-weight: bold; color: #16a34a;">0% - Grade: F</div>
+        <div id="resultMeta" style="margin-top: 10px; font-size: 0.88rem; color: #334155;"></div>
+      </div>
+
+      <div class="share-box">
+        <button type="button" id="shareResultBtn" class="btn btn-primary">Share Result / Scores</button>
+        <button type="button" id="resultHistoryBtn" class="btn btn-outline">Score History</button>
+        <button type="button" id="retakeBtn" class="btn btn-secondary">New Student / Retake</button>
+      </div>
+      <p id="resultShareStatus" style="font-size: 0.85rem; color: #16a34a; margin-bottom: 12px; font-weight: bold;"></p>
+
+      <h3 style="margin-bottom: 10px; font-size: 1rem;">Answer Review &amp; Corrections</h3>
+      <div id="reviewContainer"></div>
+    </div>
+
+    <!-- 4. SCORE HISTORY SCREEN -->
+    <div id="historyScreen" class="section hidden">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;">
+        <h2 style="font-size: 1.15rem; color: #1e3a8a;">Saved Score History</h2>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" id="clearHistoryBtn" class="btn btn-danger" style="padding: 9px 14px; font-size: 0.88rem;">Clear History</button>
+          <button type="button" id="closeHistoryBtn" class="btn btn-secondary" style="padding: 9px 14px; font-size: 0.88rem;">Back</button>
+        </div>
+      </div>
+      <div id="confirmClearHistoryBox" class="sub-box hidden">
+        <p style="font-size: 0.88rem; font-weight: bold; margin-bottom: 8px;">Enter Admin Password to Clear Score History:</p>
+        <div class="form-group">
+          <input type="password" id="clearHistoryPassInput" placeholder="Enter admin password">
+        </div>
+        <div class="teacher-btns">
+          <button type="button" id="confirmClearHistoryBtn" class="btn btn-danger">Confirm Clear</button>
+          <button type="button" id="cancelClearHistoryBtn" class="btn btn-secondary">Cancel</button>
+        </div>
+      </div>
+      <p id="historyStatus" style="font-size: 0.85rem; color: #16a34a; margin-bottom: 10px; font-weight: bold;"></p>
+      <div id="historyList"></div>
+    </div>
+  </div>
+
+  <!-- QUESTION_BANK_START -->
+  <script id="questionBankScript">
+  var QUESTIONS = [
+  {
+    topic: "General",
+    q: "1. Which device is primarily used to enter alphanumeric data and commands into a computer?",
+    options: ["Monitor","Keyboard","Plotter","Speaker"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "2. What is the most common layout used on standard English computer keyboards?",
+    options: ["AZERTY","DVORAK","QWERTY","ABCDE"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "3. Which input device controls the movement of the cursor on a graphical user interface (GUI)?",
+    options: ["Printer","Mouse","Projector","Modem"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "4. Which key on a keyboard is classified as a modifier key?",
+    options: ["Enter","Spacebar","Shift","Backspace"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "5. Which device converts physical paper documents and photographs into digital images?",
+    options: ["Printer","Scanner","Plotter","Monitor"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "6. What type of input device is commonly used in banks to read the special magnetic ink characters at the bottom of checks?",
+    options: ["OMR","OCR","MICR","Barcode Reader"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "7. Which technology reads pre-specified pencil or pen marks on multiple-choice exam sheets?",
+    options: ["Optical Mark Recognition (OMR)","Magnetic Ink Character Recognition (MICR)","Optical Character Recognition (OCR)","Biometric Scanner"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "8. Which input device captures audio waves and converts them into electrical signals for the computer?",
+    options: ["Speaker","Headphone","Microphone","Sound Card"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "9. What is the default built-in pointing device found on almost all laptop computers?",
+    options: ["Joystick","Trackball","Touchpad","Light Pen"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "10. Which input device is primarily used for playing video games and operating flight simulators?",
+    options: ["Barcode Reader","Joystick","Scanner","Digitizer"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "11. Which device reads parallel vertical lines of varying widths printed on retail products?",
+    options: ["Barcode Reader","OMR Reader","Smart Card Reader","Stylus"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "12. A pen-shaped input device used with a graphics tablet for freehand drawing is called a:",
+    options: ["Trackball","Stylus","Joypad","Laser Pointer"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "13. Which input device captures live video for online meetings and video calls?",
+    options: ["Monitor","Webcam","Projector","Plotter"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "14. Which of the following is NOT a point-and-draw device?",
+    options: ["Trackball","Mouse","Keypad","Touchpad"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "15. Which key is used to toggle capital letters on and off continuously?",
+    options: ["Num Lock","Scroll Lock","Caps Lock","Tab"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "16. Which device is the primary visual output unit of a desktop computer?",
+    options: ["CPU","Monitor","Scanner","Keyboard"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "17. What is another common name for a computer monitor?",
+    options: ["Visual Display Unit (VDU)","Central Processing Unit (CPU)","Arithmetic Logic Unit (ALU)","Optical Storage Unit (OSU)"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "18. Which output device produces a permanent physical copy (hard copy) of digital documents?",
+    options: ["Monitor","Projector","Printer","Speaker"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "19. What is the smallest individual dot that makes up an image on a computer screen?",
+    options: ["Byte","Pixel","Vector","Sector"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "20. Which type of printer sprays tiny droplets of liquid ink directly onto paper?",
+    options: ["Laser Printer","Dot Matrix Printer","Inkjet Printer","Thermal Printer"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "21. Which printer uses a laser beam and powdered toner to produce fast, high-volume prints?",
+    options: ["Inkjet Printer","Laser Printer","Daisy Wheel Printer","Dot Matrix Printer"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "22. Which output device is specially designed to print large-scale architectural blueprints and engineering drawings?",
+    options: ["Thermal Printer","Plotter","Dot Matrix Printer","Webcam"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "23. Which of the following is an example of an impact printer?",
+    options: ["Laser Printer","Inkjet Printer","Dot Matrix Printer","Thermal Printer"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "24. Which output device projects a computer screen onto a large wall or screen for presentations?",
+    options: ["Scanner","Multimedia Projector","Digitizer","Webcam"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "25. How is the printing speed of modern laser and inkjet printers typically measured?",
+    options: ["Characters Per Second (CPS)","Pages Per Minute (PPM)","Dots Per Inch (DPI)","Megabytes Per Second (MBps)"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "26. Which output device converts digital audio signals into audible sound waves for a single user?",
+    options: ["Microphone","Headphones","Sound Card","Amplifier"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "27. Which type of printer is commonly used in cash registers to print shopping receipts on heat-sensitive paper?",
+    options: ["Laser Printer","Thermal Printer","Plotter","Inkjet Printer"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "28. Information displayed on a computer monitor is referred to as:",
+    options: ["Hard copy","Soft copy","Carbon copy","Physical copy"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "29. What unit is used to measure the print resolution of a printer?",
+    options: ["PPM (Pages Per Minute)","DPI (Dots Per Inch)","RPM (Revolutions Per Minute)","GHz (Gigahertz)"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "30. Which older monitor technology used a bulky vacuum tube to display images?",
+    options: ["LCD","LED","CRT","OLED Section 3: Computer Peripherals & Dual Devices"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "31. What term describes any external hardware device connected to the outside of a computer system unit?",
+    options: ["Firmware","Peripheral","Kernel","Bus"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "32. Which of the following devices functions as BOTH an input and an output device?",
+    options: ["Touchscreen","Mouse","Laser Printer","Microphone"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "33. Which standard port is most commonly used today to connect external peripherals like mice, keyboards, and flash drives?",
+    options: ["VGA","PS/2","USB","Parallel Port"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "34. Which device modulates and demodulates signals to allow a computer to send and receive data over network lines?",
+    options: ["Plotter","Modem","Scanner","GPU"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "35. What type of peripheral is an external hard drive?",
+    options: ["Input peripheral","Output peripheral","Storage peripheral","Processing peripheral"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "36. Which wireless technology is widely used to connect short-range peripherals like wireless mice and headphones?",
+    options: ["Ethernet","Bluetooth","HDMI","SATA"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "37. Which cable standard transmits both high-definition video and digital audio from a computer to a monitor or TV?",
+    options: ["VGA","HDMI","PS/2","RJ-45"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "38. A headset that combines headphones and a microphone is classified as:",
+    options: ["Input device only","Output device only","Both input and output device","Storage device"],
+    ans: 2
+  },
+  {
+    topic: "General",
+    q: "39. What feature allows a computer to automatically recognize and configure a newly connected peripheral device?",
+    options: ["Plug and Play (PnP)","Overclocking","Defragmentation","BIOS Flashing"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "40. Which of the following is an internal component rather than an external peripheral?",
+    options: ["Motherboard","Webcam","External Speaker","Barcode Scanner"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "41. What software program enables the operating system to communicate with a specific peripheral device?",
+    options: ["Antivirus","Device Driver","Compiler","Spreadsheet"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "42. Which legacy circular port was historically used exclusively for connecting keyboards and mice?",
+    options: ["USB-C","PS/2","HDMI","DisplayPort"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "43. A multifunction machine that combines a printer, scanner, and photocopier is known as an:",
+    options: ["ALU","All-in-One (AIO) peripheral","Optical Drive","Expansion Card"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "44. Which connector is used to attach a wired Ethernet network cable to a computer?",
+    options: ["RJ-11","RJ-45","USB-A","VGA"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "45. Which peripheral is used by visually impaired users to read text output through raised dots?",
+    options: ["Braille Reader","Digitizer","Trackball","Light Pen"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "46. Which component is known as the \"brain\" of the computer because it executes instructions and processes data?",
+    options: ["Hard Disk Drive (HDD)","Central Processing Unit (CPU)","Power Supply Unit (PSU)","Random Access Memory (RAM)"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "47. What is the main printed circuit board that connects all internal components of a computer together?",
+    options: ["Sound Card","Motherboard","Graphics Card","Heat Sink"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "48. Which type of memory temporarily stores active data and programs while the computer is running, losing its contents when power is turned off?",
+    options: ["ROM","RAM","SSD","Hard Drive"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "49. Which part of the CPU performs all mathematical calculations and logical comparisons?",
+    options: ["Control Unit (CU)","Arithmetic Logic Unit (ALU)","Cache Memory","Register"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "50. Which component converts alternating current (AC) from a wall outlet into direct current (DC) for internal computer parts?",
+    options: ["CPU","Power Supply Unit (PSU)","Motherboard","BIOS"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "51. Which storage device uses flash memory with no moving parts, making it much faster than a traditional hard disk?",
+    options: ["HDD","SSD","CD-ROM","Floppy Disk"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "52. Which non-volatile memory chip on the motherboard stores the firmware needed to boot up the computer?",
+    options: ["RAM","ROM","Cache","Register"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "53. Which specialized component renders images, videos, and 3D graphics for display on the monitor?",
+    options: ["Network Interface Card (NIC)","Graphics Processing Unit (GPU)","Sound Card","Optical Drive"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "54. What small battery on the motherboard keeps the system clock running and preserves BIOS settings when the computer is unplugged?",
+    options: ["Lithium-Ion Battery","CMOS Battery","UPS Battery","Alkaline Battery"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "55. Which part of the CPU directs the flow of data between the processor, memory, and input/output devices?",
+    options: ["Arithmetic Logic Unit (ALU)","Control Unit (CU)","Heat Sink","Power Supply"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "56. Which component absorbs and disperses heat away from the CPU to prevent overheating?",
+    options: ["Heat Sink","Capacitor","Transistor","Expansion Slot"],
+    ans: 0
+  },
+  {
+    topic: "General",
+    q: "57. What is the ultra-fast memory located directly inside or next to the CPU to store frequently accessed instructions?",
+    options: ["Hard Disk","Cache Memory","Optical Disc","Virtual Memory"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "58. Which expansion card allows a computer to connect to a wired or wireless computer network?",
+    options: ["Sound Card","Network Interface Card (NIC)","Video Capture Card","TV Tuner Card"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "59. What unit is used to measure the clock speed of a modern CPU?",
+    options: ["Gigabytes (GB)","Gigahertz (GHz)","Megabits (Mb)","Watts (W)"],
+    ans: 1
+  },
+  {
+    topic: "General",
+    q: "60. Which internal interface is commonly used to connect modern high-speed NVMe SSDs directly to the motherboard?",
+    options: ["IDE","M.2 (PCIe)","PS/2","VGA"],
+    ans: 1
+  }
+];
+  </script>
+  <!-- QUESTION_BANK_END -->
+
+  <script>
+    (function () {
+      var LOCKER_SALT = "PCE_CBT_2026_SALT_#91";
+      var PASS_STORAGE_KEY = "GHS_CBT_ADMIN_DIGEST_V2";
+      var HISTORY_STORAGE_KEY = "GHS_CBT_SCORE_HISTORY_V1";
+      var memoryHistory = [];
+      var memoryDigest = null;
+
+      function pad8Hex(num) {
+        var hex = (num >>> 0).toString(16);
+        while (hex.length < 8) {
+          hex = "0" + hex;
+        }
+        return hex;
+      }
+
+      function computePassDigest(plainPass) {
+        var input = LOCKER_SALT + "::" + String(plainPass || "");
+        var h1 = 0x811c9dc5;
+        var h2 = 0x01000193;
+        for (var i = 0; i < input.length; i++) {
+          var code = input.charCodeAt(i);
+          h1 = ((h1 ^ code) * 0x01000193) >>> 0;
+          h2 = (((h2 << 5) - h2) + code + i * 17) >>> 0;
+        }
+        return pad8Hex(h1) + pad8Hex(h2);
+      }
+
+      /* EMBEDDED_DIGEST_START */
+      var EMBEDDED_DIGEST = "2c30c35449714dbe";
+      /* EMBEDDED_DIGEST_END */
+      var DEFAULT_DIGEST = EMBEDDED_DIGEST || computePassDigest("945766");
+
+      var activeQuestions = [];
+      var currentIndex = 0;
+      var userAnswers = [];
+      var timerInterval = null;
+      var remainingSeconds = 0;
+      var studentInfo = { name: "", school: "", cls: "" };
+      var previousScreenId = "loginScreen";
+      var lastCalcAns = 0;
+      var failedAttempts = 0;
+      var lockoutUntil = 0;
+      var latestShareSummary = "";
+      var pendingAutoSubmit = false;
+
+      function getEl(id) {
+        return document.getElementById(id);
+      }
+
+      function onTap(el, handler) {
+        if (!el) return;
+        el.onclick = function (e) {
+          return handler.call(this, e);
+        };
+      }
+
+      window.onerror = function (msg, url, line) {
+        var status = getEl("shareStatus");
+        if (status) {
+          status.style.color = "#dc2626";
+          status.textContent = "Error (line " + line + "): " + msg;
+        }
+      };
+
+      function cleanSpaces(s) {
+        return String(s || "").replace(/\s+/g, " ").replace(/^\s+|\s+$/g, "");
+      }
+
+      function escapeHtml(s) {
+        return String(s || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function getActiveAdminDigest() {
+        if (memoryDigest) return memoryDigest;
+        if (EMBEDDED_DIGEST && EMBEDDED_DIGEST.length >= 8) {
+          memoryDigest = EMBEDDED_DIGEST;
+          return EMBEDDED_DIGEST;
+        }
+        try {
+          var saved = localStorage.getItem(PASS_STORAGE_KEY);
+          if (saved && saved.length >= 8) {
+            memoryDigest = saved;
+            return saved;
+          }
+        } catch (e) {}
+        return DEFAULT_DIGEST;
+      }
+
+      function saveNewAdminDigest(newDigest) {
+        DEFAULT_DIGEST = newDigest;
+        EMBEDDED_DIGEST = newDigest;
+        memoryDigest = newDigest;
+        try {
+          localStorage.setItem(PASS_STORAGE_KEY, newDigest);
+        } catch (e) {}
+      }
+
+      function checkAdminPassword(enteredPlain) {
+        var now = new Date().getTime();
+        if (now < lockoutUntil) {
+          var secsLeft = Math.ceil((lockoutUntil - now) / 1000);
+          return { ok: false, locked: true, secsLeft: secsLeft };
+        }
+
+        var matches = computePassDigest(enteredPlain) === getActiveAdminDigest();
+        if (matches) {
+          failedAttempts = 0;
+          lockoutUntil = 0;
+          return { ok: true, locked: false, secsLeft: 0 };
+        }
+
+        failedAttempts++;
+        if (failedAttempts >= 3) {
+          lockoutUntil = now + 15000;
+          failedAttempts = 0;
+          return { ok: false, locked: true, secsLeft: 15 };
+        }
+        return { ok: false, locked: false, secsLeft: 0 };
+      }
+
+      function showError(msg) {
+        var errBox = getEl("loginError");
+        if (!errBox) return;
+        if (msg) {
+          errBox.textContent = msg;
+          errBox.className = "error-msg";
+        } else {
+          errBox.className = "error-msg hidden";
+        }
+      }
+
+      function formatTime(sec) {
+        var safeSec = Math.max(0, sec);
+        var m = Math.floor(safeSec / 60);
+        var s = safeSec % 60;
+        return (m < 10 ? "0" + m : m) + ":" + (s < 10 ? "0" + s : s);
+      }
+
+      function degToRad(deg) {
+        return (deg * Math.PI) / 180;
+      }
+
+      function calcSin(deg) {
+        var val = Math.sin(degToRad(deg));
+        return Math.abs(val) < 1e-12 ? 0 : val;
+      }
+
+      function calcCos(deg) {
+        var val = Math.cos(degToRad(deg));
+        return Math.abs(val) < 1e-12 ? 0 : val;
+      }
+
+      function calcTan(deg) {
+        var mod = ((deg % 180) + 180) % 180;
+        if (mod === 90) return NaN;
+        var val = Math.tan(degToRad(deg));
+        return Math.abs(val) < 1e-12 ? 0 : val;
+      }
+
+      function calcSqrt(x) {
+        return Math.sqrt(x);
+      }
+
+      function calcLog(x) {
+        return Math.log(x) / Math.LN10;
+      }
+
+      function calcLn(x) {
+        return Math.log(x);
+      }
+
+      function evaluateMathExpression(expr) {
+        var clean = cleanSpaces(expr);
+        if (!clean) return 0;
+
+        clean = clean
+          .replace(/\bANS\b/g, "(" + lastCalcAns + ")")
+          .replace(/(\d|\))(?=(pi|e|sin|cos|tan|sqrt|log|ln|\())/gi, "$1*")
+          .replace(/\bpi\b/gi, "(" + Math.PI + ")")
+          .replace(/\be\b/g, "(" + Math.E + ")")
+          .replace(/sin\(/g, "calcSin(")
+          .replace(/cos\(/g, "calcCos(")
+          .replace(/tan\(/g, "calcTan(")
+          .replace(/sqrt\(/g, "calcSqrt(")
+          .replace(/log\(/g, "calcLog(")
+          .replace(/ln\(/g, "calcLn(")
+          .replace(/\^/g, "**");
+
+        var openCount = (clean.match(/\(/g) || []).length;
+        var closeCount = (clean.match(/\)/g) || []).length;
+        while (closeCount < openCount) {
+          clean += ")";
+          closeCount++;
+        }
+
+        if (!/^[0-9+\-*/().\s*calcSincoqrtgEPIeMath_]+$/.test(clean)) {
+          throw new Error("Invalid characters");
+        }
+
+        var fn = new Function("calcSin", "calcCos", "calcTan", "calcSqrt", "calcLog", "calcLn", "return (" + clean + ");");
+        var result = fn(calcSin, calcCos, calcTan, calcSqrt, calcLog, calcLn);
+        if (typeof result !== "number" || !isFinite(result)) {
+          throw new Error("Math error");
+        }
+        return Math.round(result * 1e10) / 1e10;
+      }
+
+      function appendToCalc(token) {
+        var disp = getEl("calcDisplay");
+        if (token === "*10^" && (!disp.value || /[+\-*/(^]$/.test(disp.value))) {
+          disp.value = disp.value + "10^";
+        } else {
+          disp.value = disp.value + token;
+        }
+      }
+
+      function runCalcAction(act) {
+        var disp = getEl("calcDisplay");
+        var resEl = getEl("calcResultLine");
+
+        if (act === "clear") {
+          disp.value = "";
+          resEl.style.color = "#4ade80";
+          resEl.textContent = "Ans: " + lastCalcAns;
+          return;
+        }
+
+        if (act === "back") {
+          disp.value = disp.value.slice(0, -1);
+          return;
+        }
+
+        if (act === "sign") {
+          if (!disp.value) {
+            disp.value = "-";
+          } else if (disp.value.charAt(0) === "-") {
+            disp.value = disp.value.slice(1);
+          } else {
+            disp.value = "-" + disp.value;
+          }
+          return;
+        }
+
+        if (act === "eval") {
+          try {
+            var ans = evaluateMathExpression(disp.value);
+            lastCalcAns = ans;
+            resEl.style.color = "#4ade80";
+            resEl.textContent = "= " + ans;
+            disp.value = String(ans);
+          } catch (err) {
+            resEl.style.color = "#f87171";
+            resEl.textContent = "Error: Check expression";
+          }
+        }
+      }
+
+      function syncSchoolHeadingFromAdmin() {
+        var val = cleanSpaces(getEl("adminSchoolHeadingInput").value);
+        var finalHeading = val || "PCE_CBT";
+        getEl("mainSchoolHeading").textContent = finalHeading;
+        getEl("adminSchoolHeadingInput").value = finalHeading;
+        if (!cleanSpaces(getEl("schoolName").value) && val) {
+          getEl("schoolName").value = val;
+        }
+      }
+
+      function syncDurationSelectFromAdmin() {
+        var rawMins = parseInt(getEl("adminTimerMinutesInput").value, 10);
+        var mins = isNaN(rawMins) || rawMins < 0 ? 30 : rawMins;
+        getEl("adminTimerMinutesInput").value = mins;
+
+        var selectEl = getEl("examDuration");
+        var valStr = String(mins);
+        var found = false;
+        for (var i = 0; i < selectEl.options.length; i++) {
+          if (selectEl.options[i].value === valStr) {
+            selectEl.selectedIndex = i;
+            found = true;
+            break;
+          }
+        }
+        if (!found) {
+          var opt = document.createElement("option");
+          opt.value = valStr;
+          opt.textContent = mins === 0 ? "Untimed (Practice Mode)" : (mins + " Minutes (Admin Set)");
+          selectEl.appendChild(opt);
+          selectEl.value = valStr;
+        }
+      }
+
+      function toggleChangePasswordPopup() {
+        var box = getEl("changePassBox");
+        var msgEl = getEl("passChangeMsg");
+        if (box.className.indexOf("hidden") !== -1) {
+          box.className = "sub-box";
+          msgEl.textContent = "";
+          getEl("currentAdminPassInput").value = "";
+          getEl("newAdminPassInput").value = "";
+          getEl("confirmNewAdminPassInput").value = "";
+          getEl("currentAdminPassInput").focus();
+        } else {
+          box.className = "sub-box hidden";
+        }
+      }
+
+      function handleChangeAdminPassword() {
+        var curPass = getEl("currentAdminPassInput").value;
+        var newPass = getEl("newAdminPassInput").value;
+        var confPass = getEl("confirmNewAdminPassInput").value;
+        var msgEl = getEl("passChangeMsg");
+
+        var auth = checkAdminPassword(curPass);
+        if (auth.locked) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "Locked due to wrong attempts. Wait " + auth.secsLeft + "s.";
+          return;
+        }
+        if (!auth.ok) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "Current password is incorrect.";
+          return;
+        }
+        if (!newPass || newPass.length < 4) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "New password must be at least 4 characters.";
+          return;
+        }
+        if (newPass !== confPass) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "New password and confirmation do not match.";
+          return;
+        }
+
+        saveNewAdminDigest(computePassDigest(newPass));
+        getEl("currentAdminPassInput").value = "";
+        getEl("newAdminPassInput").value = "";
+        getEl("confirmNewAdminPassInput").value = "";
+        getEl("changePassBox").className = "sub-box hidden";
+        msgEl.style.color = "#15803d";
+        msgEl.textContent = "Admin password updated! Click 'Download Shareable .html' to save it in exported files.";
+      }
+
+      function applyAdminSettings() {
+        syncSchoolHeadingFromAdmin();
+        syncDurationSelectFromAdmin();
+        var shuffleOn = getEl("adminShuffleCheckbox").checked;
+        getEl("converterMsg").style.color = "#15803d";
+        getEl("converterMsg").textContent =
+          "Admin settings applied: Header H1 = '" + getEl("mainSchoolHeading").textContent +
+          "', Timer = " + (parseInt(getEl("adminTimerMinutesInput").value, 10) === 0 ? "Untimed" : getEl("adminTimerMinutesInput").value + " min") +
+          ", Shuffle = " + (shuffleOn ? "ON" : "OFF") + ".";
+      }
+
+      function cloneAndShuffleQuestions(sourceList, shouldShuffle) {
+        var copy = [];
+        for (var i = 0; i < sourceList.length; i++) {
+          copy.push({
+            topic: sourceList[i].topic,
+            q: sourceList[i].q,
+            options: sourceList[i].options.slice(0),
+            ans: sourceList[i].ans
+          });
+        }
+        if (!shouldShuffle) return copy;
+
+        for (var j = copy.length - 1; j > 0; j--) {
+          var randIdx = Math.floor(Math.random() * (j + 1));
+          var temp = copy[j];
+          copy[j] = copy[randIdx];
+          copy[randIdx] = temp;
+        }
+        return copy;
+      }
+
+      function loadScoreHistory() {
+        try {
+          var raw = localStorage.getItem(HISTORY_STORAGE_KEY);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.length) {
+              memoryHistory = parsed;
+              return parsed;
+            }
+          }
+        } catch (e) {}
+        return memoryHistory.slice(0);
+      }
+
+      function saveScoreToHistory(entry) {
+        var list = loadScoreHistory();
+        list.unshift(entry);
+        memoryHistory = list;
+        try {
+          localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(list));
+        } catch (e) {}
+      }
+
+      function renderScoreHistory() {
+        var list = loadScoreHistory();
+        var box = getEl("historyList");
+        if (!list.length) {
+          box.innerHTML = '<div class="history-empty">No saved exam records yet.</div>';
+          return;
+        }
+
+        var html = "";
+        for (var i = 0; i < list.length; i++) {
+          var r = list[i];
+          html +=
+            '<div class="history-card">' +
+              '<div class="history-top">' +
+                '<span>' + (i + 1) + ". " + escapeHtml(r.name) + " (" + escapeHtml(r.cls) + ")</span>" +
+                '<span>' + escapeHtml(r.scoreText) + " - " + escapeHtml(r.pct) + "% (" + escapeHtml(r.grade) + ")</span>" +
+              '</div>' +
+              '<div style="font-size: 0.82rem; color: #475569; margin-top: 4px;">' +
+                'School: <strong>' + escapeHtml(r.school) + '</strong> | Exam: ' + escapeHtml(r.examTitle) +
+              '</div>' +
+              '<div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">' +
+                'Date: ' + escapeHtml(r.dateStr) +
+              '</div>' +
+            '</div>';
+        }
+        box.innerHTML = html;
+      }
+
+      function openHistoryScreen(fromScreenId) {
+        previousScreenId = fromScreenId || "loginScreen";
+        getEl("loginScreen").className = "section hidden";
+        getEl("examScreen").className = "section hidden";
+        getEl("resultScreen").className = "section hidden";
+        getEl("historyScreen").className = "section";
+        getEl("confirmClearHistoryBox").className = "sub-box hidden";
+        getEl("historyStatus").textContent = "";
+        renderScoreHistory();
+        window.scrollTo(0, 0);
+      }
+
+      function confirmClearScoreHistory() {
+        var statusEl = getEl("historyStatus");
+        var entered = getEl("clearHistoryPassInput").value;
+        var res = checkAdminPassword(entered);
+
+        if (res.locked) {
+          statusEl.style.color = "#dc2626";
+          statusEl.textContent = "Too many wrong attempts. Wait " + res.secsLeft + " seconds.";
+          return;
+        }
+        if (!res.ok) {
+          statusEl.style.color = "#dc2626";
+          statusEl.textContent = "Incorrect password. History was not cleared.";
+          return;
+        }
+
+        memoryHistory = [];
+        try {
+          localStorage.removeItem(HISTORY_STORAGE_KEY);
+        } catch (e) {}
+
+        getEl("clearHistoryPassInput").value = "";
+        getEl("confirmClearHistoryBox").className = "sub-box hidden";
+        renderScoreHistory();
+        statusEl.style.color = "#16a34a";
+        statusEl.textContent = "Score history cleared.";
+      }
+
+      var LETTER_MAP = { A: 0, B: 1, C: 2, D: 3 };
+
+      function letterToIdx(val) {
+        if (!val) return -1;
+        var t = cleanSpaces(val).toUpperCase();
+        if (t.length === 0) return -1;
+        var c = t.charAt(0);
+        if (LETTER_MAP.hasOwnProperty(c)) return LETTER_MAP[c];
+        if (t === "0" || t === "1" || t === "2" || t === "3") return parseInt(t, 10);
+        return -1;
+      }
+
+      function splitInlineOptions(line) {
+        var upperLine = line.toUpperCase();
+        var markers = ["A.", "B.", "C.", "D."];
+        var hits = [];
+        for (var i = 0; i < markers.length; i++) {
+          var pos = upperLine.indexOf(markers[i]);
+          if (pos !== -1 && (pos === 0 || /\s/.test(line.charAt(pos - 1)))) {
+            hits.push({ pos: pos, len: markers[i].length });
+          }
+        }
+        if (hits.length < 2) {
+          hits = [];
+          var alt = ["A)", "B)", "C)", "D)"];
+          for (var j = 0; j < alt.length; j++) {
+            var pos2 = upperLine.indexOf(alt[j]);
+            if (pos2 !== -1 && (pos2 === 0 || /\s/.test(line.charAt(pos2 - 1)))) {
+              hits.push({ pos: pos2, len: alt[j].length });
+            }
+          }
+        }
+        if (hits.length < 2) return null;
+
+        var opts = [];
+        for (var k = 0; k < hits.length; k++) {
+          var start = hits[k].pos + hits[k].len;
+          var end = (k + 1 < hits.length) ? hits[k + 1].pos : line.length;
+          opts.push(cleanSpaces(line.slice(start, end)));
+        }
+        return opts;
+      }
+
+      function parseRawQuestions(rawText, fallbackTopic) {
+        var linesRaw = String(rawText || "").replace(/\r\n/g, "\n").replace(/\r/g, "\n").split("\n");
+        var lines = [];
+        for (var i = 0; i < linesRaw.length; i++) {
+          var cleaned = cleanSpaces(linesRaw[i]);
+          if (cleaned !== "") lines.push(cleaned);
+        }
+
+        var merged = [];
+        var idx = 0;
+        while (idx < lines.length) {
+          if (/^\d{1,3}\.?$/.test(lines[idx]) && idx + 1 < lines.length && /^[A-Da-d0-3][.)]?$/.test(lines[idx + 1])) {
+            merged.push(lines[idx] + " " + lines[idx + 1]);
+            idx += 2;
+          } else {
+            merged.push(lines[idx]);
+            idx += 1;
+          }
+        }
+
+        var keyMap = {};
+        var qList = [];
+        var cur = null;
+        var activeTopic = cleanSpaces(fallbackTopic) || "General";
+
+        for (var r = 0; r < merged.length; r++) {
+          var line = merged[r];
+
+          if (/^(answer\s*key|answers|marking\s*scheme|solutions)$/i.test(line)) {
+            continue;
+          }
+
+          if (cur === null && qList.length === 0 && !/^\d{1,3}\.\s*/.test(line)) {
+            activeTopic = line;
+            continue;
+          }
+
+          var keyTokens = line.match(/\b(\d{1,3})\s*[.):\-]?\s*([A-Da-d0-3])\b/g);
+          var isKeyOnly =
+            keyTokens &&
+            !/^\d{1,3}\.\s*[A-Za-z"'(₦-].{6,}/.test(line) &&
+            line.replace(/\b\d{1,3}\s*[.):\-]?\s*[A-Da-d0-3]\b/g, "").replace(/[,;\s]/g, "").length === 0;
+
+          if (isKeyOnly) {
+            for (var kt = 0; kt < keyTokens.length; kt++) {
+              var pair = keyTokens[kt].match(/^(\d{1,3})\s*[.):\-]?\s*([A-Da-d0-3])$/);
+              if (pair) {
+                var qN = parseInt(pair[1], 10);
+                var aI = letterToIdx(pair[2]);
+                if (aI >= 0) keyMap[qN] = aI;
+              }
+            }
+            continue;
+          }
+
+          var inlineAns = line.match(/^(?:answer|ans|key)\s*[:\-]\s*(.+)$/i);
+          if (inlineAns && cur) {
+            cur.inlineAns = letterToIdx(inlineAns[1]);
+            continue;
+          }
+
+          var qMatch = line.match(/^(\d{1,3})\.\s*(.+)$/);
+          if (qMatch && (cur === null || cur.options.length > 0 || cur.inlineAns !== null || qList.length === 0)) {
+            if (cur) qList.push(cur);
+            cur = {
+              num: parseInt(qMatch[1], 10),
+              topic: activeTopic,
+              q: qMatch[1] + ". " + qMatch[2],
+              options: [],
+              inlineAns: null
+            };
+            continue;
+          }
+
+          if (!cur) continue;
+
+          var horiz = splitInlineOptions(line);
+          if (horiz) {
+            for (var h = 0; h < horiz.length; h++) cur.options.push(horiz[h]);
+            continue;
+          }
+
+          var singleOpt = line.match(/^([A-Da-d])[.)]\s*(.+)$/);
+          if (singleOpt && cur.options.length < 4) {
+            cur.options.push(cleanSpaces(singleOpt[2]));
+            continue;
+          }
+
+          if (cur.options.length > 0) {
+            cur.options[cur.options.length - 1] += " " + line;
+          } else {
+            cur.q += " " + line;
+          }
+        }
+
+        if (cur) qList.push(cur);
+
+        var finalArr = [];
+        for (var n = 0; n < qList.length; n++) {
+          var item = qList[n];
+          var opts = item.options.length ? item.options : ["Option A", "Option B", "Option C", "Option D"];
+          var rawAns = 0;
+          if (item.inlineAns !== null && item.inlineAns >= 0) {
+            rawAns = item.inlineAns;
+          } else if (keyMap.hasOwnProperty(item.num)) {
+            rawAns = keyMap[item.num];
+          }
+          var safeAns = Math.max(0, Math.min(rawAns, opts.length - 1));
+          finalArr.push({
+            topic: item.topic,
+            q: item.q,
+            options: opts,
+            ans: safeAns
+          });
+        }
+        return finalArr;
+      }
+
+      function convertQuestionsInApp() {
+        var raw = getEl("rawPasteBox").value;
+        var defTopic = getEl("defaultTopicInput").value;
+        var newSub = cleanSpaces(getEl("newSubtitleInput").value);
+
+        syncSchoolHeadingFromAdmin();
+        syncDurationSelectFromAdmin();
+
+        if (newSub) {
+          getEl("examSubtitle").textContent = newSub;
+        }
+
+        var parsed = parseRawQuestions(raw, defTopic);
+        if (!parsed.length) {
+          getEl("converterMsg").style.color = "#dc2626";
+          getEl("converterMsg").textContent = "No questions detected. Make sure questions are numbered like 1. Question...";
+          return false;
+        }
+
+        QUESTIONS = parsed;
+        getEl("converterMsg").style.color = "#15803d";
+        getEl("converterMsg").textContent =
+          "Success! Loaded " + QUESTIONS.length + " questions into the CBT. Click 'Download Shareable .html' to save for WhatsApp/Xender.";
+        return true;
+      }
+
+      function buildFullHtmlDocument() {
+        syncSchoolHeadingFromAdmin();
+        syncDurationSelectFromAdmin();
+
+        if (cleanSpaces(getEl("rawPasteBox").value) !== "") {
+          convertQuestionsInApp();
+        }
+
+        var h1Text = getEl("mainSchoolHeading").textContent;
+        getEl("adminSchoolHeadingInput").setAttribute("value", h1Text);
+        getEl("adminTimerMinutesInput").setAttribute("value", getEl("adminTimerMinutesInput").value);
+        if (getEl("adminShuffleCheckbox").checked) {
+          getEl("adminShuffleCheckbox").setAttribute("checked", "checked");
+        } else {
+          getEl("adminShuffleCheckbox").removeAttribute("checked");
+        }
+
+        var wasPanelOpen = getEl("teacherPanel").className.indexOf("hidden") === -1;
+        var wasAuthOpen = getEl("adminAuthBox").className.indexOf("hidden") === -1;
+        var wasPassOpen = getEl("changePassBox").className.indexOf("hidden") === -1;
+
+        getEl("teacherPanel").className = "teacher-panel hidden";
+        getEl("adminAuthBox").className = "teacher-panel hidden";
+        getEl("changePassBox").className = "sub-box hidden";
+        getEl("converterMsg").textContent = "";
+
+        var chunks = [];
+        for (var i = 0; i < QUESTIONS.length; i++) {
+          var q = QUESTIONS[i];
+          chunks.push(
+            "  {\n" +
+            "    topic: " + JSON.stringify(q.topic) + ",\n" +
+            "    q: " + JSON.stringify(q.q) + ",\n" +
+            "    options: " + JSON.stringify(q.options) + ",\n" +
+            "    ans: " + q.ans + "\n" +
+            "  }"
+          );
+        }
+        var jsCode = "  var QUESTIONS = [\n" + chunks.join(",\n") + "\n];";
+
+        var fullDoc = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+        var startTag = "<!-- QUESTION_BANK_START -->";
+        var endTag = "<!-- QUESTION_BANK_END -->";
+        var sPos = fullDoc.indexOf(startTag);
+        var ePos = fullDoc.indexOf(endTag);
+
+        if (sPos !== -1 && ePos !== -1) {
+          var replacement =
+            startTag + "\n" +
+            '  <script id="questionBankScript">\n' +
+            jsCode + "\n" +
+            "  <\/script>\n" +
+            "  " + endTag;
+          fullDoc = fullDoc.slice(0, sPos) + replacement + fullDoc.slice(ePos + endTag.length);
+        }
+
+        var dStart = "/* EMBEDDED_DIGEST_START */";
+        var dEnd = "/* EMBEDDED_DIGEST_END */";
+        var dsPos = fullDoc.indexOf(dStart);
+        var dePos = fullDoc.indexOf(dEnd);
+        if (dsPos !== -1 && dePos !== -1 && memoryDigest) {
+          var dReplacement =
+            dStart + "\n" +
+            "      var EMBEDDED_DIGEST = " + JSON.stringify(memoryDigest) + ";\n" +
+            "      " + dEnd;
+          fullDoc = fullDoc.slice(0, dsPos) + dReplacement + fullDoc.slice(dePos + dEnd.length);
+        }
+
+        if (wasPanelOpen) getEl("teacherPanel").className = "teacher-panel";
+        if (wasAuthOpen) getEl("adminAuthBox").className = "teacher-panel";
+        if (wasPassOpen) getEl("changePassBox").className = "sub-box";
+
+        var fileName = cleanSpaces(getEl("mainSchoolHeading").textContent + "_" + getEl("examSubtitle").textContent)
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "_")
+          .replace(/^_+|_+$/g, "") || "cbt_exam";
+
+        return { doc: fullDoc, fileName: fileName + ".html" };
+      }
+
+      function downloadShareableHtml() {
+        var built = buildFullHtmlDocument();
+        try {
+          var blob = new Blob([built.doc], { type: "text/html;charset=utf-8" });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = built.fileName;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () {
+            try { URL.revokeObjectURL(url); } catch (e) {}
+          }, 1500);
+
+          getEl("converterMsg").style.color = "#15803d";
+          getEl("converterMsg").textContent =
+            "Saved '" + built.fileName + "'. Check your Downloads folder to share via WhatsApp, Xender, or Bluetooth.";
+        } catch (e) {
+          getEl("converterMsg").style.color = "#dc2626";
+          getEl("converterMsg").textContent =
+            "Direct download is restricted in this view. Open the file in Chrome to export.";
+        }
+      }
+
+      function shareCbtFile() {
+        var statusEl = getEl("shareStatus");
+        var built = buildFullHtmlDocument();
+        try {
+          if (typeof File !== "undefined" && navigator.canShare && navigator.share) {
+            var file = new File([built.doc], built.fileName, { type: "text/html" });
+            if (navigator.canShare({ files: [file] })) {
+              navigator.share({
+                title: built.fileName,
+                text: "Offline CBT Exam File: " + getEl("examSubtitle").textContent,
+                files: [file]
+              }).then(function () {
+                statusEl.style.color = "#16a34a";
+                statusEl.textContent = "CBT file shared successfully.";
+              }, function () {
+                downloadShareableHtml();
+              });
+              return;
+            }
+          }
+        } catch (e) {}
+
+        downloadShareableHtml();
+        statusEl.style.color = "#16a34a";
+        statusEl.textContent = "Prepared '" + built.fileName + "' for sharing via WhatsApp, Xender, or Bluetooth.";
+      }
+
+      function startExam() {
+        var nameVal = cleanSpaces(getEl("studentName").value);
+        var schoolVal = cleanSpaces(getEl("schoolName").value);
+        var classVal = cleanSpaces(getEl("studentClass").value);
+        var mins = parseInt(getEl("examDuration").value, 10);
+        var shouldShuffle = getEl("adminShuffleCheckbox").checked;
+
+        if (!nameVal || !schoolVal || !classVal) {
+          showError("Please enter Student Name, School Name, and Class before starting.");
+          return;
+        }
+
+        if (!QUESTIONS || !QUESTIONS.length) {
+          showError("No questions loaded in the CBT question bank.");
+          return;
+        }
+
+        showError("");
+        pendingAutoSubmit = false;
+        studentInfo = { name: nameVal, school: schoolVal, cls: classVal };
+        activeQuestions = cloneAndShuffleQuestions(QUESTIONS, shouldShuffle);
+
+        userAnswers = [];
+        for (var i = 0; i < activeQuestions.length; i++) {
+          userAnswers.push(null);
+        }
+        currentIndex = 0;
+
+        getEl("dispName").textContent = studentInfo.name;
+        getEl("dispSchool").textContent = studentInfo.school;
+        getEl("dispClass").textContent = studentInfo.cls;
+
+        getEl("loginScreen").className = "section hidden";
+        getEl("resultScreen").className = "section hidden";
+        getEl("historyScreen").className = "section hidden";
+        getEl("examScreen").className = "section";
+        getEl("toggleCalcBtn").className = "calc-toggle-btn";
+        getEl("calcPanel").className = "calc-box hidden";
+
+        if (timerInterval) {
+          clearInterval(timerInterval);
+        }
+        var timerBadge = getEl("timerDisplay");
+        if (mins > 0) {
+          remainingSeconds = mins * 60;
+          timerBadge.textContent = formatTime(remainingSeconds);
+          timerBadge.className = "timer-badge";
+          timerInterval = setInterval(function () {
+            remainingSeconds--;
+            timerBadge.textContent = formatTime(remainingSeconds);
+            if (remainingSeconds <= 0) {
+              clearInterval(timerInterval);
+              finalizeExam(true);
+            }
+          }, 1000);
+        } else {
+          timerBadge.textContent = "Untimed";
+          timerBadge.className = "timer-badge";
+        }
+
+        buildPalette();
+        renderQuestion();
+        window.scrollTo(0, 0);
+      }
+
+      function buildPalette() {
+        var palette = getEl("questionPalette");
+        palette.innerHTML = "";
+        for (var i = 0; i < activeQuestions.length; i++) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "palette-item";
+          btn.textContent = i + 1;
+          btn.setAttribute("data-idx", i);
+          onTap(btn, function () {
+            currentIndex = parseInt(this.getAttribute("data-idx"), 10);
+            renderQuestion();
+          });
+          palette.appendChild(btn);
+        }
+      }
+
+      function updatePalette() {
+        var items = getEl("questionPalette").children;
+        for (var i = 0; i < items.length; i++) {
+          var clsName = "palette-item";
+          if (userAnswers[i] !== null) {
+            clsName += " answered";
+          }
+          if (i === currentIndex) {
+            clsName += " current";
+          }
+          items[i].className = clsName;
+        }
+      }
+
+      function renderQuestion() {
+        var item = activeQuestions[currentIndex];
+        getEl("topicBadge").textContent = item.topic;
+        getEl("questionCounter").textContent = "Question " + (currentIndex + 1) + " of " + activeQuestions.length;
+        getEl("questionText").textContent = item.q;
+
+        var container = getEl("optionsContainer");
+        container.innerHTML = "";
+        var letters = ["A", "B", "C", "D"];
+
+        for (var i = 0; i < item.options.length; i++) {
+          var optBtn = document.createElement("button");
+          optBtn.type = "button";
+          optBtn.className = userAnswers[currentIndex] === i ? "option-btn selected" : "option-btn";
+          var prefix = letters[i] || (i + 1);
+          optBtn.textContent = prefix + ". " + item.options[i];
+          optBtn.setAttribute("data-opt", i);
+          onTap(optBtn, function () {
+            var chosen = parseInt(this.getAttribute("data-opt"), 10);
+            userAnswers[currentIndex] = chosen;
+            renderQuestion();
+          });
+          container.appendChild(optBtn);
+        }
+
+        getEl("prevBtn").disabled = (currentIndex === 0);
+        getEl("nextBtn").disabled = (currentIndex === activeQuestions.length - 1);
+        updatePalette();
+      }
+
+      function getGrade(pct) {
+        if (pct >= 75) return "A1 (Distinction)";
+        if (pct >= 70) return "B2 (Very Good)";
+        if (pct >= 65) return "B3 (Good)";
+        if (pct >= 50) return "C (Credit)";
+        if (pct >= 40) return "D/E (Pass)";
+        return "F9 (Fail)";
+      }
+
+      function finalizeExam(autoSubmitted) {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+        }
+
+        var score = 0;
+        var letters = ["A", "B", "C", "D"];
+        var reviewHtml = "";
+
+        for (var i = 0; i < activeQuestions.length; i++) {
+          var qObj = activeQuestions[i];
+          var chosen = userAnswers[i];
+          var isCorrect = (chosen === qObj.ans);
+          if (isCorrect) score++;
+
+          var chosenLabel = chosen !== null ? (letters[chosen] || (chosen + 1)) : "";
+          var ansLabel = letters[qObj.ans] || (qObj.ans + 1);
+          var yourText = chosen !== null ? (chosenLabel + ". " + qObj.options[chosen]) : "No Answer Selected";
+          var correctText = ansLabel + ". " + qObj.options[qObj.ans];
+
+          reviewHtml +=
+            '<div class="review-item ' + (isCorrect ? "review-correct" : "review-wrong") + '">' +
+              '<div style="font-weight: bold; margin-bottom: 4px;">' + (i + 1) + ". " + escapeHtml(qObj.q) + '</div>' +
+              '<div>Your Answer: <strong>' + escapeHtml(yourText) + '</strong></div>' +
+              (!isCorrect ? '<div style="color: #15803d; margin-top: 2px;">Correct Answer: <strong>' + escapeHtml(correctText) + '</strong></div>' : '') +
+            '</div>';
+        }
+
+        var total = activeQuestions.length;
+        var pct = total > 0 ? Math.round((score / total) * 100) : 0;
+        var grade = getGrade(pct);
+        var examTitle = getEl("examSubtitle").textContent;
+        var dateStr = new Date().toLocaleString();
+
+        getEl("finalScore").textContent = score + " / " + total;
+        getEl("finalPercent").textContent = pct + "% - Grade: " + grade;
+        getEl("resultMeta").innerHTML =
+          "<strong>Student:</strong> " + escapeHtml(studentInfo.name) +
+          " | <strong>Class:</strong> " + escapeHtml(studentInfo.cls) +
+          " | <strong>School:</strong> " + escapeHtml(studentInfo.school) +
+          (autoSubmitted ? " <em>(Auto-submitted on time-up)</em>" : "");
+        getEl("reviewContainer").innerHTML = reviewHtml;
+        getEl("resultShareStatus").textContent = "";
+
+        latestShareSummary =
+          getEl("mainSchoolHeading").textContent + " - CBT Result\n" +
+          "Exam: " + examTitle + "\n" +
+          "Name: " + studentInfo.name + "\n" +
+          "Class: " + studentInfo.cls + "\n" +
+          "School: " + studentInfo.school + "\n" +
+          "Score: " + score + " / " + total + " (" + pct + "%)\n" +
+          "Grade: " + grade + "\n" +
+          "Date: " + dateStr;
+
+        saveScoreToHistory({
+          name: studentInfo.name,
+          school: studentInfo.school,
+          cls: studentInfo.cls,
+          examTitle: examTitle,
+          scoreText: score + " / " + total,
+          pct: pct,
+          grade: grade,
+          dateStr: dateStr
+        });
+
+        getEl("examScreen").className = "section hidden";
+        getEl("historyScreen").className = "section hidden";
+        getEl("resultScreen").className = "section";
+        getEl("toggleCalcBtn").className = "calc-toggle-btn hidden";
+        getEl("calcPanel").className = "calc-box hidden";
+        getEl("timerDisplay").className = "timer-badge hidden";
+        window.scrollTo(0, 0);
+      }
+
+      function requestSubmitExam() {
+        if (pendingAutoSubmit) {
+          finalizeExam(true);
+          return;
+        }
+        var unanswered = 0;
+        for (var k = 0; k < userAnswers.length; k++) {
+          if (userAnswers[k] === null) unanswered++;
+        }
+        var proceed = true;
+        try {
+          var msg = unanswered > 0
+            ? "You still have " + unanswered + " unanswered question(s). Submit anyway?"
+            : "Are you sure you want to submit your test now?";
+          proceed = window.confirm(msg);
+        } catch (e) {
+          proceed = true;
+        }
+        if (proceed) {
+          finalizeExam(false);
+        }
+      }
+
+      function shareResultText() {
+        var statusEl = getEl("resultShareStatus");
+        if (!latestShareSummary) return;
+
+        try {
+          if (navigator.share) {
+            navigator.share({
+              title: "CBT Exam Result",
+              text: latestShareSummary
+            }).then(function () {
+              statusEl.style.color = "#16a34a";
+              statusEl.textContent = "Result shared.";
+            }, function () {});
+            return;
+          }
+        } catch (e) {}
+
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(latestShareSummary).then(function () {
+              statusEl.style.color = "#16a34a";
+              statusEl.textContent = "Result copied to clipboard! Paste into WhatsApp or SMS.";
+            }, function () {
+              statusEl.textContent = latestShareSummary;
+            });
+            return;
+          }
+        } catch (e2) {}
+
+        statusEl.textContent = latestShareSummary;
+      }
+
+      onTap(getEl("startBtn"), startExam);
+
+      onTap(getEl("prevBtn"), function () {
+        if (currentIndex > 0) {
+          currentIndex--;
+          renderQuestion();
+        }
+      });
+
+      onTap(getEl("nextBtn"), function () {
+        if (currentIndex < activeQuestions.length - 1) {
+          currentIndex++;
+          renderQuestion();
+        }
+      });
+
+      onTap(getEl("submitBtn"), requestSubmitExam);
+
+      onTap(getEl("retakeBtn"), function () {
+        getEl("resultScreen").className = "section hidden";
+        getEl("historyScreen").className = "section hidden";
+        getEl("examScreen").className = "section hidden";
+        getEl("loginScreen").className = "section";
+        getEl("studentName").value = "";
+        showError("");
+        window.scrollTo(0, 0);
+      });
+
+      onTap(getEl("shareResultBtn"), shareResultText);
+      onTap(getEl("shareAppBtn"), shareCbtFile);
+
+      onTap(getEl("historyBtn"), function () {
+        openHistoryScreen("loginScreen");
+      });
+
+      onTap(getEl("resultHistoryBtn"), function () {
+        openHistoryScreen("resultScreen");
+      });
+
+      onTap(getEl("closeHistoryBtn"), function () {
+        getEl("historyScreen").className = "section hidden";
+        getEl(previousScreenId).className = "section";
+        window.scrollTo(0, 0);
+      });
+
+      onTap(getEl("clearHistoryBtn"), function () {
+        getEl("confirmClearHistoryBox").className = "sub-box";
+        getEl("clearHistoryPassInput").value = "";
+        getEl("clearHistoryPassInput").focus();
+      });
+
+      onTap(getEl("cancelClearHistoryBtn"), function () {
+        getEl("confirmClearHistoryBox").className = "sub-box hidden";
+      });
+
+      onTap(getEl("confirmClearHistoryBtn"), confirmClearScoreHistory);
+
+      onTap(getEl("toggleTeacherBtn"), function () {
+        var panel = getEl("teacherPanel");
+        var authBox = getEl("adminAuthBox");
+        if (panel.className.indexOf("hidden") === -1) {
+          panel.className = "teacher-panel hidden";
+          return;
+        }
+        if (authBox.className.indexOf("hidden") === -1) {
+          authBox.className = "teacher-panel hidden";
+          return;
+        }
+        authBox.className = "teacher-panel";
+        getEl("adminPassInput").value = "";
+        getEl("adminPassInput").focus();
+      });
+
+      onTap(getEl("confirmAdminPassBtn"), function () {
+        var entered = getEl("adminPassInput").value;
+        var res = checkAdminPassword(entered);
+        if (res.locked) {
+          showError("Too many wrong admin attempts. Wait " + res.secsLeft + " seconds.");
+          return;
+        }
+        if (!res.ok) {
+          showError("Incorrect admin password.");
+          return;
+        }
+        showError("");
+        getEl("adminAuthBox").className = "teacher-panel hidden";
+        getEl("teacherPanel").className = "teacher-panel";
+      });
+
+      onTap(getEl("cancelAdminPassBtn"), function () {
+        getEl("adminAuthBox").className = "teacher-panel hidden";
+        getEl("adminPassInput").value = "";
+      });
+
+      onTap(getEl("openChangePassBtn"), toggleChangePasswordPopup);
+      onTap(getEl("cancelChangePassBtn"), function () {
+        getEl("changePassBox").className = "sub-box hidden";
+      });
+      onTap(getEl("changeAdminPassBtn"), handleChangeAdminPassword);
+      onTap(getEl("applyAdminSettingsBtn"), applyAdminSettings);
+      onTap(getEl("convertNowBtn"), convertQuestionsInApp);
+      onTap(getEl("downloadNewHtmlBtn"), downloadShareableHtml);
+
+      onTap(getEl("toggleCalcBtn"), function () {
+        var panel = getEl("calcPanel");
+        panel.className = (panel.className.indexOf("hidden") !== -1) ? "calc-box" : "calc-box hidden";
+      });
+
+      onTap(getEl("closeCalcBtn"), function () {
+        getEl("calcPanel").className = "calc-box hidden";
+      });
+
+      var calcButtons = document.querySelectorAll(".calc-btn, .calc-const-btn");
+      for (var b = 0; b < calcButtons.length; b++) {
+        onTap(calcButtons[b], function () {
+          var ins = this.getAttribute("data-insert");
+          var fn = this.getAttribute("data-fn");
+          var act = this.getAttribute("data-act");
+          if (ins !== null) appendToCalc(ins);
+          else if (fn !== null) appendToCalc(fn);
+          else if (act !== null) runCalcAction(act);
+        });
+      }
+    })();
+  </script>
+
+</body></html></template>
+
+  <script>
+    (function () {
+      var FILE_NAME = "pce_cbt_first_term_examination_gsm_repair.html";
+
+      function getExactCbtHtml() {
+        var tpl = document.getElementById("embeddedCbtSource");
+        if (!tpl) return "";
+        return tpl.innerHTML;
+      }
+
+      function triggerCbtDownload() {
+        var htmlContent = getExactCbtHtml();
+        var toast = document.getElementById("downloadToast");
+
+        try {
+          var blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+          var blobUrl = URL.createObjectURL(blob);
+
+          var link = document.createElement("a");
+          link.href = blobUrl;
+          link.download = FILE_NAME;
+          link.style.display = "none";
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+
+          setTimeout(function () {
+            try {
+              URL.revokeObjectURL(blobUrl);
+            } catch (err) {}
+          }, 2000);
+
+          if (toast) {
+            toast.classList.remove("hidden");
+          }
+        } catch (e) {
+          // Fallback to Data URL if Blob URL is restricted
+          var dataUrl = "data:text/html;charset=utf-8," + encodeURIComponent(htmlContent);
+          var fallbackLink = document.createElement("a");
+          fallbackLink.href = dataUrl;
+          fallbackLink.download = FILE_NAME;
+          document.body.appendChild(fallbackLink);
+          fallbackLink.click();
+          document.body.removeChild(fallbackLink);
+
+          if (toast) {
+            toast.classList.remove("hidden");
+          }
+        }
+      }
+
+      var downloadButtons = document.querySelectorAll('[data-download-trigger="true"]');
+      for (var i = 0; i < downloadButtons.length; i++) {
+        downloadButtons[i].addEventListener("click", triggerCbtDownload);
+      }
+    })();
+  </script>
+</body>
+</html>
