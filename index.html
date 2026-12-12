@@ -3,8 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   <meta name="google-site-verification" content="your-google9e58e52eea50e4f8.html" />
-  <title>pcecbt - Offline Computer-Based Testing Platform</title>
+  <title>pcecbt - Offline Computer-Based Testing &amp; JAMB CBT Platform</title>
+  <meta name="google-site-verification" content="google22f588ed4c5c3a03.html" />
+  <meta name="description" content="Download pcecbt Offline Computer-Based Testing (CBT) files: upload your own questions and answer of your choice " />
+  <meta name="keywords" content="pcecbt, offline CBT, JAMB offline CBT, GSM repair CBT, upload custom CBT questions, offline computer based test" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="pcecbt - Offline Computer-Based Testing &amp; JAMB CBT Platform" />
+  <meta property="og:description" content="Download standalone offline CBT HTML files for School Examinations and JAMB Practice, or upload your own custom subjects and questions with zero internet required." />
+  <meta property="og:type" content="website" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -91,21 +97,32 @@
       </a>
 
       <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600">
+        <a href="#packages" class="hover:text-blue-700 transition">CBT Downloads</a>
         <a href="#features" class="hover:text-blue-700 transition">Features</a>
         <a href="#how-it-works" class="hover:text-blue-700 transition">How It Works</a>
-        <a href="#package-details" class="hover:text-blue-700 transition">Included Exam</a>
       </nav>
 
-      <div class="flex items-center gap-3">
+      <div class="flex items-center gap-2.5">
         <button
           type="button"
-          data-download-trigger="true"
-          class="multicolor-download-btn px-4 py-2.5 rounded-xl text-sm font-semibold shadow-sm flex items-center gap-2 cursor-pointer"
+          data-download-target="gsm"
+          class="multicolor-download-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold shadow-sm flex items-center gap-1.5 cursor-pointer"
         >
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
           </svg>
-          <span>Download CBT</span>
+          <span>GSM CBT</span>
+        </button>
+
+        <button
+          type="button"
+          data-download-target="jamb"
+          class="multicolor-download-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold shadow-sm flex items-center gap-1.5 cursor-pointer"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+          </svg>
+          <span>JAMB CBT</span>
         </button>
       </div>
     </div>
@@ -116,7 +133,7 @@
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
       <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-100/80 border border-blue-200 text-blue-900 text-xs font-semibold mb-6">
         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-        100% Offline • Zero Internet Required • Single-File Portable App
+        100% Offline • School &amp; JAMB CBT Ready • Upload Your Own Questions &amp; Subjects
       </div>
 
       <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 max-w-4xl mx-auto leading-tight">
@@ -125,67 +142,176 @@
       </h1>
 
       <p class="mt-6 text-base sm:text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
-        Run full-featured school examinations and practice tests anywhere—even without Wi-Fi or mobile data. Download the complete standalone CBT application file and open it directly in any browser on mobile phones, tablets, or desktop computers.
+        Run full-featured school examinations and <strong>JAMB Offline CBT</strong> practice tests anywhere—even without Wi-Fi or mobile data. Download either standalone CBT file below, or <strong>upload your own questions and subjects of your choice</strong> directly inside the app.
       </p>
 
-      <!-- Primary CTA Download Area -->
+      <!-- Dual Primary CTA Download Buttons -->
       <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
         <button
           type="button"
-          id="primaryDownloadBtn"
-          data-download-trigger="true"
-          class="multicolor-download-btn w-full sm:w-auto px-8 py-4 rounded-2xl text-base sm:text-lg font-bold shadow-lg flex items-center justify-center gap-3 cursor-pointer"
+          id="primaryDownloadGsmBtn"
+          data-download-target="gsm"
+          class="multicolor-download-btn w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-bold shadow-lg flex items-center justify-center gap-2.5 cursor-pointer"
         >
-          <svg class="w-6 h-6 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
           </svg>
-          <span>Download Offline CBT File (.html)</span>
+          <span>Download GSM Repair CBT (.html)</span>
         </button>
 
-        <a
-          href="#features"
-          class="w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-semibold text-slate-700 bg-white border border-slate-200 hover:border-slate-300 hover:bg-slate-50 transition shadow-sm"
+        <button
+          type="button"
+          id="primaryDownloadJambBtn"
+          data-download-target="jamb"
+          class="multicolor-download-btn w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-bold shadow-lg flex items-center justify-center gap-2.5 cursor-pointer"
         >
-          Explore Capabilities
-        </a>
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+          </svg>
+          <span>Download JAMB Offline CBT (.html)</span>
+        </button>
       </div>
 
       <!-- Download Feedback Banner -->
       <div id="downloadToast" class="hidden mt-5 max-w-xl mx-auto px-4 py-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm font-medium shadow-sm">
-        Downloading <strong>pce_cbt_first_term_examination_gsm_repair.html</strong>... Open the downloaded file in Chrome, Safari, or Edge to begin testing offline!
+        Downloading <strong id="downloadedFileNameLabel">CBT file</strong>... Open the downloaded file in Chrome, Safari, or Edge to begin testing offline or upload your own questions and subjects!
       </div>
 
       <p class="mt-4 text-xs text-slate-500">
-        File: <code class="bg-slate-100 px-1.5 py-0.5 rounded text-slate-700 font-mono">pce_cbt_first_term_examination_gsm_repair.html</code> • Ready to share via WhatsApp, Xender, or Bluetooth
+        Both standalone HTML files work 100% offline • Upload your own questions &amp; subjects of your choice • Share via WhatsApp, Xender, or Bluetooth
       </p>
 
       <!-- App Preview Mockup Card -->
       <div class="mt-14 max-w-4xl mx-auto bg-white rounded-3xl border border-slate-200/90 shadow-xl overflow-hidden text-left">
         <div class="bg-blue-950 text-white px-6 py-4 flex flex-wrap items-center justify-between gap-3">
           <div>
-            <div class="text-base font-bold">PCE-CBT</div>
-            <div class="text-xs text-blue-200">First Term Examination - GSM REPAIR (60 Questions Ready)</div>
+            <div class="text-base font-bold">PCE-CBT &amp; ATHEN STAR BLESSED ACADEMY</div>
+            <div class="text-xs text-blue-200">GSM Repair Exam (60 Questions) &amp; JAMB Offline CBT (200 Questions + Custom Upload)</div>
           </div>
           <div class="flex items-center gap-2">
             <span class="px-3 py-1 rounded-full bg-white text-blue-950 text-xs font-bold">Calculator</span>
-            <span class="px-3 py-1 rounded-full bg-blue-900 border border-blue-400 text-xs font-bold">30:00</span>
+            <span class="px-3 py-1 rounded-full bg-blue-900 border border-blue-400 text-xs font-bold">Offline Ready</span>
           </div>
         </div>
         <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-3 gap-6 bg-slate-50/60">
           <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
             <div class="text-xs font-bold uppercase tracking-wider text-blue-700 mb-1">Student Portal</div>
             <div class="font-bold text-slate-900">Quick Registration</div>
-            <p class="text-xs text-slate-600 mt-1">Students enter Name, School, Class, and select timed or untimed practice mode.</p>
+            <p class="text-xs text-slate-600 mt-1">Students enter Name, School/Reg. No., select timed or untimed mode, or switch across subject tabs.</p>
           </div>
           <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
             <div class="text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">Exam Engine</div>
-            <div class="font-bold text-slate-900">60-Question Palette</div>
-            <p class="text-xs text-slate-600 mt-1">Instant jump grid, auto-submit on timeout, and scientific degree calculator.</p>
+            <div class="font-bold text-slate-900">Interactive Question Grid</div>
+            <p class="text-xs text-slate-600 mt-1">Instant jump palette, auto-submit on timeout, instant grading, and scientific degree calculator.</p>
           </div>
           <div class="bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
             <div class="text-xs font-bold uppercase tracking-wider text-purple-700 mb-1">Teacher Admin</div>
-            <div class="font-bold text-slate-900">Built-In Question Builder</div>
-            <p class="text-xs text-slate-600 mt-1">Paste raw questions &amp; answers to generate new shareable offline exam files.</p>
+            <div class="font-bold text-slate-900">Upload Your Own Subjects &amp; Qs</div>
+            <p class="text-xs text-slate-600 mt-1">Paste your own raw questions &amp; answers for any subject of your choice and export new shareable CBT files.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Both Included Downloadable Packages Section -->
+  <section id="packages" class="py-20 bg-slate-50 border-t border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Ready-to-Download Offline CBT Packages</h2>
+        <p class="mt-3 text-slate-600 text-base">
+          Choose and download either standalone offline CBT file below—or open Admin Setup inside either file to upload your own questions and subjects of your choice.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Package 1: Existing GSM Repair CBT -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-lg flex flex-col justify-between">
+          <div>
+            <div class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-800 text-xs font-bold mb-3">
+              CBT Package 1 • School Examination
+            </div>
+            <h3 class="text-2xl font-extrabold text-slate-900">First Term Examination - GSM REPAIR</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Pre-loaded with 60 multiple-choice questions covering computer input/output devices, peripherals, internal hardware components, and system architecture.
+            </p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>60 Complete Questions</strong> with verified answer key</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Selectable Timers:</strong> 20, 25, 30, 40 mins or Untimed Practice</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Question Shuffle &amp; Admin Builder</strong> to add your own questions</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>File:</strong> <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">pce_cbt_first_term_examination_gsm_repair.html</code></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8">
+            <button
+              type="button"
+              data-download-target="gsm"
+              class="multicolor-download-btn w-full py-4 px-6 rounded-2xl text-base font-bold shadow-md flex items-center justify-center gap-2.5 cursor-pointer"
+            >
+              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+              </svg>
+              <span>Download GSM Repair CBT (.html)</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Package 2: Newly Added JAMB Offline CBT -->
+        <div class="bg-white rounded-3xl p-8 border border-blue-200 shadow-lg flex flex-col justify-between">
+          <div>
+            <div class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold mb-3">
+              CBT Package 2 • JAMB Offline CBT + Multi-Subject Upload
+            </div>
+            <h3 class="text-2xl font-extrabold text-slate-900">ATHEN STAR BLESSED ACADEMY — JAMB Offline CBT</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Pre-loaded with <strong>200 JAMB-style multiple-choice questions</strong> across 4 subjects—plus a multi-subject converter so you can upload your own questions and subjects of your choice anytime.
+            </p>
+
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>4 JAMB Subjects Ready (200 Qs):</strong> English Language, Economics, Financial Accounting &amp; Government</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>Upload Your Own Questions &amp; Subjects:</strong> Customize up to 4 subjects of your choice (1–100 Qs each)</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>120-Minute JAMB Timer</strong>, subject switcher tabs &amp; printable result slip</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-600 font-bold">✓</span>
+                <span><strong>File:</strong> <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded break-all">athen_star_blessed_academy_computer_based_examination_offline_for_jamb.html</code></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8">
+            <button
+              type="button"
+              data-download-target="jamb"
+              class="multicolor-download-btn w-full py-4 px-6 rounded-2xl text-base font-bold shadow-md flex items-center justify-center gap-2.5 cursor-pointer"
+            >
+              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
+              </svg>
+              <span>Download JAMB Offline CBT (.html)</span>
+            </button>
           </div>
         </div>
       </div>
@@ -198,7 +324,7 @@
       <div class="text-center max-w-2xl mx-auto mb-14">
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Everything Needed for Seamless Offline Exams</h2>
         <p class="mt-3 text-slate-600 text-base">
-          Engineered specifically for schools, training centers, and students to conduct assessments without network interruptions.
+          Engineered specifically for schools, training centers, and JAMB candidates to conduct assessments without network interruptions.
         </p>
       </div>
 
@@ -212,7 +338,7 @@
           </div>
           <h3 class="text-lg font-bold text-slate-900">100% Offline Operation</h3>
           <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Zero server dependencies or internet data required. Once downloaded, the HTML application runs locally on any device forever.
+            Zero server dependencies or internet data required. Once downloaded, either HTML application runs locally on any device forever.
           </p>
         </div>
 
@@ -249,9 +375,9 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
             </svg>
           </div>
-          <h3 class="text-lg font-bold text-slate-900">Admin Question Builder</h3>
+          <h3 class="text-lg font-bold text-slate-900">Upload Your Own Questions &amp; Subjects</h3>
           <p class="mt-2 text-sm text-slate-600 leading-relaxed">
-            Password-protected teacher setup allows pasting raw questions and answer keys to export customized shareable CBT HTML files.
+            Unlock the Admin / Examiner setup inside the downloaded file to upload your own questions and subjects of your choice, then export a new shareable offline HTML file.
           </p>
         </div>
 
@@ -284,84 +410,33 @@
     </div>
   </section>
 
-  <!-- How It Works & Included Package -->
+  <!-- How It Works -->
   <section id="how-it-works" class="py-20 bg-slate-50 border-t border-slate-200/70">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div>
-          <h2 class="text-3xl font-extrabold text-slate-900">How to Use pcecbt Offline</h2>
-          <p class="mt-3 text-slate-600">
-            Get started in three simple steps without installing heavy software or configuring servers.
-          </p>
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center">
+        <h2 class="text-3xl font-extrabold text-slate-900">How to Use pcecbt Offline</h2>
+        <p class="mt-3 text-slate-600">
+          Get started in three simple steps without installing heavy software or configuring servers.
+        </p>
+      </div>
 
-          <div class="mt-8 space-y-6">
-            <div class="flex gap-4">
-              <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center shrink-0">1</div>
-              <div>
-                <h4 class="font-bold text-slate-900">Download the Standalone HTML File</h4>
-                <p class="text-sm text-slate-600 mt-1">Click any download button on this page to save <code class="text-xs bg-slate-200/80 px-1.5 py-0.5 rounded">pce_cbt_first_term_examination_gsm_repair.html</code> to your device.</p>
-              </div>
-            </div>
-
-            <div class="flex gap-4">
-              <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center shrink-0">2</div>
-              <div>
-                <h4 class="font-bold text-slate-900">Open in Any Browser or Share Offline</h4>
-                <p class="text-sm text-slate-600 mt-1">Tap the file in your Downloads folder to launch in Chrome, Safari, or Edge—or send it directly to students via WhatsApp, Xender, or Bluetooth.</p>
-              </div>
-            </div>
-
-            <div class="flex gap-4">
-              <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center shrink-0">3</div>
-              <div>
-                <h4 class="font-bold text-slate-900">Take Exams or Customize Questions</h4>
-                <p class="text-sm text-slate-600 mt-1">Students can start testing immediately, while teachers can unlock Admin Setup to load custom subjects and export new exam files.</p>
-              </div>
-            </div>
-          </div>
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center mb-4">1</div>
+          <h4 class="font-bold text-slate-900">Download Your Preferred CBT File</h4>
+          <p class="text-sm text-slate-600 mt-1.5">Click either the <strong>GSM Repair CBT</strong> or <strong>JAMB Offline CBT</strong> download button to save the standalone HTML file to your device.</p>
         </div>
 
-        <!-- Package Details Card -->
-        <div id="package-details" class="bg-white rounded-3xl p-8 border border-slate-200 shadow-lg">
-          <div class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-800 text-xs font-bold mb-3">
-            Ready-to-Run CBT Package
-          </div>
-          <h3 class="text-2xl font-extrabold text-slate-900">First Term Examination - GSM REPAIR</h3>
-          <p class="mt-2 text-sm text-slate-600">
-            Pre-loaded with 60 multiple-choice questions covering computer input/output devices, peripherals, internal hardware components, and system architecture.
-          </p>
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center mb-4">2</div>
+          <h4 class="font-bold text-slate-900">Open in Any Browser or Share Offline</h4>
+          <p class="text-sm text-slate-600 mt-1.5">Tap the file in your Downloads folder to launch in Chrome, Safari, or Edge—or share it with students via WhatsApp, Xender, or Bluetooth.</p>
+        </div>
 
-          <ul class="mt-6 space-y-3 text-sm text-slate-700">
-            <li class="flex items-center gap-2.5">
-              <span class="text-emerald-600 font-bold">✓</span>
-              <span><strong>60 Complete Questions</strong> with verified answer key</span>
-            </li>
-            <li class="flex items-center gap-2.5">
-              <span class="text-emerald-600 font-bold">✓</span>
-              <span><strong>Selectable Timers:</strong> 20, 25, 30, 40 mins or Untimed Practice</span>
-            </li>
-            <li class="flex items-center gap-2.5">
-              <span class="text-emerald-600 font-bold">✓</span>
-              <span><strong>Question Shuffle Option</strong> &amp; instant answer review</span>
-            </li>
-            <li class="flex items-center gap-2.5">
-              <span class="text-emerald-600 font-bold">✓</span>
-              <span><strong>Self-Contained Single File</strong> (No external scripts needed)</span>
-            </li>
-          </ul>
-
-          <div class="mt-8">
-            <button
-              type="button"
-              data-download-trigger="true"
-              class="multicolor-download-btn w-full py-4 px-6 rounded-2xl text-base font-bold shadow-md flex items-center justify-center gap-2.5 cursor-pointer"
-            >
-              <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3" />
-              </svg>
-              <span>Download pce_cbt_first_term_examination_gsm_repair.html</span>
-            </button>
-          </div>
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+          <div class="w-9 h-9 rounded-full bg-blue-900 text-white font-bold flex items-center justify-center mb-4">3</div>
+          <h4 class="font-bold text-slate-900">Take Exams or Upload Custom Questions</h4>
+          <p class="text-sm text-slate-600 mt-1.5">Students can test immediately, while teachers or candidates can unlock Admin Setup to upload custom questions and subjects of their choice.</p>
         </div>
       </div>
     </div>
@@ -382,9 +457,9 @@
     </div>
   </footer>
 
-  <!-- Exact Embedded Offline CBT HTML Source (Stored safely inside non-executed template tag) -->
-  <template id="embeddedCbtSource"><!DOCTYPE html>
-<html lang="en"><head>
+  <!-- Embedded Offline CBT HTML File 1: First Term Examination - GSM REPAIR (Original Preserved) -->
+  <template id="embeddedGsmCbtSource">
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PCE_CBT.com</title>
@@ -862,8 +937,8 @@
       border-radius: 8px;
     }
   </style>
-</head>
-<body>
+
+
 
   <div class="container">
     <!-- HEADER -->
@@ -2678,21 +2753,4381 @@
     })();
   </script>
 
+</template>
+
+  <!-- Embedded Offline CBT HTML File 2: Athen Star Blessed Academy JAMB Offline CBT (Added) -->
+  <template id="embeddedJambCbtSource"><!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCE-CBT | Official Computer-Based Examination Portal</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: rgba(30, 58, 138, 0.15);
+    }
+    body {
+      font-family: "Segoe UI", Roboto, Arial, Helvetica, sans-serif;
+      background-color: #e2e8f0;
+      color: #0f172a;
+      line-height: 1.5;
+      padding: 14px;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.1);
+      overflow: hidden;
+    }
+    .header {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 20px 24px;
+      border-bottom: 4px solid #d97706;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .header-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .crest-badge {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #ffffff;
+      color: #1e3a8a;
+      border: 2px solid #f59e0b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+    .header h1 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+    .header p {
+      font-size: 0.88rem;
+      color: #e2e8f0;
+    }
+    .motto-line {
+      font-size: 0.78rem;
+      color: #fcd34d;
+      margin-top: 2px;
+    }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .timer-badge {
+      background: #0f172a;
+      border: 2px solid #60a5fa;
+      color: #ffffff;
+      padding: 7px 16px;
+      border-radius: 6px;
+      font-family: monospace;
+      font-weight: bold;
+      font-size: 1.05rem;
+      letter-spacing: 1px;
+    }
+    .timer-badge.warning {
+      background: #991b1b;
+      border-color: #fca5a5;
+      color: #ffffff;
+    }
+    .calc-toggle-btn {
+      background: #f8fafc;
+      color: #0f172a;
+      border: 1px solid #cbd5e1;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 0.85rem;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .section {
+      padding: 22px 24px;
+    }
+    .hidden {
+      display: none !important;
+    }
+    .official-banner {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid #1e3a8a;
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+      color: #1e293b;
+    }
+    .official-banner-title {
+      font-weight: 700;
+      color: #1e3a8a;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+    .checkbox-row input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      cursor: pointer;
+    }
+    .checkbox-row label {
+      margin-bottom: 0;
+      cursor: pointer;
+    }
+    label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 6px;
+      font-size: 0.88rem;
+      color: #1e293b;
+    }
+    input[type="text"],
+    input[type="number"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      font-size: 0.96rem;
+      background: #f8fafc;
+      font-family: inherit;
+      color: #0f172a;
+    }
+    textarea {
+      min-height: 165px;
+      font-family: monospace;
+      font-size: 0.85rem;
+    }
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #1e3a8a;
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.12);
+    }
+    .error-msg {
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      border-left: 4px solid #dc2626;
+      color: #991b1b;
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      touch-action: manipulation;
+      user-select: none;
+    }
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: #1e3a8a;
+      color: #ffffff;
+      width: 100%;
+    }
+    .btn-primary:active {
+      background: #172554;
+    }
+    .btn-secondary {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+    .btn-success {
+      background: #15803d;
+      color: #ffffff;
+    }
+    .btn-danger {
+      background: #b91c1c;
+      color: #ffffff;
+    }
+    .btn-outline {
+      background: #ffffff;
+      color: #1e3a8a;
+      border: 1px solid #93c5fd;
+    }
+    .action-row {
+      margin-top: 12px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .action-row .btn {
+      flex: 1;
+      min-width: 140px;
+      font-size: 0.88rem;
+      padding: 10px 12px;
+    }
+    .teacher-panel {
+      margin-top: 22px;
+      padding: 18px;
+      background: #f8fafc;
+      border: 2px solid #94a3b8;
+      border-radius: 8px;
+    }
+    .teacher-panel h3 {
+      font-size: 1rem;
+      color: #0f172a;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 6px;
+    }
+    .admin-contact-box {
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      font-size: 0.85rem;
+      color: #0f172a;
+    }
+    .sub-box {
+      margin-top: 12px;
+      margin-bottom: 16px;
+      padding: 14px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+    }
+    .four-subj-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .teacher-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .teacher-btns .btn {
+      flex: 1;
+      min-width: 155px;
+      font-size: 0.88rem;
+      padding: 10px 12px;
+    }
+    .student-bar {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      font-size: 0.86rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .progress-pill {
+      background: #dbeafe;
+      color: #1e3a8a;
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.8rem;
+    }
+    .subject-tabs-wrapper {
+      margin-bottom: 16px;
+      border-bottom: 2px solid #cbd5e1;
+      padding-bottom: 10px;
+    }
+    .subject-tabs-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #475569;
+      margin-bottom: 6px;
+    }
+    .subject-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .subject-tab-btn {
+      padding: 9px 14px;
+      border: 1px solid #94a3b8;
+      border-radius: 6px;
+      background: #f8fafc;
+      color: #0f172a;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .subject-tab-btn.active {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-color: #1e3a8a;
+      box-shadow: 0 2px 6px rgba(30, 58, 138, 0.25);
+    }
+    .subject-tab-btn.completed-tab {
+      border-color: #15803d;
+    }
+    .calc-box {
+      background: #0f172a;
+      color: #f8fafc;
+      border: 2px solid #334155;
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .calc-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: #93c5fd;
+    }
+    .calc-screen {
+      width: 100%;
+      background: #1e293b;
+      color: #ffffff;
+      border: 1px solid #475569;
+      border-radius: 6px;
+      padding: 10px;
+      font-family: monospace;
+      font-size: 1.05rem;
+      text-align: right;
+      margin-bottom: 6px;
+    }
+    .calc-result {
+      font-family: monospace;
+      font-size: 0.92rem;
+      color: #4ade80;
+      text-align: right;
+      margin-bottom: 10px;
+      min-height: 20px;
+    }
+    .calc-constants {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .calc-const-btn {
+      background: #1e3a8a;
+      color: #dbeafe;
+      border: 1px solid #3b82f6;
+      border-radius: 5px;
+      padding: 6px 8px;
+      font-size: 0.78rem;
+      font-weight: bold;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+    .calc-btn {
+      padding: 10px 4px;
+      border: none;
+      border-radius: 5px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      cursor: pointer;
+      background: #334155;
+      color: #ffffff;
+      touch-action: manipulation;
+    }
+    .calc-btn.op { background: #2563eb; }
+    .calc-btn.fn { background: #1e293b; border: 1px solid #475569; color: #bae6fd; }
+    .calc-btn.clr { background: #dc2626; }
+    .calc-btn.eq { background: #16a34a; }
+    .question-box {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+    .topic-tag {
+      display: inline-block;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+    .question-text {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: #0f172a;
+    }
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      padding: 13px 15px;
+      border: 2px solid #cbd5e1;
+      border-radius: 6px;
+      background: #ffffff;
+      font-size: 0.96rem;
+      color: #0f172a;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+    .option-btn.selected {
+      border-color: #1e3a8a;
+      background: #eff6ff;
+      font-weight: 700;
+    }
+    .nav-controls {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .nav-controls .btn {
+      flex: 1;
+      min-width: 110px;
+    }
+    .palette-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 8px;
+    }
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+    }
+    @media (min-width: 540px) {
+      .palette-grid {
+        grid-template-columns: repeat(10, 1fr);
+      }
+    }
+    .palette-item {
+      padding: 8px 0;
+      border: 1px solid #cbd5e1;
+      border-radius: 5px;
+      background: #f8fafc;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      touch-action: manipulation;
+    }
+    .palette-item.answered {
+      background: #1e3a8a;
+      color: #ffffff;
+      border-color: #1e3a8a;
+    }
+    .palette-item.current {
+      outline: 2px solid #d97706;
+      outline-offset: 1px;
+    }
+    .score-card {
+      text-align: center;
+      background: #f8fafc;
+      border: 2px solid #1e3a8a;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+    .slip-label {
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #475569;
+    }
+    .score-big {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      margin: 6px 0;
+    }
+    .breakdown-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .breakdown-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #1e3a8a;
+      border-radius: 6px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+    }
+    .share-box {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+    .share-box .btn {
+      flex: 1;
+      min-width: 140px;
+    }
+    .review-item {
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 12px;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+    .review-correct {
+      border-left: 5px solid #15803d;
+      background: #f0fdf4;
+    }
+    .review-wrong {
+      border-left: 5px solid #b91c1c;
+      background: #fef2f2;
+    }
+    .history-card {
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      background: #f8fafc;
+      font-size: 0.9rem;
+    }
+    .history-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-weight: bold;
+      color: #1e3a8a;
+    }
+    .history-empty {
+      text-align: center;
+      padding: 24px;
+      color: #64748b;
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+    }
+    .footer-bar {
+      background: #f8fafc;
+      border-top: 1px solid #cbd5e1;
+      padding: 10px 20px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: #475569;
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .container { box-shadow: none; border: none; max-width: 100%; }
+      .share-box, .footer-bar { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- OFFICIAL INSTITUTIONAL HEADER -->
+    <div class="header">
+      <div class="header-brand">
+        <div class="crest-badge">CBT</div>
+        <div>
+          <h1 id="mainSchoolHeading">ATHEN STAR BLESSED ACADEMY</h1>
+          <p id="examSubtitle">COMPUTER BASED EXAMINATION OFFLINE FOR JAMB.</p>
+          <div class="motto-line"><em>“Have Faith In God” and Think Big!</em></div>
+        </div>
+      </div>
+      <div class="header-right">
+        <button type="button" id="toggleCalcBtn" class="calc-toggle-btn hidden">Calculator</button>
+        <div id="timerDisplay" class="timer-badge hidden">30:00</div>
+      </div>
+    </div>
+
+    <!-- 1. CANDIDATE ACCREDITATION SCREEN -->
+    <div id="loginScreen" class="section">
+      <div id="loginError" class="error-msg hidden">Please enter Candidate Full Name before starting.</div>
+
+      <div class="official-banner">
+        <div class="official-banner-title">Candidate Examination Instructions</div>
+        <div id="studentExamNotice">1. Enter your Candidate Full Name and click <strong>Proceed to Examination Hall</strong>.<br>2. Duration: <strong>120 Minutes</strong>. Inside the exam hall, click any subject tab at the top to jump straight to the subject of your choice.<br>3. Available Subjects: <strong>ENGLISH LANGUAGE (50 Qs) | ECONOMICS (50 Qs) | FINANCIAL ACCOUNTING (50 Qs) | GOVERMENT (50 Qs)</strong></div>
+      </div>
+
+      <div class="form-grid-2">
+        <div class="form-group">
+          <label for="studentName">Candidate Full Name *</label>
+          <input type="text" id="studentName" placeholder="Surname First (e.g. Baze Wilson)">
+        </div>
+
+        <div class="form-group">
+          <label for="candidateRegNo">Examination / Reg. Number (Optional)</label>
+          <input type="text" id="candidateRegNo" placeholder="e.g. PCE/2026/001">
+        </div>
+      </div>
+
+      <button type="button" id="startBtn" class="btn btn-primary">Start Examination</button>
+
+      <div class="action-row">
+        <button type="button" id="historyBtn" class="btn btn-outline">Score History</button>
+        <button type="button" id="shareAppBtn" class="btn btn-outline">Share CBT File</button>
+        <button type="button" id="toggleTeacherBtn" class="btn btn-secondary">Examiner / Admin Setup</button>
+      </div>
+      <p id="shareStatus" style="font-size: 0.82rem; color: #15803d; margin-top: 8px; font-weight: bold; text-align: center;"></p>
+
+      <!-- IN-PAGE ADMIN PASSWORD BOX -->
+      <div id="adminAuthBox" class="teacher-panel hidden" style="margin-top: 14px;">
+        <h3>Examiner / Admin Authentication</h3>
+        <div class="form-group">
+          <label for="adminPassInput">Admin Password</label>
+          <input type="password" id="adminPassInput" placeholder="Enter admin password (default: 945766)">
+        </div>
+        <div class="teacher-btns">
+          <button type="button" id="confirmAdminPassBtn" class="btn btn-primary">Unlock Admin Setup</button>
+          <button type="button" id="cancelAdminPassBtn" class="btn btn-secondary">Cancel</button>
+        </div>
+      </div>
+
+      <!-- ADMIN / TEACHER SETUP PANEL -->
+      <div id="teacherPanel" class="teacher-panel hidden">
+        <h3>Examiner &amp; Admin Control Panel</h3>
+
+        <div class="admin-contact-box">
+          <strong>Technical Support:</strong> WhatsApp: <strong>09044186277</strong> | Email: <strong>bazewilson2@gmail.com</strong>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="form-group">
+            <label for="adminSchoolHeadingInput">Institution / School Name (Header H1)</label>
+            <input type="text" id="adminSchoolHeadingInput" value="ATHEN STAR BLESSED ACADEMY" placeholder="Enter institution name">
+          </div>
+
+          <div class="form-group">
+            <label for="adminTimerMinutesInput">Examination Duration (Minutes — 0 for Untimed)</label>
+            <input type="number" id="adminTimerMinutesInput" min="0" max="300" value="120">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="newSubtitleInput">Examination Title (Session, Term &amp; Class)</label>
+          <input type="text" id="newSubtitleInput" value="First Term Examination - Computer &amp; Technical Studies">
+        </div>
+
+        <div class="sub-box">
+          <h3 style="margin-bottom: 8px;">Configure Subjects (Up to 4 Subjects — Max 100 Questions Each)</h3>
+          <div class="four-subj-grid">
+            <div class="form-group" style="margin-bottom: 4px;">
+              <label for="subjectSlot1">Subject 1</label>
+              <input type="text" id="subjectSlot1" value="ENGLISH LANGUAGE" placeholder="Subject 1 name">
+            </div>
+            <div class="form-group" style="margin-bottom: 4px;">
+              <label for="subjectSlot2">Subject 2</label>
+              <input type="text" id="subjectSlot2" value="ECONOMICS" placeholder="Subject 2 name">
+            </div>
+            <div class="form-group" style="margin-bottom: 4px;">
+              <label for="subjectSlot3">Subject 3</label>
+              <input type="text" id="subjectSlot3" value="FINANCIAL ACCOUNTING" placeholder="Subject 3 name">
+            </div>
+            <div class="form-group" style="margin-bottom: 4px;">
+              <label for="subjectSlot4">Subject 4</label>
+              <input type="text" id="subjectSlot4" value="GOVERMENT" placeholder="Subject 4 name">
+            </div>
+          </div>
+          <p style="font-size: 0.78rem; color: #475569;">
+            Leave unused slots blank. Click <strong>Save Settings</strong> after editing subject names or duration.
+          </p>
+        </div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="adminShuffleCheckbox" checked="checked">
+          <label for="adminShuffleCheckbox">Randomize Question Order Within Each Subject</label>
+        </div>
+
+        <div class="teacher-btns" style="margin-bottom: 12px;">
+          <button type="button" id="applyAdminSettingsBtn" class="btn btn-secondary">Save Settings</button>
+          <button type="button" id="openChangePassBtn" class="btn btn-outline">Change Admin Password</button>
+        </div>
+        <p id="passChangeMsg" style="font-size: 0.84rem; margin-bottom: 10px; font-weight: bold; color: #15803d;">Admin password updated! Click 'Download Shareable .html' to save permanently.</p>
+
+        <div id="changePassBox" class="sub-box hidden">
+          <h3 style="margin-bottom: 8px;">Change Admin Password</h3>
+          <div class="form-group">
+            <label for="currentAdminPassInput">Current Password</label>
+            <input type="password" id="currentAdminPassInput" placeholder="Enter current password">
+          </div>
+          <div class="form-group">
+            <label for="newAdminPassInput">New Password (minimum 4 characters)</label>
+            <input type="password" id="newAdminPassInput" placeholder="Enter new password">
+          </div>
+          <div class="form-group">
+            <label for="confirmNewAdminPassInput">Confirm New Password</label>
+            <input type="password" id="confirmNewAdminPassInput" placeholder="Re-enter new password">
+          </div>
+          <div class="teacher-btns">
+            <button type="button" id="changeAdminPassBtn" class="btn btn-primary">Update Password</button>
+            <button type="button" id="cancelChangePassBtn" class="btn btn-secondary">Close</button>
+          </div>
+        </div>
+
+        <div class="sub-box">
+          <h3 style="margin-bottom: 8px;">Raw Question to CBT Converter (1–100 Questions per Subject)</h3>
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="targetSubjectSelect">Select Subject for Questions</label>
+              <select id="targetSubjectSelect"><option value="ENGLISH LANGUAGE">Subject 1: ENGLISH LANGUAGE (50/100 Qs)</option><option value="ECONOMICS">Subject 2: ECONOMICS (50/100 Qs)</option><option value="FINANCIAL ACCOUNTING">Subject 3: FINANCIAL ACCOUNTING (50/100 Qs)</option><option value="GOVERMENT">Subject 4: GOVERMENT (50/100 Qs)</option></select>
+            </div>
+            <div class="form-group">
+              <label for="importModeSelect">Import Mode</label>
+              <select id="importModeSelect">
+                <option value="replace">Replace Questions in Selected Subject Only (Up to 100)</option>
+                <option value="append">Append to Selected Subject (Up to 100 Total)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="defaultTopicInput">Default Topic / Section Tag</label>
+            <input type="text" id="defaultTopicInput" value="General">
+          </div>
+
+          <div class="form-group">
+            <label for="rawPasteBox">Paste Raw Questions (1–100) &amp; Answer Key for Selected Subject:</label>
+            <textarea id="rawPasteBox" placeholder="Paste raw questions 1-100, options A-D, and Answer Key (e.g. 1. A  2. B ... 100. D)..."></textarea>
+          </div>
+
+          <div class="teacher-btns">
+            <button type="button" id="convertNowBtn" class="btn btn-primary">1. Convert to CBT (1–100)</button>
+            <button type="button" id="clearSubjectQsBtn" class="btn btn-danger">Clear Selected Subject</button>
+            <button type="button" id="downloadNewHtmlBtn" class="btn btn-success">2. Download Shareable .html</button>
+          </div>
+        </div>
+
+        <p id="converterMsg" style="font-size: 0.85rem; color: #15803d; margin-top: 8px; font-weight: bold;"></p>
+      </div>
+    </div>
+
+    <!-- 2. EXAMINATION SCREEN -->
+    <div id="examScreen" class="section hidden">
+      <div class="student-bar">
+        <div>
+          <strong>Candidate:</strong> <span id="dispName"></span>
+          <span id="dispRegBadge"></span> |
+          <strong>Institution:</strong> <span id="dispSchool"></span>
+        </div>
+        <span id="overallProgressBadge" class="progress-pill">Answered: 0 / 0</span>
+      </div>
+
+      <!-- SUBJECT SWITCHER TABS -->
+      <div class="subject-tabs-wrapper">
+        <div class="subject-tabs-label">Select &amp; Jump to Any Subject Below:</div>
+        <div id="subjectTabsBar" class="subject-tabs"></div>
+      </div>
+
+      <!-- BUILT-IN SCIENTIFIC CALCULATOR -->
+      <div id="calcPanel" class="calc-box hidden">
+        <div class="calc-header">
+          <span>Scientific Calculator (Degree Mode)</span>
+          <button type="button" id="closeCalcBtn" class="calc-const-btn">Hide</button>
+        </div>
+        <input type="text" id="calcDisplay" class="calc-screen" value="" placeholder="0" readonly="">
+        <div id="calcResultLine" class="calc-result">Ans: 0</div>
+        <div class="calc-constants">
+          <button type="button" class="calc-const-btn" data-insert="9.81">g = 9.81</button>
+          <button type="button" class="calc-const-btn" data-insert="300000000">c = 3e8</button>
+          <button type="button" class="calc-const-btn" data-insert="pi">pi</button>
+          <button type="button" class="calc-const-btn" data-insert="e">e</button>
+          <button type="button" class="calc-const-btn" data-insert="ANS">ANS</button>
+        </div>
+        <div class="calc-grid">
+          <button type="button" class="calc-btn fn" data-fn="sin(">sin</button>
+          <button type="button" class="calc-btn fn" data-fn="cos(">cos</button>
+          <button type="button" class="calc-btn fn" data-fn="tan(">tan</button>
+          <button type="button" class="calc-btn fn" data-fn="sqrt(">sqrt</button>
+          <button type="button" class="calc-btn clr" data-act="clear">C</button>
+
+          <button type="button" class="calc-btn fn" data-fn="^2">x^2</button>
+          <button type="button" class="calc-btn op" data-insert="^">x^y</button>
+          <button type="button" class="calc-btn fn" data-fn="log(">log</button>
+          <button type="button" class="calc-btn fn" data-fn="ln(">ln</button>
+          <button type="button" class="calc-btn op" data-act="back">DEL</button>
+
+          <button type="button" class="calc-btn" data-insert="7">7</button>
+          <button type="button" class="calc-btn" data-insert="8">8</button>
+          <button type="button" class="calc-btn" data-insert="9">9</button>
+          <button type="button" class="calc-btn op" data-insert="/">/</button>
+          <button type="button" class="calc-btn fn" data-insert="(">(</button>
+
+          <button type="button" class="calc-btn" data-insert="4">4</button>
+          <button type="button" class="calc-btn" data-insert="5">5</button>
+          <button type="button" class="calc-btn" data-insert="6">6</button>
+          <button type="button" class="calc-btn op" data-insert="*">*</button>
+          <button type="button" class="calc-btn fn" data-insert=")">)</button>
+
+          <button type="button" class="calc-btn" data-insert="1">1</button>
+          <button type="button" class="calc-btn" data-insert="2">2</button>
+          <button type="button" class="calc-btn" data-insert="3">3</button>
+          <button type="button" class="calc-btn op" data-insert="-">-</button>
+          <button type="button" class="calc-btn eq" data-act="eval">=</button>
+
+          <button type="button" class="calc-btn" data-insert="0">0</button>
+          <button type="button" class="calc-btn" data-insert=".">.</button>
+          <button type="button" class="calc-btn fn" data-act="sign">+/-</button>
+          <button type="button" class="calc-btn op" data-insert="+">+</button>
+          <button type="button" class="calc-btn fn" data-insert="*10^">10^y</button>
+        </div>
+      </div>
+
+      <div class="question-box">
+        <div id="topicBadge" class="topic-tag">Subject • Topic</div>
+        <div id="questionCounter" style="font-size: 0.85rem; color: #475569; margin-bottom: 6px; font-weight: 600;">Question 1 of 15</div>
+        <div id="questionText" class="question-text"></div>
+        <div id="optionsContainer" class="options-list"></div>
+      </div>
+
+      <div class="nav-controls">
+        <button type="button" id="prevBtn" class="btn btn-secondary">← Previous</button>
+        <button type="button" id="nextBtn" class="btn btn-primary">Next →</button>
+        <button type="button" id="submitBtn" class="btn btn-success">Submit Examination</button>
+      </div>
+
+      <div class="palette-title" id="paletteHeading">Question Navigator (Click any number to jump):</div>
+      <div id="questionPalette" class="palette-grid"></div>
+    </div>
+
+    <!-- 3. OFFICIAL RESULT SLIP SCREEN -->
+    <div id="resultScreen" class="section hidden">
+      <div class="score-card">
+        <div class="slip-label">Official Candidate Result Slip</div>
+        <div id="finalScore" class="score-big">0 / 60</div>
+        <div id="finalPercent" style="font-size: 1.1rem; font-weight: bold; color: #15803d;">0% - Grade: F9</div>
+        <div id="resultMeta" style="margin-top: 10px; font-size: 0.88rem; color: #334155;"></div>
+      </div>
+
+      <div id="subjectBreakdown" class="breakdown-grid"></div>
+
+      <div class="share-box">
+        <button type="button" id="printResultBtn" class="btn btn-primary">Print / Save Result Slip</button>
+        <button type="button" id="shareResultBtn" class="btn btn-outline">Share Result Text</button>
+        <button type="button" id="resultHistoryBtn" class="btn btn-outline">Score History</button>
+        <button type="button" id="retakeBtn" class="btn btn-secondary">New Candidate</button>
+      </div>
+      <p id="resultShareStatus" style="font-size: 0.85rem; color: #15803d; margin-bottom: 12px; font-weight: bold;"></p>
+
+      <h3 style="margin-bottom: 10px; font-size: 1rem; color: #1e3a8a;">Script Review &amp; Marking Scheme</h3>
+      <div id="reviewContainer"></div>
+    </div>
+
+    <!-- 4. SCORE HISTORY SCREEN -->
+    <div id="historyScreen" class="section hidden">
+      <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 14px;">
+        <h2 style="font-size: 1.15rem; color: #1e3a8a;">Examination Records &amp; Score History</h2>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <button type="button" id="clearHistoryBtn" class="btn btn-danger" style="padding: 9px 14px; font-size: 0.88rem;">Clear Records</button>
+          <button type="button" id="closeHistoryBtn" class="btn btn-secondary" style="padding: 9px 14px; font-size: 0.88rem;">Back</button>
+        </div>
+      </div>
+      <div id="confirmClearHistoryBox" class="sub-box hidden">
+        <p style="font-size: 0.88rem; font-weight: bold; margin-bottom: 8px;">Enter Admin Password to Clear Examination Records:</p>
+        <div class="form-group">
+          <input type="password" id="clearHistoryPassInput" placeholder="Enter admin password">
+        </div>
+        <div class="teacher-btns">
+          <button type="button" id="confirmClearHistoryBtn" class="btn btn-danger">Confirm Clear</button>
+          <button type="button" id="cancelClearHistoryBtn" class="btn btn-secondary">Cancel</button>
+        </div>
+      </div>
+      <p id="historyStatus" style="font-size: 0.85rem; color: #15803d; margin-bottom: 10px; font-weight: bold;"></p>
+      <div id="historyList"><div class="history-card"><div class="history-top"><span>1. willy [wees12]</span><span>1 / 60 — 2% (F9 (Fail))</span></div><div style="font-size: 0.82rem; color: #475569; margin-top: 4px;">Institution: <strong>PCE-CBT</strong> | Exam: First Term Examination - Computer &amp; Technical Studies</div><div style="font-size: 0.8rem; color: #1e3a8a; margin-top: 3px;">Subjects: GSM Repair: 1/15 | Computer Hardware: 0/15 | Basic Electronics: 0/15 | ICT &amp; Networking: 0/15</div><div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">Date: 12/12/2026, 8:18:05 AM</div></div><div class="history-card"><div class="history-top"><span>2. ee [eee]</span><span>0 / 60 — % (F9 (Fail))</span></div><div style="font-size: 0.82rem; color: #475569; margin-top: 4px;">Institution: <strong>PCE-CBT</strong> | Exam: First Term Examination - Computer &amp; Technical Studies</div><div style="font-size: 0.8rem; color: #1e3a8a; margin-top: 3px;">Subjects: GSM Repair: 0/15 | Computer Hardware: 0/15 | Basic Electronics: 0/15 | ICT &amp; Networking: 0/15</div><div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">Date: 12/12/2026, 7:07:10 AM</div></div><div class="history-card"><div class="history-top"><span>3. fff [fff]</span><span>0 / 30 — % (F9 (Fail))</span></div><div style="font-size: 0.82rem; color: #475569; margin-top: 4px;">Institution: <strong>ff</strong> | Exam: First Term Examination - Computer &amp; Technical Studies</div><div style="font-size: 0.8rem; color: #1e3a8a; margin-top: 3px;">Subjects: GSM Repair: 0/15 | Computer Hardware: 0/15</div><div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">Date: 12/12/2026, 6:47:02 AM</div></div><div class="history-card"><div class="history-top"><span>4. wilson</span><span>0 / 10 — % (F9 (Fail))</span></div><div style="font-size: 0.82rem; color: #475569; margin-top: 4px;">Institution: <strong>ghs</strong> | Exam: First Term Examination - GSM REPAIR</div><div style="font-size: 0.8rem; color: #1e3a8a; margin-top: 3px;">Subjects: ICT &amp; Networking: 0/10</div><div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">Date: 12/12/2026, 6:24:11 AM</div></div></div>
+    </div>
+
+    <div class="footer-bar">
+     Offline CBT Works 100% Offline Without Internet • For more information contact: 09044186277 via WhatsApp
+    </div>
+  </div>
+
+  <!-- EXAM_SUBJECTS_START -->
+  <script id="examSubjectsScript">
+  var EXAM_SUBJECTS = ["ENGLISH LANGUAGE","ECONOMICS","FINANCIAL ACCOUNTING","GOVERMENT"];
+  </script>
+  <!-- EXAM_SUBJECTS_END -->
+
+  <!-- QUESTION_BANK_START -->
+  <script id="questionBankScript">
+  var QUESTIONS = [
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "1. Which device is primarily used to enter alphanumeric data and commands into a computer?",
+    options: ["Monitor","Keyboard","Plotter","Speaker"],
+    ans: 1
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "2. What is the most common layout used on standard English computer keyboards?",
+    options: ["AZERTY","DVORAK","QWERTY","ABCDE"],
+    ans: 2
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "3. Which input device controls the movement of the cursor on a graphical user interface (GUI)?",
+    options: ["Printer","Mouse","Projector","Modem"],
+    ans: 1
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "4. Which key on a keyboard is classified as a modifier key?",
+    options: ["Enter","Spacebar","Shift","Backspace"],
+    ans: 2
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "5. Which device converts physical paper documents and photographs into digital images?",
+    options: ["Printer","Scanner","Plotter","Monitor"],
+    ans: 1
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "6. What type of input device is commonly used in banks to read the special magnetic ink characters at the bottom of checks?",
+    options: ["OMR","OCR","MICR","Barcode Reader"],
+    ans: 2
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "7. Which technology reads pre-specified pencil or pen marks on multiple-choice exam sheets?",
+    options: ["Optical Mark Recognition (OMR)","Magnetic Ink Character Recognition (MICR)","Optical Character Recognition (OCR)","Biometric Scanner"],
+    ans: 0
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "8. Which input device captures audio waves and converts them into electrical signals for the computer?",
+    options: ["Speaker","Headphone","Microphone","Sound Card"],
+    ans: 2
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "9. What is the default built-in pointing device found on almost all laptop computers?",
+    options: ["Joystick","Trackball","Touchpad","Light Pen"],
+    ans: 2
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "10. Which input device is primarily used for playing video games and operating flight simulators?",
+    options: ["Barcode Reader","Joystick","Scanner","Digitizer"],
+    ans: 1
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "11. Which device reads parallel vertical lines of varying widths printed on retail products?",
+    options: ["Barcode Reader","OMR Reader","Smart Card Reader","Stylus"],
+    ans: 0
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "12. A pen-shaped input device used with a graphics tablet for freehand drawing is called a:",
+    options: ["Trackball","Stylus","Joypad","Laser Pointer"],
+    ans: 1
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "13. Which input device captures live video for online meetings and video calls?",
+    options: ["Monitor","Webcam","Projector","Plotter"],
+    ans: 1
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "14. Which of the following is NOT a point-and-draw device?",
+    options: ["Trackball","Mouse","Keypad","Touchpad"],
+    ans: 2
+  },
+  {
+    subject: "GSM Repair",
+    topic: "General",
+    q: "15. Which key is used to toggle capital letters on and off continuously?",
+    options: ["Num Lock","Scroll Lock","Caps Lock","Tab"],
+    ans: 2
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "16. Which device is the primary visual output unit of a desktop computer?",
+    options: ["CPU","Monitor","Scanner","Keyboard"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "17. What is another common name for a computer monitor?",
+    options: ["Visual Display Unit (VDU)","Central Processing Unit (CPU)","Arithmetic Logic Unit (ALU)","Optical Storage Unit (OSU)"],
+    ans: 0
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "18. Which output device produces a permanent physical copy (hard copy) of digital documents?",
+    options: ["Monitor","Projector","Printer","Speaker"],
+    ans: 2
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "19. What is the smallest individual dot that makes up an image on a computer screen?",
+    options: ["Byte","Pixel","Vector","Sector"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "20. Which type of printer sprays tiny droplets of liquid ink directly onto paper?",
+    options: ["Laser Printer","Dot Matrix Printer","Inkjet Printer","Thermal Printer"],
+    ans: 2
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "21. Which printer uses a laser beam and powdered toner to produce fast, high-volume prints?",
+    options: ["Inkjet Printer","Laser Printer","Daisy Wheel Printer","Dot Matrix Printer"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "22. Which output device is specially designed to print large-scale architectural blueprints and engineering drawings?",
+    options: ["Thermal Printer","Plotter","Dot Matrix Printer","Webcam"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "23. Which of the following is an example of an impact printer?",
+    options: ["Laser Printer","Inkjet Printer","Dot Matrix Printer","Thermal Printer"],
+    ans: 2
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "24. Which output device projects a computer screen onto a large wall or screen for presentations?",
+    options: ["Scanner","Multimedia Projector","Digitizer","Webcam"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "25. How is the printing speed of modern laser and inkjet printers typically measured?",
+    options: ["Characters Per Second (CPS)","Pages Per Minute (PPM)","Dots Per Inch (DPI)","Megabytes Per Second (MBps)"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "26. Which output device converts digital audio signals into audible sound waves for a single user?",
+    options: ["Microphone","Headphones","Sound Card","Amplifier"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "27. Which type of printer is commonly used in cash registers to print shopping receipts on heat-sensitive paper?",
+    options: ["Laser Printer","Thermal Printer","Plotter","Inkjet Printer"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "28. Information displayed on a computer monitor is referred to as:",
+    options: ["Hard copy","Soft copy","Carbon copy","Physical copy"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "29. What unit is used to measure the print resolution of a printer?",
+    options: ["PPM (Pages Per Minute)","DPI (Dots Per Inch)","RPM (Revolutions Per Minute)","GHz (Gigahertz)"],
+    ans: 1
+  },
+  {
+    subject: "Computer Hardware",
+    topic: "General",
+    q: "30. Which older monitor technology used a bulky vacuum tube to display images?",
+    options: ["LCD","LED","CRT","OLED"],
+    ans: 2
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "31. What term describes any external hardware device connected to the outside of a computer system unit?",
+    options: ["Firmware","Peripheral","Kernel","Bus"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "32. Which of the following devices functions as BOTH an input and an output device?",
+    options: ["Touchscreen","Mouse","Laser Printer","Microphone"],
+    ans: 0
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "33. Which standard port is most commonly used today to connect external peripherals like mice, keyboards, and flash drives?",
+    options: ["VGA","PS/2","USB","Parallel Port"],
+    ans: 2
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "34. Which device modulates and demodulates signals to allow a computer to send and receive data over network lines?",
+    options: ["Plotter","Modem","Scanner","GPU"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "35. What type of peripheral is an external hard drive?",
+    options: ["Input peripheral","Output peripheral","Storage peripheral","Processing peripheral"],
+    ans: 2
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "36. Which wireless technology is widely used to connect short-range peripherals like wireless mice and headphones?",
+    options: ["Ethernet","Bluetooth","HDMI","SATA"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "37. Which cable standard transmits both high-definition video and digital audio from a computer to a monitor or TV?",
+    options: ["VGA","HDMI","PS/2","RJ-45"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "38. A headset that combines headphones and a microphone is classified as:",
+    options: ["Input device only","Output device only","Both input and output device","Storage device"],
+    ans: 2
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "39. What feature allows a computer to automatically recognize and configure a newly connected peripheral device?",
+    options: ["Plug and Play (PnP)","Overclocking","Defragmentation","BIOS Flashing"],
+    ans: 0
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "40. Which of the following is an internal component rather than an external peripheral?",
+    options: ["Motherboard","Webcam","External Speaker","Barcode Scanner"],
+    ans: 0
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "41. What software program enables the operating system to communicate with a specific peripheral device?",
+    options: ["Antivirus","Device Driver","Compiler","Spreadsheet"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "42. Which legacy circular port was historically used exclusively for connecting keyboards and mice?",
+    options: ["USB-C","PS/2","HDMI","DisplayPort"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "43. A multifunction machine that combines a printer, scanner, and photocopier is known as an:",
+    options: ["ALU","All-in-One (AIO) peripheral","Optical Drive","Expansion Card"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "44. Which connector is used to attach a wired Ethernet network cable to a computer?",
+    options: ["RJ-11","RJ-45","USB-A","VGA"],
+    ans: 1
+  },
+  {
+    subject: "Basic Electronics",
+    topic: "General",
+    q: "45. Which peripheral is used by visually impaired users to read text output through raised dots?",
+    options: ["Braille Reader","Digitizer","Trackball","Light Pen"],
+    ans: 0
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "46. Which component is known as the \"brain\" of the computer because it executes instructions and processes data?",
+    options: ["Hard Disk Drive (HDD)","Central Processing Unit (CPU)","Power Supply Unit (PSU)","Random Access Memory (RAM)"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "47. What is the main printed circuit board that connects all internal components of a computer together?",
+    options: ["Sound Card","Motherboard","Graphics Card","Heat Sink"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "48. Which type of memory temporarily stores active data and programs while the computer is running, losing its contents when power is turned off?",
+    options: ["ROM","RAM","SSD","Hard Drive"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "49. Which part of the CPU performs all mathematical calculations and logical comparisons?",
+    options: ["Control Unit (CU)","Arithmetic Logic Unit (ALU)","Cache Memory","Register"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "50. Which component converts alternating current (AC) from a wall outlet into direct current (DC) for internal computer parts?",
+    options: ["CPU","Power Supply Unit (PSU)","Motherboard","BIOS"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "51. Which storage device uses flash memory with no moving parts, making it much faster than a traditional hard disk?",
+    options: ["HDD","SSD","CD-ROM","Floppy Disk"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "52. Which non-volatile memory chip on the motherboard stores the firmware needed to boot up the computer?",
+    options: ["RAM","ROM","Cache","Register"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "53. Which specialized component renders images, videos, and 3D graphics for display on the monitor?",
+    options: ["Network Interface Card (NIC)","Graphics Processing Unit (GPU)","Sound Card","Optical Drive"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "54. What small battery on the motherboard keeps the system clock running and preserves BIOS settings when the computer is unplugged?",
+    options: ["Lithium-Ion Battery","CMOS Battery","UPS Battery","Alkaline Battery"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "55. Which part of the CPU directs the flow of data between the processor, memory, and input/output devices?",
+    options: ["Arithmetic Logic Unit (ALU)","Control Unit (CU)","Heat Sink","Power Supply"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "56. Which component absorbs and disperses heat away from the CPU to prevent overheating?",
+    options: ["Heat Sink","Capacitor","Transistor","Expansion Slot"],
+    ans: 0
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "57. What is the ultra-fast memory located directly inside or next to the CPU to store frequently accessed instructions?",
+    options: ["Hard Disk","Cache Memory","Optical Disc","Virtual Memory"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "58. Which expansion card allows a computer to connect to a wired or wireless computer network?",
+    options: ["Sound Card","Network Interface Card (NIC)","Video Capture Card","TV Tuner Card"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "59. What unit is used to measure the clock speed of a modern CPU?",
+    options: ["Gigabytes (GB)","Gigahertz (GHz)","Megabits (Mb)","Watts (W)"],
+    ans: 1
+  },
+  {
+    subject: "ICT & Networking",
+    topic: "General",
+    q: "60. Which internal interface is commonly used to connect modern high-speed NVMe SSDs directly to the motherboard?",
+    options: ["IDE","M.2 (PCIe)","PS/2","VGA"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "1. The principal, as well as the teachers, _____ attending the conference in Abuja.",
+    options: ["are","were","is","have been"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "2. By the time the firefighters arrived, the building _____ completely to the ground.",
+    options: ["has burnt","had burnt","was burning","is burning"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "3. Choose the word opposite in meaning to the capitalized word: The witness gave a CANDID account of the incident.",
+    options: ["frank","deceptive","brief","loud"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "4. Choose the word nearest in meaning to the capitalized word: The manager decided to SCRUTINIZE the financial report before signing it.",
+    options: ["ignore","examine","approve","publish"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "5. Neither the students nor their class captain _____ responsible for the broken window.",
+    options: ["were","are","was","have been"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "6. She is looking forward to _____ her relatives during the holidays.",
+    options: ["see","seeing","saw","seen"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "7. Select the option with the correct spelling:",
+    options: ["Embarassment","Embarrasment","Embarrassment","Embarasment"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "8. Identify the figure of speech in: \"The wind whispered secrets through the trees.\"",
+    options: ["Simile","Hyperbole","Personification","Irony"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "9. It is high time we _____ for the airport if we want to catch the morning flight.",
+    options: ["leave","left","are leaving","will leave"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "10. Choose the option that best explains the idiom: \"To let the cat out of the bag\" means to:",
+    options: ["release a trapped animal","reveal a secret accidentally","cause unnecessary trouble","spend money carelessly"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "11. The new policy has brought _____ significant changes in the banking sector.",
+    options: ["up","out","about","over"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "12. Hardly had the match started _____ it began to rain heavily.",
+    options: ["than","when","then","while"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "13. Choose the word with the same vowel sound as the underlined letters in book:",
+    options: ["pool","fool","put","boot"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "14. The athlete was disqualified because he took a _____ substance before the race.",
+    options: ["banned","band","bend","bond"],
+    ans: 0
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "15. If I _____ you, I would accept the scholarship offer immediately.",
+    options: ["am","was","were","had been"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "16. Choose the word opposite in meaning to the capitalized word: His speech was so AMBIGUOUS that nobody understood his stance.",
+    options: ["vague","clear","lengthy","boring"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "17. Each of the contestants _____ given a certificate of participation.",
+    options: ["were","are","was","have"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "18. The judge advised the defendant to abide _____ the court's ruling.",
+    options: ["with","to","by","on"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "19. Choose the word nearest in meaning to the capitalized word: The drought led to an ACUTE shortage of food in the region.",
+    options: ["mild","severe","temporary","gradual"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "20. Identify the grammatical name of the underlined clause: \"We arrived at the station before the train departed.\"",
+    options: ["Noun clause","Adjectival clause","Adverbial clause of time","Adverbial clause of place"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "21. Select the word with the correct stress pattern (stressed syllable in capitals):",
+    options: ["pho-TO-gra-phy","PHO-to-gra-phy","pho-to-GRA-phy","pho-to-gra-PHY"],
+    ans: 0
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "22. The thieves made _____ with millions of naira from the vault.",
+    options: ["off","out","up","over"],
+    ans: 0
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "23. No sooner had the teacher entered the class _____ the students became quiet.",
+    options: ["when","than","then","as"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "24. My brother prefers reading novels _____ watching television.",
+    options: ["than","over","to","against"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "25. Choose the word that has the same consonant sound as the underlined letters in church:",
+    options: ["machine","character","feature","chef"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "26. The committee could not reach a consensus because the members were at _____.",
+    options: ["loggerheads","crossroads","standstill","daggers"],
+    ans: 0
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "27. Select the option with the correct spelling:",
+    options: ["Accomodation","Acommodation","Accommodation","Acomodation"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "28. Choose the word opposite in meaning to the capitalized word: The speaker was applauded for his ELOQUENT delivery.",
+    options: ["fluent","inarticulate","brief","passionate"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "29. Choose the word nearest in meaning to the capitalized word: The governor's decision to demolish the market was METICULOUSLY planned.",
+    options: ["hastily","carefully","secretly","poorly"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "30. He was charged _____ armed robbery and remanded in prison custody.",
+    options: ["for","of","with","on"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "31. Ten kilometers _____ a long distance to walk under the scorching sun.",
+    options: ["are","were","is","have been"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "32. Identify the figure of speech in: \"He is a walking encyclopedia.\"",
+    options: ["Simile","Metaphor","Oxymoron","Euphemism"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "33. You haven't submitted your assignment, _____?",
+    options: ["haven't you","did you","have you","didn't you"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "34. The plane touched _____ at Murtala Muhammed International Airport right on schedule.",
+    options: ["off","down","in","up"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "35. Choose the word with the same vowel sound as the underlined letters in seat:",
+    options: ["sit","set","key","head"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "36. One of the boys who _____ in the hostel has been suspended.",
+    options: ["lives","live","is living","was living"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "37. The suspect refused to own _____ to the crime despite overwhelming evidence.",
+    options: ["out","in","up","off"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "38. Choose the word opposite in meaning to the capitalized word: My uncle is very FRUGAL with his spending.",
+    options: ["economical","extravagant","careful","generous"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "39. Choose the option that best explains the idiom: \"To sit on the fence\" means to:",
+    options: ["guard a property","avoid taking sides in a dispute","rest after hard work","be in a dangerous position"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "40. The manager, together with his assistants, _____ been invited to the summit.",
+    options: ["have","has","are","were"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "41. Select the word with the correct stress pattern:",
+    options: ["e-DU-ca-tion","E-du-ca-tion","e-du-CA-tion","e-du-ca-TION"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "42. I would rather you _____ here tomorrow morning.",
+    options: ["come","came","will come","coming"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "43. The soldiers fought _____ to defend their territory.",
+    options: ["gallantly","gallant","gallantry","more gallant"],
+    ans: 0
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "44. Choose the word nearest in meaning to the capitalized word: The outbreak of cholera was IMPENDING due to poor sanitation.",
+    options: ["avoidable","imminent","distant","contained"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "45. Neither Bola nor her friends _____ going to the party tonight.",
+    options: ["is","was","are","has been"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "46. She bought a _____ handbag from the boutique.",
+    options: ["leather black Italian","black Italian leather","Italian black leather","black leather Italian"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "47. The meeting was called _____ due to the sudden illness of the chairman.",
+    options: ["out","off","up","away"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "48. Choose the word with the same consonant sound as the underlined letters in think:",
+    options: ["those","smooth","author","brother"],
+    ans: 2
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "49. Identify the figure of speech in: \"Parting is such sweet sorrow.\"",
+    options: ["Paradox","Oxymoron","Alliteration","Pun"],
+    ans: 1
+  },
+  {
+    subject: "ENGLISH LANGUAGE",
+    topic: "General",
+    q: "50. The villagers congratulated the chief _____ his chieftaincy title.",
+    options: ["for","on","at","with"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "1. Which accounting concept states that a business is separate from its owner?",
+    options: ["Going concern concept","Business entity concept","Accrual concept","Materiality concept"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "2. The fundamental accounting equation is expressed as:",
+    options: ["Assets = Capital – Liabilities","Capital = Assets + Liabilities","Assets = Capital + Liabilities","Liabilities = Assets + Capital"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "3. Which of the following is a book of original entry?",
+    options: ["Trial Balance","General Ledger","Sales Day Book","Balance Sheet"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "4. A debit balance in the bank column of a cash book indicates:",
+    options: ["Bank overdraft","Cash in hand","Cash at bank","Unpresented cheques"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "5. Which error does not affect the agreement of the Trial Balance?",
+    options: ["Error of addition","Error of omission","Single entry error","Transposition error on one side"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "6. Carriage inwards is charged to the:",
+    options: ["Profit and Loss Account","Trading Account","Balance Sheet","Appropriation Account"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "7. Goods returned by a customer to the business are recorded in the:",
+    options: ["Purchases Returns Book","Sales Returns Book","Sales Day Book","General Journal"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "8. Which of the following is a current liability?",
+    options: ["Premises","Trade receivables","Bank overdraft","Long-term loan"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "9. Depreciation is best described as:",
+    options: ["Increase in the market value of an asset","Permanent fall in the value of a fixed asset","Cash set aside to buy new stock","Loss on sale of goods"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "10. Under the imprest system of petty cash, the float is:",
+    options: ["Varied every week","Reimbursed to restore the original fixed amount","Deposited into the bank daily","Used to pay major suppliers"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "11. A credit note is sent by a seller to a buyer to:",
+    options: ["Demand immediate payment","Correct an overcharge or acknowledge returned goods","Confirm receipt of cash","Offer a trade discount"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "12. Which of the following accounts normally has a credit balance?",
+    options: ["Purchases Account","Drawings Account","Provision for Depreciation Account","Carriage Outwards Account"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "13. Working capital is calculated as:",
+    options: ["Fixed Assets – Current Liabilities","Current Assets – Current Liabilities","Total Assets – Total Liabilities","Current Assets + Current Liabilities"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "14. When preparing a Bank Reconciliation Statement, uncredited cheques are:",
+    options: ["Added to the cash book balance","Deducted from the bank statement balance","Added to the bank statement balance","Ignored completely"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "15. Which of the following is an intangible asset?",
+    options: ["Motor vehicle","Goodwill","Inventory","Furniture"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "16. The excess of net sales over cost of goods sold is:",
+    options: ["Net profit","Gross profit","Operating profit","Retained earnings"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "17. A suspense account is opened when:",
+    options: ["A business makes a net loss","The Trial Balance fails to agree","Goods are sold on credit","Cash is stolen from the safe"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "18. In a non-profit organization, the equivalent of a Profit and Loss Account is the:",
+    options: ["Receipts and Payments Account","Income and Expenditure Account","Accumulated Fund Account","Subscription Account"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "19. Which accounting principle requires expenses to be recognized in the same period as the revenues they helped generate?",
+    options: ["Consistency concept","Matching concept","Prudence concept","Historical cost concept"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "20. Prime cost in a Manufacturing Account consists of:",
+    options: ["Direct materials + Direct labour + Direct expenses","Indirect materials + Factory overheads","Opening stock + Purchases – Closing stock","Factory overheads + Administrative expenses"],
+    ans: 0
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "21. When a partner withdraws cash for personal use, the double entry is:",
+    options: ["Debit Cash, Credit Drawings","Debit Drawings, Credit Cash","Debit Capital, Credit Cash","Debit Profit and Loss, Credit Drawings"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "22. Discount allowed is recorded on the:",
+    options: ["Credit side of the Cash Book","Debit side of the Cash Book","Credit side of the Sales Ledger","Debit side of the Purchases Ledger"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "23. Which of the following is capital expenditure?",
+    options: ["Payment of staff salaries","Repainting an office building","Purchase of a delivery van","Payment of electricity bills"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "24. The document used to request payment from a credit customer is an:",
+    options: ["Invoice","Receipt","Debit note","Waybill"],
+    ans: 0
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "25. In the absence of a partnership deed, profits and losses are shared:",
+    options: ["According to capital contributed","Equally among partners","Based on age of partners","According to time spent in the business"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "26. Which concept advises accountants not to anticipate profits but to provide for all possible losses?",
+    options: ["Going concern","Prudence (Conservatism)","Dual aspect","Periodicity"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "27. A contra entry in a three-column cash book occurs when:",
+    options: ["Cash is received from a debtor","Cash is paid into the bank from office till","A cheque is dishonoured","Discount is received from a supplier"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "28. The purchase of stationery on credit was recorded in the Purchases Day Book. This is an error of:",
+    options: ["Commission","Principle","Original entry","Compensation"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "29. Net book value of a fixed asset is calculated as:",
+    options: ["Cost + Accumulated depreciation","Cost – Accumulated depreciation","Market value – Scrap value","Cost – Current year depreciation only"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "30. Which of the following appears on the credit side of a Sales Ledger Control Account?",
+    options: ["Credit sales","Dishonoured cheques","Cash received from customers","Interest charged on overdue accounts"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "31. Subscriptions received in advance by a club are treated in the Balance Sheet as:",
+    options: ["Current asset","Current liability","Accumulated fund","Fixed asset"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "32. In departmental accounting, rent and rates are usually apportioned on the basis of:",
+    options: ["Sales turnover","Number of employees","Floor area occupied","Direct wages"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "33. Which of the following is not a source document?",
+    options: ["Cash receipt","Bank statement","Trial Balance","Credit note"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "34. The method of depreciation that charges an equal amount every year is the:",
+    options: ["Reducing balance method","Straight-line method","Revaluation method","Sum-of-the-years'-digits method"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "35. Bad debts recovered are credited to the:",
+    options: ["Debtors Account","Profit and Loss Account","Provision for Bad Debts Account","Trading Account"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "36. In a partnership, interest on drawings is:",
+    options: ["Credited to Partners' Current Account","Debited to Partners' Current Account","Debited to Profit and Loss Account","Credited to Cash Account"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "37. Cost of goods sold is calculated as:",
+    options: ["Opening stock + Purchases + Closing stock","Opening stock + Net purchases – Closing stock","Sales – Opening stock + Closing stock","Purchases – Carriage inwards – Closing stock"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "38. Which ratio measures a firm's immediate ability to pay short-term debts without relying on stock?",
+    options: ["Current ratio","Acid-test (Quick) ratio","Gross profit margin","Return on capital employed"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "39. Unpresented cheques are cheques that have been:",
+    options: ["Received by the firm but not yet banked","Issued by the firm but not yet presented to the bank for payment","Rejected by the bank due to insufficient funds","Cancelled by the drawer"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "40. Authorized share capital is also known as:",
+    options: ["Issued capital","Paid-up capital","Nominal (Registered) capital","Called-up capital"],
+    ans: 2
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "41. When a company issues shares at a price higher than their nominal value, the excess is credited to:",
+    options: ["Share Capital Account","Share Premium Account","General Reserve Account","Retained Earnings Account"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "42. Closing stock is valued at the lower of cost and:",
+    options: ["Market replacement cost","Net realizable value","Historical cost","Selling price"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "43. Which of the following is a fictitious asset?",
+    options: ["Land and buildings","Preliminary expenses","Trade debtors","Patents"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "44. A debit balance on a partner's Current Account indicates that the partner:",
+    options: ["Has lent money to the firm","Has withdrawn more than their share of profit","Is entitled to extra salary","Has retired from the business"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "45. Trade discount is:",
+    options: ["Recorded in the Cash Book","Deducted from the invoice price and not recorded in the books of account","Given for prompt payment","Credited to Discount Received Account"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "46. In a Receipts and Payments Account, all cash receipts are recorded on the:",
+    options: ["Credit side","Debit side","Footnotes","Balance Sheet"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "47. Which of the following errors requires a suspense account for its correction?",
+    options: ["Complete omission of a transaction","Casting error in the Sales Day Book","Compensating error","Error of commission"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "48. Manufacturing profit is transferred from the Manufacturing Account to the:",
+    options: ["Balance Sheet","Trading Account","Appropriation Account","Suspense Account"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "49. Accrued expenses at the end of the financial year are shown in the Balance Sheet as:",
+    options: ["Current assets","Current liabilities","Fixed assets","Long-term liabilities"],
+    ans: 1
+  },
+  {
+    subject: "FINANCIAL ACCOUNTING",
+    topic: "General",
+    q: "50. The ledger that contains accounts of individual credit suppliers is the:",
+    options: ["Sales Ledger","Purchases Ledger","General Ledger","Private Ledger"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "1. Economics is primarily concerned with:",
+    options: ["Making maximum profit in business","Allocation of scarce resources among competing ends","Printing money for the government","Eliminating poverty completely"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "2. Opportunity cost is defined as:",
+    options: ["The money spent on buying a commodity","The alternative forgone to satisfy a want","The total cost of production","The cost of borrowing capital"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "3. Which of the following is a variable cost in the short run?",
+    options: ["Rent on factory building","Insurance premiums","Cost of raw materials","Salaries of top management"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "4. According to the law of demand, ceteris paribus, when the price of a good rises:",
+    options: ["Quantity demanded increases","Quantity demanded decreases","Demand curve shifts to the right","Supply decreases"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "5. If the price elasticity of demand for a commodity is zero, demand is said to be:",
+    options: ["Perfectly elastic","Unitary elastic","Perfectly inelastic","Fairly elastic"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "6. Which market structure is characterized by a single seller with no close substitutes?",
+    options: ["Perfect competition","Oligopoly","Monopoly","Monopolistic competition"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "7. The reward for entrepreneurship as a factor of production is:",
+    options: ["Rent","Wages","Interest","Profit"],
+    ans: 3
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "8. Inflation characterized by a persistent rise in general price levels due to excessive aggregate demand is called:",
+    options: ["Cost-push inflation","Demand-pull inflation","Hyperinflation","Creeping inflation"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "9. Which of the following is an indirect tax?",
+    options: ["Personal Income Tax","Company Income Tax","Value Added Tax (VAT)","Capital Gains Tax"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "10. The central bank controls money supply through all of the following EXCEPT:",
+    options: ["Open Market Operations (OMO)","Bank rate","Cash reserve ratio","Collecting income taxes"],
+    ans: 3
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "11. When total utility is at its maximum, marginal utility is:",
+    options: ["Positive","Negative","Zero","Increasing"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "12. A budget in which estimated government revenue exceeds estimated expenditure is a:",
+    options: ["Deficit budget","Balanced budget","Surplus budget","Zero-based budget"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "13. Which of the following causes a shift in the supply curve of a commodity?",
+    options: ["Change in the price of the commodity itself","Change in consumer income","Improvement in production technology","Change in consumer tastes"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "14. Gross Domestic Product (GDP) measures the total monetary value of all final goods and services produced:",
+    options: ["By citizens of a country abroad","Within the geographical boundaries of a country in a given period","By the agricultural sector alone","Minus depreciation"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "15. Goods whose demand increases as consumer income increases are known as:",
+    options: ["Inferior goods","Giffen goods","Normal goods","Complementary goods"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "16. The Malthusian theory of population states that:",
+    options: ["Population grows arithmetically while food grows geometrically","Population grows geometrically while food grows arithmetically","Population and food grow at the same rate","Population growth always leads to economic development"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "17. Which of the following is a function of commercial banks?",
+    options: ["Issuing currency notes","Acting as lender of last resort","Accepting deposits from the public","Formulating monetary policy"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "18. Division of labour is limited by the:",
+    options: ["Size of the factory","Extent of the market","Number of managers","Cost of electricity"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "19. Balance of payments deficit occurs when:",
+    options: ["Total exports exceed total imports","Total autonomous payments exceed total autonomous receipts","Government expenditure exceeds tax revenue","Foreign reserves increase rapidly"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "20. Which curve shows the locus of combinations of two goods that yield the same level of satisfaction to a consumer?",
+    options: ["Isoquant curve","Indifference curve","Production possibility curve","Lorenz curve"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "21. A progressive tax system is one in which:",
+    options: ["Everyone pays the exact same amount","The tax rate increases as income increases","The tax rate decreases as income increases","Only luxury goods are taxed"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "22. Unemployment caused by changes in the structure of the economy or technological advancement is called:",
+    options: ["Seasonal unemployment","Frictional unemployment","Structural unemployment","Cyclical unemployment"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "23. Which of the following is a characteristic of money?",
+    options: ["Perishability","Portability","Unlimited supply","Heterogeneity"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "24. The law of diminishing returns operates in the:",
+    options: ["Long run only","Short run when at least one factor is fixed","Very long run","Period when all factors are variable"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "25. Comparative cost advantage theory of international trade was propounded by:",
+    options: ["Adam Smith","David Ricardo","John Maynard Keynes","Karl Marx"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "26. Two goods are said to be complementary if:",
+    options: ["An increase in the price of one leads to an increase in demand for the other","An increase in the price of one leads to a decrease in demand for the other","They are produced by the same firm","They have zero cross-price elasticity"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "27. A price ceiling set below the equilibrium price will result in:",
+    options: ["Excess supply (surplus)","Excess demand (shortage)","Market equilibrium","Reduced consumer demand"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "28. Which of the following is not a component of National Income using the expenditure approach?",
+    options: ["Consumption expenditure","Investment expenditure","Transfer payments","Net exports"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "29. The point where the marginal cost curve intersects the average total cost curve is at the:",
+    options: ["Maximum point of ATC","Minimum point of ATC","Maximum point of MC","Origin"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "30. A business organization owned and controlled by two to twenty persons with unlimited liability is a:",
+    options: ["Sole proprietorship","Partnership","Public limited company","Cooperative society"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "31. Which international financial institution provides short-term loans to correct balance of payments difficulties?",
+    options: ["World Bank (IBRD)","International Monetary Fund (IMF)","African Development Bank (AfDB)","World Trade Organization (WTO)"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "32. Disguised unemployment occurs mostly in the:",
+    options: ["Banking sector","Agricultural sector of developing countries","Aviation industry","Telecommunications sector"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "33. The demand for a factor of production (such as labour) is described as:",
+    options: ["Joint demand","Competitive demand","Derived demand","Composite demand"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "34. Which of the following measures income inequality in a country?",
+    options: ["Phillips curve","Lorenz curve","Laffer curve","Engel curve"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "35. Devaluation of a country's currency is aimed at:",
+    options: ["Making imports cheaper","Making exports cheaper and imports more expensive","Increasing domestic inflation","Encouraging foreign travel by citizens"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "36. In a perfectly competitive market, the demand curve facing an individual firm is:",
+    options: ["Downward sloping","Upward sloping","Perfectly elastic (horizontal)","Perfectly inelastic (vertical)"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "37. Economies of scale refer to:",
+    options: ["Increase in average cost as output expands","Reduction in long-run average cost as scale of production increases","Government subsidies given to small businesses","Scarcity of raw materials"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "38. Which of the following is a capital market instrument?",
+    options: ["Treasury bill","Commercial paper","Ordinary shares (Equities)","Call money"],
+    ans: 2
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "39. The dependency ratio is high when a population has a large proportion of:",
+    options: ["Employed adults","Children and the elderly","University graduates","Skilled artisans"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "40. A tariff is a tax imposed on:",
+    options: ["Locally produced goods","Imported or exported goods","Personal income","Corporate profits"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "41. Net National Product (NNP) is obtained by subtracting _____ from Gross National Product (GNP).",
+    options: ["Indirect taxes","Depreciation (Capital consumption allowance)","Subsidies","Net factor income from abroad"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "42. Stagflation is an economic condition characterized by:",
+    options: ["High growth and low inflation","High inflation combined with high unemployment and stagnant growth","Deflation and full employment","Rapid industrialization"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "43. Which of the following is an example of vertical integration?",
+    options: ["Two commercial banks merging","A textile firm acquiring a cotton farm","A supermarket opening a new branch","Two rival soft drink companies merging"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "44. The precautionary motive for holding money refers to holding cash to:",
+    options: ["Buy everyday groceries","Meet unforeseen emergencies and contingencies","Invest in bonds when interest rates rise","Pay monthly rent"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "45. A Production Possibility Curve (PPC) shifts outward when there is:",
+    options: ["Unemployment of resources","Discovery of new natural resources or technological progress","Increase in consumer prices","A natural disaster"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "46. Oligopoly is a market structure dominated by:",
+    options: ["One large firm","A few large firms","Many small firms selling identical products","Government monopolies only"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "47. The basic economic problems of every society are:",
+    options: ["Inflation, unemployment, and poverty","What to produce, how to produce, and for whom to produce","Taxation, budgeting, and borrowing","Exports, imports, and exchange rates"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "48. Gresham's Law states that:",
+    options: ["Supply creates its own demand","Bad money drives out good money from circulation","Utility diminishes as consumption increases","Population outpaces food supply"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "49. Per capita income is calculated as:",
+    options: ["National Income × Total Population","National Income ÷ Total Population","GDP – Exports","Total Wages ÷ Labour Force"],
+    ans: 1
+  },
+  {
+    subject: "ECONOMICS",
+    topic: "General",
+    q: "50. Which of the following is a function of the World Trade Organization (WTO)?",
+    options: ["Providing humanitarian aid during wars","Regulating and liberalizing international trade","Printing international currency","Managing global oil prices"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "1. The supreme power of a state to make and enforce laws without external interference is called:",
+    options: ["Legitimacy","Authority","Sovereignty","Diplomacy"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "2. Which system of government divides powers constitutionally between a central authority and component units?",
+    options: ["Unitary system","Federal system","Confederal system","Parliamentary system"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "3. The principle of separation of powers was popularized by:",
+    options: ["Baron de Montesquieu","Thomas Hobbes","Jean-Jacques Rousseau","John Locke"],
+    ans: 0
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "4. In a parliamentary system of government, the Head of Government is the:",
+    options: ["President","Prime Minister","Monarch","Chief Justice"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "5. Which of the following is a core principle of the Rule of Law according to A.V. Dicey?",
+    options: ["Immunity of government officials","Equality before the law","Supremacy of the executive arm","Secret trials for political offenders"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "6. Nigeria became a republic in:",
+    options: ["1960","1963","1966","1979"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "7. The primary function of the legislature is to:",
+    options: ["Interpret laws","Execute policies","Make laws","Prosecute criminals"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "8. Which colonial constitution introduced the elective principle in Nigeria?",
+    options: ["Clifford Constitution of 1922","Richards Constitution of 1946","Macpherson Constitution of 1951","Lyttleton Constitution of 1954"],
+    ans: 0
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "9. A constitution that requires a special, complicated procedure to amend is described as:",
+    options: ["Flexible","Unwritten","Rigid","Unitary"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "10. The policy of Indirect Rule in Nigeria was most successful in the:",
+    options: ["Eastern Region","Northern Region","Western Region","Mid-Western Region"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "11. Which of the following is a pressure group?",
+    options: ["All Progressives Congress (APC)","Nigerian Labour Congress (NLC)","Independent National Electoral Commission (INEC)","National Assembly"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "12. Franchise refers to the right of qualified citizens to:",
+    options: ["Form political parties","Vote and be voted for","Protest peacefully","Own private property"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "13. The organ of the United Nations responsible for maintaining international peace and security is the:",
+    options: ["General Assembly","Security Council","Secretariat","Economic and Social Council"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "14. In pre-colonial Hausa/Fulani administration, the official in charge of the treasury was the:",
+    options: ["Galadima","Madawaki","Ma'aji","Waziri"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "15. Delegated legislation refers to laws made by:",
+    options: ["The National Assembly","Non-legislative bodies under powers granted by parliament","The Supreme Court","International organizations"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "16. Which Nigerian constitution formally established a federal structure with three regions?",
+    options: ["Clifford Constitution of 1922","Richards Constitution of 1946","Lyttleton Constitution of 1954","Independence Constitution of 1960"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "17. An electoral system in which the candidate with the highest number of votes wins, even without an absolute majority, is called:",
+    options: ["Proportional representation","Simple plurality (First-past-the-post)","Second ballot system","Alternative vote"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "18. Which of the following is a characteristic of a fascist state?",
+    options: ["Multi-party democracy","Totalitarian control and extreme nationalism","Separation of powers","Protection of minority rights"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "19. The principle of collective responsibility is associated with the:",
+    options: ["Presidential system","Parliamentary system","Military regime","Monarchical system"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "20. The headquarters of the Economic Community of West African States (ECOWAS) is located in:",
+    options: ["Accra, Ghana","Abuja, Nigeria","Dakar, Senegal","Lomé, Togo"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "21. Judicial review empowers the judiciary to:",
+    options: ["Appoint cabinet ministers","Declare executive or legislative acts unconstitutional","Draft the national budget","Dissolve parliament"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "22. Which of the following was the first political party in Nigeria?",
+    options: ["National Council of Nigeria and the Cameroons (NCNC)","Nigerian National Democratic Party (NNDP)","Action Group (AG)","Northern People's Congress (NPC)"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "23. Public corporations are established mainly to:",
+    options: ["Maximize profits for private shareholders","Provide essential services to the public","Fund political campaigns","Regulate foreign embassies"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "24. In the pre-colonial Oyo Empire, the council of kingmakers was known as the:",
+    options: ["Ogboni","Oyomesi","Eso","Aremo"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "25. Citizenship by naturalization is acquired when a foreigner:",
+    options: ["Is born in the country","Has parents from the country","Fulfills constitutional residency and legal requirements","Visits the country as a diplomat"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "26. The amalgamation of the Northern and Southern Protectorates of Nigeria took place in:",
+    options: ["1900","1914","1922","1960"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "27. A bicameral legislature consists of:",
+    options: ["One legislative chamber","Two legislative chambers","Three tiers of government","Military and civilian rulers"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "28. Which ideology advocates for state ownership of the means of production and distribution?",
+    options: ["Capitalism","Socialism","Feudalism","Liberalism"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "29. The pre-colonial Igbo political system is best described as:",
+    options: ["Centralized and autocratic","Acephalous (stateless) and decentralized","Feudal monarchy","Military dictatorship"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "30. The Nigerian Civil War lasted from:",
+    options: ["1960 to 1963","1966 to 1967","1967 to 1970","1975 to 1979"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "31. Which Nigerian constitution introduced the presidential system of government?",
+    options: ["1960 Constitution","1963 Constitution","1979 Constitution","1954 Constitution"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "32. The civil service is characterized by all of the following EXCEPT:",
+    options: ["Permanence","Political neutrality","Anonymity","Partisanship"],
+    ans: 3
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "33. A vote of no confidence is passed by the legislature against the executive in a:",
+    options: ["Presidential system","Parliamentary system","Military regime","Absolute monarchy"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "34. Which of the following countries is a permanent member of the UN Security Council with veto power?",
+    options: ["Germany","Nigeria","France","Brazil"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "35. The Organization of African Unity (OAU) was transformed into the African Union (AU) in:",
+    options: ["1963","1991","2002","2010"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "36. Gerrymandering refers to the practice of:",
+    options: ["Rigging ballot boxes on election day","Manipulating electoral constituency boundaries to favour a party","Disqualifying opposition candidates","Bribing electoral officers"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "37. The French colonial policy that aimed at turning Africans into French citizens was called:",
+    options: ["Indirect Rule","Policy of Assimilation","Policy of Association","Paternalism"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "38. Under the 1999 Constitution of Nigeria, items on which both the Federal and State governments can legislate belong to the:",
+    options: ["Exclusive Legislative List","Concurrent Legislative List","Residual Legislative List","Executive List"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "39. Who was Nigeria's first ceremonial President?",
+    options: ["Sir Abubakar Tafawa Balewa","Dr. Nnamdi Azikiwe","Chief Obafemi Awolowo","General Yakubu Gowon"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "40. The Aba Women's Riot of 1929 was primarily a protest against:",
+    options: ["Abolition of slave trade","Arbitrary taxation and warrant chiefs","Introduction of Western education","Construction of railways"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "41. An Ombudsman (Public Complaints Commission) is established to:",
+    options: ["Prosecute armed robbers","Investigate citizens' complaints against administrative injustice","Conduct national elections","Collect customs duties"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "42. Which of the following is a feature of a confederal state?",
+    options: ["Strong central government and weak states","Weak central authority and sovereign component states","Absence of a written constitution","Single unified judiciary"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "43. The term plebiscite (referendum) means:",
+    options: ["Appointment of judges by the president","Direct vote by the electorate on a specific political issue","Impeachment of a governor","Dissolution of local governments"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "44. In Nigeria, the 1976 Local Government Reforms made local government the:",
+    options: ["First tier of government","Second tier of government","Third tier of government","Advisory arm of state ministries"],
+    ans: 2
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "45. Which principle ensures that no single arm of government becomes too powerful?",
+    options: ["Fusion of powers","Checks and balances","Collective responsibility","Supremacy of parliament"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "46. The Commonwealth of Nations is an association of:",
+    options: ["All French-speaking countries","Britain and its former colonies","Oil-producing nations","West African states only"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "47. Which of the following is an agent of political socialization?",
+    options: ["The family","The Central Bank","The Customs Service","The Fire Service"],
+    ans: 0
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "48. The concept of checks and balances is most prominent in a:",
+    options: ["Parliamentary system","Presidential system","Unitary monarchy","Military government"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "49. The first military coup in Nigeria occurred on:",
+    options: ["October 1, 1960","January 15, 1966","July 29, 1966","July 29, 1975"],
+    ans: 1
+  },
+  {
+    subject: "GOVERMENT",
+    topic: "General",
+    q: "50. Fundamental human rights can be legally restricted during:",
+    options: ["National elections","A state of emergency","Religious festivals","Parliamentary debates"],
+    ans: 1
+  }
+];
+  </script>
+  <!-- QUESTION_BANK_END -->
+
+  <script>
+    (function () {
+      var MAX_QUESTIONS_PER_SUBJECT = 100;
+      var LOCKER_SALT = "PCE_CBT_2026_SALT_#91";
+      var PASS_STORAGE_KEY = "GHS_CBT_ADMIN_DIGEST_V2";
+      var HISTORY_STORAGE_KEY = "GHS_CBT_SCORE_HISTORY_V1";
+      var memoryHistory = [];
+      var memoryDigest = null;
+
+      function pad8Hex(num) {
+        var hex = (num >>> 0).toString(16);
+        while (hex.length < 8) {
+          hex = "0" + hex;
+        }
+        return hex;
+      }
+
+      function computePassDigest(plainPass) {
+        var input = LOCKER_SALT + "::" + String(plainPass || "");
+        var h1 = 0x811c9dc5;
+        var h2 = 0x01000193;
+        for (var i = 0; i < input.length; i++) {
+          var code = input.charCodeAt(i);
+          h1 = ((h1 ^ code) * 0x01000193) >>> 0;
+          h2 = (((h2 << 5) - h2) + code + i * 17) >>> 0;
+        }
+        return pad8Hex(h1) + pad8Hex(h2);
+      }
+
+      /* EMBEDDED_DIGEST_START */
+      var EMBEDDED_DIGEST = "1e30ad4c49714db0";
+      /* EMBEDDED_DIGEST_END */
+      var DEFAULT_DIGEST = EMBEDDED_DIGEST || computePassDigest("945766");
+
+      var sessionSubjects = [];
+      var activeSubjectIdx = 0;
+      var timerInterval = null;
+      var remainingSeconds = 0;
+      var examInProgress = false;
+      var studentInfo = { name: "", regNo: "", school: "" };
+      var previousScreenId = "loginScreen";
+      var lastCalcAns = 0;
+      var failedAttempts = 0;
+      var lockoutUntil = 0;
+      var latestShareSummary = "";
+      var pendingAutoSubmit = false;
+
+      function getEl(id) {
+        return document.getElementById(id);
+      }
+
+      function onTap(el, handler) {
+        if (!el) return;
+        el.onclick = function (e) {
+          return handler.call(this, e);
+        };
+      }
+
+      window.onerror = function (msg, url, line) {
+        var status = getEl("shareStatus");
+        if (status) {
+          status.style.color = "#dc2626";
+          status.textContent = "Error (line " + line + "): " + msg;
+        }
+      };
+
+      window.onbeforeunload = function (e) {
+        if (examInProgress) {
+          var msg = "Your examination is currently in progress. Leaving this page will lose your unsaved answers.";
+          e.returnValue = msg;
+          return msg;
+        }
+      };
+
+      function cleanSpaces(s) {
+        return String(s || "").replace(/\s+/g, " ").replace(/^\s+|\s+$/g, "");
+      }
+
+      function escapeHtml(s) {
+        return String(s || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function getActiveAdminDigest() {
+        if (memoryDigest) return memoryDigest;
+        if (EMBEDDED_DIGEST && EMBEDDED_DIGEST.length >= 8) {
+          memoryDigest = EMBEDDED_DIGEST;
+          return EMBEDDED_DIGEST;
+        }
+        try {
+          var saved = localStorage.getItem(PASS_STORAGE_KEY);
+          if (saved && saved.length >= 8) {
+            memoryDigest = saved;
+            return saved;
+          }
+        } catch (e) {}
+        return DEFAULT_DIGEST;
+      }
+
+      function saveNewAdminDigest(newDigest) {
+        DEFAULT_DIGEST = newDigest;
+        EMBEDDED_DIGEST = newDigest;
+        memoryDigest = newDigest;
+        try {
+          localStorage.setItem(PASS_STORAGE_KEY, newDigest);
+        } catch (e) {}
+      }
+
+      function checkAdminPassword(enteredPlain) {
+        var now = new Date().getTime();
+        if (now < lockoutUntil) {
+          var secsLeft = Math.ceil((lockoutUntil - now) / 1000);
+          return { ok: false, locked: true, secsLeft: secsLeft };
+        }
+
+        var matches = computePassDigest(enteredPlain) === getActiveAdminDigest();
+        if (matches) {
+          failedAttempts = 0;
+          lockoutUntil = 0;
+          return { ok: true, locked: false, secsLeft: 0 };
+        }
+
+        failedAttempts++;
+        if (failedAttempts >= 3) {
+          lockoutUntil = now + 15000;
+          failedAttempts = 0;
+          return { ok: false, locked: true, secsLeft: 15 };
+        }
+        return { ok: false, locked: false, secsLeft: 0 };
+      }
+
+      function showError(msg) {
+        var errBox = getEl("loginError");
+        if (!errBox) return;
+        if (msg) {
+          errBox.textContent = msg;
+          errBox.className = "error-msg";
+        } else {
+          errBox.className = "error-msg hidden";
+        }
+      }
+
+      function formatTime(sec) {
+        var safeSec = Math.max(0, sec);
+        var m = Math.floor(safeSec / 60);
+        var s = safeSec % 60;
+        return (m < 10 ? "0" + m : m) + ":" + (s < 10 ? "0" + s : s);
+      }
+
+      // =====================================================================
+      // SUBJECT CONFIGURATION
+      // =====================================================================
+      function countQuestionsForSubject(subName) {
+        var count = 0;
+        for (var i = 0; i < QUESTIONS.length; i++) {
+          if ((QUESTIONS[i].subject || EXAM_SUBJECTS[0]) === subName) {
+            count++;
+          }
+        }
+        return count;
+      }
+
+      function readFourSubjectInputs() {
+        var slots = ["subjectSlot1", "subjectSlot2", "subjectSlot3", "subjectSlot4"];
+        var active = [];
+        for (var i = 0; i < slots.length; i++) {
+          var el = getEl(slots[i]);
+          var val = el ? cleanSpaces(el.value) : "";
+          if (val !== "" && active.indexOf(val) === -1) {
+            active.push(val);
+          }
+        }
+        if (!active.length) {
+          active = ["GSM Repair"];
+          getEl("subjectSlot1").value = "GSM Repair";
+        }
+        return active.slice(0, 4);
+      }
+
+      function writeFourSubjectInputs(list) {
+        var slots = ["subjectSlot1", "subjectSlot2", "subjectSlot3", "subjectSlot4"];
+        var cleanList = [];
+        for (var i = 0; i < (list || []).length; i++) {
+          var v = cleanSpaces(list[i]);
+          if (v && cleanList.indexOf(v) === -1 && cleanList.length < 4) {
+            cleanList.push(v);
+          }
+        }
+        if (!cleanList.length) cleanList = ["GSM Repair"];
+        EXAM_SUBJECTS = cleanList;
+
+        for (var s = 0; s < slots.length; s++) {
+          if (getEl(slots[s])) {
+            getEl(slots[s]).value = cleanList[s] || "";
+          }
+        }
+        refreshTargetSubjectDropdown();
+        refreshStudentExamNotice();
+      }
+
+      function refreshTargetSubjectDropdown() {
+        var sel = getEl("targetSubjectSelect");
+        if (!sel) return;
+        var prevVal = sel.value;
+        sel.innerHTML = "";
+        for (var i = 0; i < EXAM_SUBJECTS.length; i++) {
+          var qCount = countQuestionsForSubject(EXAM_SUBJECTS[i]);
+          var opt = document.createElement("option");
+          opt.value = EXAM_SUBJECTS[i];
+          opt.textContent = "Subject " + (i + 1) + ": " + EXAM_SUBJECTS[i] + " (" + qCount + "/" + MAX_QUESTIONS_PER_SUBJECT + " Qs)";
+          sel.appendChild(opt);
+        }
+        if (prevVal && EXAM_SUBJECTS.indexOf(prevVal) !== -1) {
+          sel.value = prevVal;
+        }
+      }
+
+      function getAdminTimerMinutes() {
+        var rawMins = parseInt(getEl("adminTimerMinutesInput").value, 10);
+        if (isNaN(rawMins) || rawMins < 0) rawMins = 30;
+        getEl("adminTimerMinutesInput").value = rawMins;
+        return rawMins;
+      }
+
+      function refreshStudentExamNotice() {
+        var notice = getEl("studentExamNotice");
+        if (!notice) return;
+        var mins = getAdminTimerMinutes();
+        var timerLabel = mins === 0 ? "Untimed (Practice Mode)" : (mins + " Minutes");
+        var subjSummary = [];
+        for (var i = 0; i < EXAM_SUBJECTS.length; i++) {
+          var c = countQuestionsForSubject(EXAM_SUBJECTS[i]);
+          if (c > 0) {
+            subjSummary.push(EXAM_SUBJECTS[i] + " (" + c + " Qs)");
+          }
+        }
+        var subjLine = subjSummary.length ? subjSummary.join(" | ") : EXAM_SUBJECTS.join(" | ");
+        notice.innerHTML =
+          "1. Enter your Candidate Full Name and click <strong>Proceed to Examination Hall</strong>.<br>" +
+          "2. Duration: <strong>" + escapeHtml(timerLabel) + "</strong>. Inside the exam hall, click any subject tab at the top to jump straight to the subject of your choice.<br>" +
+          "3. Available Subjects: <strong>" + escapeHtml(subjLine) + "</strong>";
+      }
+
+      function ensureQuestionsHaveSubjects() {
+        var defaultSubj = EXAM_SUBJECTS[0] || "GSM Repair";
+        for (var i = 0; i < QUESTIONS.length; i++) {
+          if (!cleanSpaces(QUESTIONS[i].subject)) {
+            QUESTIONS[i].subject = defaultSubj;
+          }
+        }
+      }
+
+      // =====================================================================
+      // SCIENTIFIC CALCULATOR
+      // =====================================================================
+      function degToRad(deg) {
+        return (deg * Math.PI) / 180;
+      }
+
+      function calcSin(deg) {
+        var val = Math.sin(degToRad(deg));
+        return Math.abs(val) < 1e-12 ? 0 : val;
+      }
+
+      function calcCos(deg) {
+        var val = Math.cos(degToRad(deg));
+        return Math.abs(val) < 1e-12 ? 0 : val;
+      }
+
+      function calcTan(deg) {
+        var mod = ((deg % 180) + 180) % 180;
+        if (mod === 90) return NaN;
+        var val = Math.tan(degToRad(deg));
+        return Math.abs(val) < 1e-12 ? 0 : val;
+      }
+
+      function calcSqrt(x) { return Math.sqrt(x); }
+      function calcLog(x) { return Math.log(x) / Math.LN10; }
+      function calcLn(x) { return Math.log(x); }
+
+      function evaluateMathExpression(expr) {
+        var clean = cleanSpaces(expr);
+        if (!clean) return 0;
+
+        clean = clean
+          .replace(/\bANS\b/gi, "(" + lastCalcAns + ")")
+          .replace(/(\d|\))(?=(pi|e|sin|cos|tan|sqrt|log|ln|\())/gi, "$1*")
+          .replace(/\bpi\b/gi, "(" + Math.PI + ")")
+          .replace(/\be\b/gi, "(" + Math.E + ")")
+          .replace(/sin\(/g, "calcSin(")
+          .replace(/cos\(/g, "calcCos(")
+          .replace(/tan\(/g, "calcTan(")
+          .replace(/sqrt\(/g, "calcSqrt(")
+          .replace(/log\(/g, "calcLog(")
+          .replace(/ln\(/g, "calcLn(")
+          .replace(/\^/g, "**");
+
+        var openCount = (clean.match(/\(/g) || []).length;
+        var closeCount = (clean.match(/\)/g) || []).length;
+        while (closeCount < openCount) {
+          clean += ")";
+          closeCount++;
+        }
+
+        if (!/^[0-9+\-*/().\s*calcSincoqrtgEPIeMath_]+$/.test(clean)) {
+          throw new Error("Invalid characters");
+        }
+
+        var fn = new Function("calcSin", "calcCos", "calcTan", "calcSqrt", "calcLog", "calcLn", "return (" + clean + ");");
+        var result = fn(calcSin, calcCos, calcTan, calcSqrt, calcLog, calcLn);
+        if (typeof result !== "number" || !isFinite(result)) {
+          throw new Error("Math error");
+        }
+        return Math.round(result * 1e10) / 1e10;
+      }
+
+      function appendToCalc(token) {
+        var disp = getEl("calcDisplay");
+        if (token === "*10^" && (!disp.value || /[+\-*/(^]$/.test(disp.value))) {
+          disp.value = disp.value + "10^";
+        } else {
+          disp.value = disp.value + token;
+        }
+      }
+
+      function runCalcAction(act) {
+        var disp = getEl("calcDisplay");
+        var resEl = getEl("calcResultLine");
+
+        if (act === "clear") {
+          disp.value = "";
+          resEl.style.color = "#4ade80";
+          resEl.textContent = "Ans: " + lastCalcAns;
+          return;
+        }
+        if (act === "back") {
+          disp.value = disp.value.slice(0, -1);
+          return;
+        }
+        if (act === "sign") {
+          if (!disp.value) disp.value = "-";
+          else if (disp.value.charAt(0) === "-") disp.value = disp.value.slice(1);
+          else disp.value = "-" + disp.value;
+          return;
+        }
+        if (act === "eval") {
+          try {
+            var ans = evaluateMathExpression(disp.value);
+            lastCalcAns = ans;
+            resEl.style.color = "#4ade80";
+            resEl.textContent = "= " + ans;
+            disp.value = String(ans);
+          } catch (err) {
+            resEl.style.color = "#f87171";
+            resEl.textContent = "Error: Check expression";
+          }
+        }
+      }
+
+      // =====================================================================
+      // ADMIN PANEL ACTIONS
+      // =====================================================================
+      function syncSchoolHeadingFromAdmin() {
+        var val = cleanSpaces(getEl("adminSchoolHeadingInput").value);
+        var finalHeading = val || "PCE-CBT";
+        getEl("mainSchoolHeading").textContent = finalHeading;
+        getEl("adminSchoolHeadingInput").value = finalHeading;
+      }
+
+      function toggleChangePasswordPopup() {
+        var box = getEl("changePassBox");
+        var msgEl = getEl("passChangeMsg");
+        if (box.className.indexOf("hidden") !== -1) {
+          box.className = "sub-box";
+          msgEl.textContent = "";
+          getEl("currentAdminPassInput").value = "";
+          getEl("newAdminPassInput").value = "";
+          getEl("confirmNewAdminPassInput").value = "";
+          getEl("currentAdminPassInput").focus();
+        } else {
+          box.className = "sub-box hidden";
+        }
+      }
+
+      function handleChangeAdminPassword() {
+        var curPass = getEl("currentAdminPassInput").value;
+        var newPass = getEl("newAdminPassInput").value;
+        var confPass = getEl("confirmNewAdminPassInput").value;
+        var msgEl = getEl("passChangeMsg");
+
+        var auth = checkAdminPassword(curPass);
+        if (auth.locked) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "Locked due to wrong attempts. Wait " + auth.secsLeft + "s.";
+          return;
+        }
+        if (!auth.ok) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "Current password is incorrect.";
+          return;
+        }
+        if (!newPass || newPass.length < 4) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "New password must be at least 4 characters.";
+          return;
+        }
+        if (newPass !== confPass) {
+          msgEl.style.color = "#dc2626";
+          msgEl.textContent = "New password and confirmation do not match.";
+          return;
+        }
+
+        saveNewAdminDigest(computePassDigest(newPass));
+        getEl("currentAdminPassInput").value = "";
+        getEl("newAdminPassInput").value = "";
+        getEl("confirmNewAdminPassInput").value = "";
+        getEl("changePassBox").className = "sub-box hidden";
+        msgEl.style.color = "#15803d";
+        msgEl.textContent = "Admin password updated! Click 'Download Shareable .html' to save permanently.";
+      }
+
+      function applyAdminSettings() {
+        syncSchoolHeadingFromAdmin();
+        var mins = getAdminTimerMinutes();
+        var activeSubs = readFourSubjectInputs();
+        writeFourSubjectInputs(activeSubs);
+        ensureQuestionsHaveSubjects();
+
+        var newSub = cleanSpaces(getEl("newSubtitleInput").value);
+        if (newSub) {
+          getEl("examSubtitle").textContent = newSub;
+        }
+
+        var shuffleOn = getEl("adminShuffleCheckbox").checked;
+        getEl("converterMsg").style.color = "#15803d";
+        getEl("converterMsg").textContent =
+          "Settings saved! Duration = " + (mins === 0 ? "Untimed" : mins + " min") +
+          " | Subjects (" + activeSubs.length + "): " + activeSubs.join(", ") +
+          " | Randomize = " + (shuffleOn ? "ON" : "OFF") + ".";
+      }
+
+      function cloneAndShuffleQuestions(sourceList, shouldShuffle) {
+        var copy = [];
+        for (var i = 0; i < sourceList.length; i++) {
+          copy.push({
+            subject: sourceList[i].subject,
+            topic: sourceList[i].topic,
+            q: sourceList[i].q,
+            options: sourceList[i].options.slice(0),
+            ans: sourceList[i].ans
+          });
+        }
+        if (!shouldShuffle) return copy;
+
+        for (var j = copy.length - 1; j > 0; j--) {
+          var randIdx = Math.floor(Math.random() * (j + 1));
+          var temp = copy[j];
+          copy[j] = copy[randIdx];
+          copy[randIdx] = temp;
+        }
+        return copy;
+      }
+
+      // =====================================================================
+      // HISTORY STORAGE
+      // =====================================================================
+      function loadScoreHistory() {
+        try {
+          var raw = localStorage.getItem(HISTORY_STORAGE_KEY);
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.length) {
+              memoryHistory = parsed;
+              return parsed;
+            }
+          }
+        } catch (e) {}
+        return memoryHistory.slice(0);
+      }
+
+      function saveScoreToHistory(entry) {
+        var list = loadScoreHistory();
+        list.unshift(entry);
+        memoryHistory = list;
+        try {
+          localStorage.setItem(HISTORY_STORAGE_KEY, JSON.stringify(list));
+        } catch (e) {}
+      }
+
+      function renderScoreHistory() {
+        var list = loadScoreHistory();
+        var box = getEl("historyList");
+        if (!list.length) {
+          box.innerHTML = '<div class="history-empty">No saved examination records yet.</div>';
+          return;
+        }
+
+        var html = "";
+        for (var i = 0; i < list.length; i++) {
+          var r = list[i];
+          var regTxt = r.regNo ? " [" + escapeHtml(r.regNo) + "]" : "";
+          html +=
+            '<div class="history-card">' +
+              '<div class="history-top">' +
+                '<span>' + (i + 1) + ". " + escapeHtml(r.name) + regTxt + '</span>' +
+                '<span>' + escapeHtml(r.scoreText) + " &mdash; " + escapeHtml(r.pct) + "% (" + escapeHtml(r.grade) + ")</span>" +
+              '</div>' +
+              '<div style="font-size: 0.82rem; color: #475569; margin-top: 4px;">' +
+                'Institution: <strong>' + escapeHtml(r.school) + '</strong> | Exam: ' + escapeHtml(r.examTitle) +
+              '</div>' +
+              (r.breakdownText
+                ? '<div style="font-size: 0.8rem; color: #1e3a8a; margin-top: 3px;">Subjects: ' + escapeHtml(r.breakdownText) + '</div>'
+                : '') +
+              '<div style="font-size: 0.76rem; color: #64748b; margin-top: 2px;">' +
+                'Date: ' + escapeHtml(r.dateStr) +
+              '</div>' +
+            '</div>';
+        }
+        box.innerHTML = html;
+      }
+
+      function openHistoryScreen(fromScreenId) {
+        previousScreenId = fromScreenId || "loginScreen";
+        getEl("loginScreen").className = "section hidden";
+        getEl("examScreen").className = "section hidden";
+        getEl("resultScreen").className = "section hidden";
+        getEl("historyScreen").className = "section";
+        getEl("confirmClearHistoryBox").className = "sub-box hidden";
+        getEl("historyStatus").textContent = "";
+        renderScoreHistory();
+        window.scrollTo(0, 0);
+      }
+
+      function confirmClearScoreHistory() {
+        var statusEl = getEl("historyStatus");
+        var entered = getEl("clearHistoryPassInput").value;
+        var res = checkAdminPassword(entered);
+
+        if (res.locked) {
+          statusEl.style.color = "#dc2626";
+          statusEl.textContent = "Too many wrong attempts. Wait " + res.secsLeft + " seconds.";
+          return;
+        }
+        if (!res.ok) {
+          statusEl.style.color = "#dc2626";
+          statusEl.textContent = "Incorrect password. Records were not cleared.";
+          return;
+        }
+
+        memoryHistory = [];
+        try {
+          localStorage.removeItem(HISTORY_STORAGE_KEY);
+        } catch (e) {}
+
+        getEl("clearHistoryPassInput").value = "";
+        getEl("confirmClearHistoryBox").className = "sub-box hidden";
+        renderScoreHistory();
+        statusEl.style.color = "#15803d";
+        statusEl.textContent = "Examination records cleared.";
+      }
+
+      // =====================================================================
+      // RAW QUESTION TO CBT CONVERTER (1 - 100 PER SUBJECT)
+      // =====================================================================
+      var LETTER_MAP = { A: 0, B: 1, C: 2, D: 3 };
+
+      function letterToIdx(val) {
+        if (!val) return -1;
+        var t = cleanSpaces(val).toUpperCase();
+        if (t.length === 0) return -1;
+        var c = t.charAt(0);
+        if (LETTER_MAP.hasOwnProperty(c)) return LETTER_MAP[c];
+        if (t === "0" || t === "1" || t === "2" || t === "3") return parseInt(t, 10);
+        return -1;
+      }
+
+      function splitInlineOptions(line) {
+        var upperLine = line.toUpperCase();
+        var markers = ["A.", "B.", "C.", "D."];
+        var hits = [];
+        for (var i = 0; i < markers.length; i++) {
+          var pos = upperLine.indexOf(markers[i]);
+          if (pos !== -1 && (pos === 0 || /\s/.test(line.charAt(pos - 1)))) {
+            hits.push({ pos: pos, len: markers[i].length });
+          }
+        }
+        if (hits.length < 2) {
+          hits = [];
+          var alt = ["A)", "B)", "C)", "D)"];
+          for (var j = 0; j < alt.length; j++) {
+            var pos2 = upperLine.indexOf(alt[j]);
+            if (pos2 !== -1 && (pos2 === 0 || /\s/.test(line.charAt(pos2 - 1)))) {
+              hits.push({ pos: pos2, len: alt[j].length });
+            }
+          }
+        }
+        if (hits.length < 2) return null;
+
+        var opts = [];
+        for (var k = 0; k < hits.length; k++) {
+          var start = hits[k].pos + hits[k].len;
+          var end = (k + 1 < hits.length) ? hits[k + 1].pos : line.length;
+          opts.push(cleanSpaces(line.slice(start, end)));
+        }
+        return opts;
+      }
+
+      function parseRawQuestions(rawText, fallbackTopic, chosenSubject) {
+        var linesRaw = String(rawText || "").replace(/\r\n/g, "\n").replace(/\r/g, "\n").split("\n");
+        var lines = [];
+        for (var i = 0; i < linesRaw.length; i++) {
+          var cleaned = cleanSpaces(linesRaw[i]);
+          if (cleaned !== "") lines.push(cleaned);
+        }
+
+        var merged = [];
+        var idx = 0;
+        while (idx < lines.length) {
+          if (/^\d{1,3}\.?$/.test(lines[idx]) && idx + 1 < lines.length && /^[A-Da-d0-3][.)]?$/.test(lines[idx + 1])) {
+            merged.push(lines[idx] + " " + lines[idx + 1]);
+            idx += 2;
+          } else {
+            merged.push(lines[idx]);
+            idx += 1;
+          }
+        }
+
+        var keyMap = {};
+        var qList = [];
+        var cur = null;
+        var activeTopic = cleanSpaces(fallbackTopic) || "General";
+
+        for (var r = 0; r < merged.length; r++) {
+          var line = merged[r];
+
+          if (/^(answer\s*key|answers|marking\s*scheme|solutions)$/i.test(line)) {
+            continue;
+          }
+
+          if (cur === null && qList.length === 0 && !/^\d{1,3}[.)]\s*/.test(line)) {
+            activeTopic = line;
+            continue;
+          }
+
+          var keyTokens = line.match(/\b(\d{1,3})\s*[.):\-]?\s*([A-Da-d0-3])\b/g);
+          var isKeyOnly =
+            keyTokens &&
+            !/^\d{1,3}[.)]\s*[A-Za-z"'(₦-].{6,}/.test(line) &&
+            line.replace(/\b(\d{1,3})\s*[.):\-]?\s*([A-Da-d0-3])\b/g, "").replace(/[,;\s]/g, "").length === 0;
+
+          if (isKeyOnly) {
+            for (var kt = 0; kt < keyTokens.length; kt++) {
+              var pair = keyTokens[kt].match(/^(\d{1,3})\s*[.):\-]?\s*([A-Da-d0-3])$/);
+              if (pair) {
+                var qN = parseInt(pair[1], 10);
+                var aI = letterToIdx(pair[2]);
+                if (aI >= 0) keyMap[qN] = aI;
+              }
+            }
+            continue;
+          }
+
+          var inlineAns = line.match(/^(?:answer|ans|key)\s*[:\-]\s*(.+)$/i);
+          if (inlineAns && cur) {
+            cur.inlineAns = letterToIdx(inlineAns[1]);
+            continue;
+          }
+
+          var qMatch = line.match(/^(\d{1,3})[.)]\s*(.+)$/);
+          if (qMatch && (cur === null || cur.options.length > 0 || cur.inlineAns !== null || qList.length === 0)) {
+            if (cur) qList.push(cur);
+            cur = {
+              num: parseInt(qMatch[1], 10),
+              subject: chosenSubject,
+              topic: activeTopic,
+              q: qMatch[1] + ". " + qMatch[2],
+              options: [],
+              inlineAns: null
+            };
+            continue;
+          }
+
+          if (!cur) continue;
+
+          var horiz = splitInlineOptions(line);
+          if (horiz) {
+            for (var h = 0; h < horiz.length; h++) cur.options.push(horiz[h]);
+            continue;
+          }
+
+          var singleOpt = line.match(/^([A-Da-d])[.)]\s*(.+)$/);
+          if (singleOpt && cur.options.length < 4) {
+            cur.options.push(cleanSpaces(singleOpt[2]));
+            continue;
+          }
+
+          if (cur.options.length > 0) {
+            cur.options[cur.options.length - 1] += " " + line;
+          } else {
+            cur.q += " " + line;
+          }
+        }
+
+        if (cur) qList.push(cur);
+
+        var finalArr = [];
+        for (var n = 0; n < qList.length && finalArr.length < MAX_QUESTIONS_PER_SUBJECT; n++) {
+          var item = qList[n];
+          var opts = item.options.length ? item.options : ["Option A", "Option B", "Option C", "Option D"];
+          var rawAns = 0;
+          if (item.inlineAns !== null && item.inlineAns >= 0) {
+            rawAns = item.inlineAns;
+          } else if (keyMap.hasOwnProperty(item.num)) {
+            rawAns = keyMap[item.num];
+          }
+          var safeAns = Math.max(0, Math.min(rawAns, opts.length - 1));
+          finalArr.push({
+            subject: item.subject,
+            topic: item.topic,
+            q: item.q,
+            options: opts,
+            ans: safeAns
+          });
+        }
+        return finalArr;
+      }
+
+      function convertQuestionsInApp() {
+        var raw = getEl("rawPasteBox").value;
+        var defTopic = getEl("defaultTopicInput").value;
+        var newSub = cleanSpaces(getEl("newSubtitleInput").value);
+        var importMode = getEl("importModeSelect").value;
+        var activeSubs = readFourSubjectInputs();
+        writeFourSubjectInputs(activeSubs);
+
+        var chosenSubj = cleanSpaces(getEl("targetSubjectSelect").value) || activeSubs[0];
+
+        syncSchoolHeadingFromAdmin();
+        getAdminTimerMinutes();
+
+        if (newSub) {
+          getEl("examSubtitle").textContent = newSub;
+        }
+
+        var parsed = parseRawQuestions(raw, defTopic, chosenSubj);
+        if (!parsed.length) {
+          getEl("converterMsg").style.color = "#dc2626";
+          getEl("converterMsg").textContent = "No questions detected. Ensure raw questions are numbered 1 to 100 (e.g. 1. Question...).";
+          return false;
+        }
+
+        ensureQuestionsHaveSubjects();
+        var updatedBank = [];
+        var trimmedNotice = "";
+
+        if (importMode === "replace") {
+          for (var i = 0; i < QUESTIONS.length; i++) {
+            if (QUESTIONS[i].subject !== chosenSubj) {
+              updatedBank.push(QUESTIONS[i]);
+            }
+          }
+          var cappedReplace = parsed.slice(0, MAX_QUESTIONS_PER_SUBJECT);
+          if (parsed.length > MAX_QUESTIONS_PER_SUBJECT) {
+            trimmedNotice = " (Capped at 100 questions max per subject.)";
+          }
+          updatedBank = updatedBank.concat(cappedReplace);
+        } else {
+          var existingCount = countQuestionsForSubject(chosenSubj);
+          var allowedSlots = Math.max(0, MAX_QUESTIONS_PER_SUBJECT - existingCount);
+          if (allowedSlots === 0) {
+            getEl("converterMsg").style.color = "#dc2626";
+            getEl("converterMsg").textContent = "'" + chosenSubj + "' already has the maximum 100 questions. Switch Import Mode to 'Replace' or clear it first.";
+            return false;
+          }
+          var cappedAppend = parsed.slice(0, allowedSlots);
+          if (parsed.length > allowedSlots) {
+            trimmedNotice = " (Only " + cappedAppend.length + " added to stay within the 100-question limit per subject.)";
+          }
+          updatedBank = QUESTIONS.concat(cappedAppend);
+        }
+
+        QUESTIONS = updatedBank;
+        getEl("rawPasteBox").value = "";
+        refreshTargetSubjectDropdown();
+        refreshStudentExamNotice();
+
+        var totalForSubj = countQuestionsForSubject(chosenSubj);
+        getEl("converterMsg").style.color = "#15803d";
+        getEl("converterMsg").textContent =
+          "Converted to CBT! '" + chosenSubj + "' now has " + totalForSubj + " / " + MAX_QUESTIONS_PER_SUBJECT + " questions." + trimmedNotice;
+        return true;
+      }
+
+      function clearSelectedSubjectQuestions() {
+        var chosenSubj = cleanSpaces(getEl("targetSubjectSelect").value);
+        if (!chosenSubj) return;
+        var proceed = true;
+        try {
+          proceed = window.confirm("Remove all questions stored under '" + chosenSubj + "'?");
+        } catch (e) {}
+        if (!proceed) return;
+
+        var kept = [];
+        for (var i = 0; i < QUESTIONS.length; i++) {
+          if (QUESTIONS[i].subject !== chosenSubj) {
+            kept.push(QUESTIONS[i]);
+          }
+        }
+        QUESTIONS = kept;
+        refreshTargetSubjectDropdown();
+        refreshStudentExamNotice();
+        getEl("converterMsg").style.color = "#15803d";
+        getEl("converterMsg").textContent = "Cleared all questions under '" + chosenSubj + "'.";
+      }
+
+      function buildFullHtmlDocument() {
+        syncSchoolHeadingFromAdmin();
+        getAdminTimerMinutes();
+        var activeSubs = readFourSubjectInputs();
+        writeFourSubjectInputs(activeSubs);
+        ensureQuestionsHaveSubjects();
+
+        if (cleanSpaces(getEl("rawPasteBox").value) !== "") {
+          convertQuestionsInApp();
+        }
+
+        var h1Text = getEl("mainSchoolHeading").textContent;
+        getEl("adminSchoolHeadingInput").setAttribute("value", h1Text);
+        getEl("adminTimerMinutesInput").setAttribute("value", getEl("adminTimerMinutesInput").value);
+        getEl("subjectSlot1").setAttribute("value", getEl("subjectSlot1").value);
+        getEl("subjectSlot2").setAttribute("value", getEl("subjectSlot2").value);
+        getEl("subjectSlot3").setAttribute("value", getEl("subjectSlot3").value);
+        getEl("subjectSlot4").setAttribute("value", getEl("subjectSlot4").value);
+
+        if (getEl("adminShuffleCheckbox").checked) {
+          getEl("adminShuffleCheckbox").setAttribute("checked", "checked");
+        } else {
+          getEl("adminShuffleCheckbox").removeAttribute("checked");
+        }
+
+        var wasPanelOpen = getEl("teacherPanel").className.indexOf("hidden") === -1;
+        var wasAuthOpen = getEl("adminAuthBox").className.indexOf("hidden") === -1;
+        var wasPassOpen = getEl("changePassBox").className.indexOf("hidden") === -1;
+
+        getEl("teacherPanel").className = "teacher-panel hidden";
+        getEl("adminAuthBox").className = "teacher-panel hidden";
+        getEl("changePassBox").className = "sub-box hidden";
+        getEl("converterMsg").textContent = "";
+
+        var subjJsCode = "  var EXAM_SUBJECTS = " + JSON.stringify(EXAM_SUBJECTS) + ";";
+
+        var chunks = [];
+        for (var i = 0; i < QUESTIONS.length; i++) {
+          var q = QUESTIONS[i];
+          chunks.push(
+            "  {\n" +
+            "    subject: " + JSON.stringify(q.subject || EXAM_SUBJECTS[0]) + ",\n" +
+            "    topic: " + JSON.stringify(q.topic) + ",\n" +
+            "    q: " + JSON.stringify(q.q) + ",\n" +
+            "    options: " + JSON.stringify(q.options) + ",\n" +
+            "    ans: " + q.ans + "\n" +
+            "  }"
+          );
+        }
+        var jsCode = "  var QUESTIONS = [\n" + chunks.join(",\n") + "\n];";
+
+        var fullDoc = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+
+        var subStart = "<!-- EXAM_SUBJECTS_START -->";
+        var subEnd = "<!-- EXAM_SUBJECTS_END -->";
+        var subSPos = fullDoc.indexOf(subStart);
+        var subEPos = fullDoc.indexOf(subEnd);
+        if (subSPos !== -1 && subEPos !== -1) {
+          fullDoc =
+            fullDoc.slice(0, subSPos) +
+            subStart + "\n" +
+            '  <script id="examSubjectsScript">\n' +
+            subjJsCode + "\n" +
+            "  <\/script>\n" +
+            "  " + subEnd +
+            fullDoc.slice(subEPos + subEnd.length);
+        }
+
+        var startTag = "<!-- QUESTION_BANK_START -->";
+        var endTag = "<!-- QUESTION_BANK_END -->";
+        var sPos = fullDoc.indexOf(startTag);
+        var ePos = fullDoc.indexOf(endTag);
+
+        if (sPos !== -1 && ePos !== -1) {
+          var replacement =
+            startTag + "\n" +
+            '  <script id="questionBankScript">\n' +
+            jsCode + "\n" +
+            "  <\/script>\n" +
+            "  " + endTag;
+          fullDoc = fullDoc.slice(0, sPos) + replacement + fullDoc.slice(ePos + endTag.length);
+        }
+
+        var dStart = "/* EMBEDDED_DIGEST_START */";
+        var dEnd = "/* EMBEDDED_DIGEST_END */";
+        var dsPos = fullDoc.indexOf(dStart);
+        var dePos = fullDoc.indexOf(dEnd);
+        if (dsPos !== -1 && dePos !== -1 && memoryDigest) {
+          var dReplacement =
+            dStart + "\n" +
+            "      var EMBEDDED_DIGEST = " + JSON.stringify(memoryDigest) + ";\n" +
+            "      " + dEnd;
+          fullDoc = fullDoc.slice(0, dsPos) + dReplacement + fullDoc.slice(dePos + dEnd.length);
+        }
+
+        if (wasPanelOpen) getEl("teacherPanel").className = "teacher-panel";
+        if (wasAuthOpen) getEl("adminAuthBox").className = "teacher-panel";
+        if (wasPassOpen) getEl("changePassBox").className = "sub-box";
+
+        var fileName = cleanSpaces(getEl("mainSchoolHeading").textContent + "_" + getEl("examSubtitle").textContent)
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "_")
+          .replace(/^_+|_+$/g, "") || "cbt_exam";
+
+        return { doc: fullDoc, fileName: fileName + ".html" };
+      }
+
+      function downloadShareableHtml() {
+        var built = buildFullHtmlDocument();
+        try {
+          var blob = new Blob([built.doc], { type: "text/html;charset=utf-8" });
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement("a");
+          a.href = url;
+          a.download = built.fileName;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () {
+            try { URL.revokeObjectURL(url); } catch (e) {}
+          }, 1500);
+
+          getEl("converterMsg").style.color = "#15803d";
+          getEl("converterMsg").textContent =
+            "Downloaded '" + built.fileName + "'. Send this file via WhatsApp (as Document), Xender, or Bluetooth.";
+        } catch (e) {
+          getEl("converterMsg").style.color = "#dc2626";
+          getEl("converterMsg").textContent =
+            "Direct download is restricted in this preview. Open the file directly in Chrome/Edge to export.";
+        }
+      }
+
+      function shareCbtFile() {
+        var statusEl = getEl("shareStatus");
+        var built = buildFullHtmlDocument();
+        try {
+          if (typeof File !== "undefined" && navigator.canShare && navigator.share) {
+            var file = new File([built.doc], built.fileName, { type: "text/html" });
+            if (navigator.canShare({ files: [file] })) {
+              navigator.share({
+                title: built.fileName,
+                text: "Official Offline CBT Exam: " + getEl("examSubtitle").textContent,
+                files: [file]
+              }).then(function () {
+                statusEl.style.color = "#15803d";
+                statusEl.textContent = "CBT file shared successfully.";
+              }, function () {
+                downloadShareableHtml();
+              });
+              return;
+            }
+          }
+        } catch (e) {}
+
+        downloadShareableHtml();
+        statusEl.style.color = "#15803d";
+        statusEl.textContent = "Prepared '" + built.fileName + "' in Downloads for sharing.";
+      }
+
+      // =====================================================================
+      // MULTI-SUBJECT EXAMINATION ENGINE (JUMP TO ANY SUBJECT)
+      // =====================================================================
+      function getCurrentSubjectSession() {
+        return sessionSubjects[activeSubjectIdx];
+      }
+
+      function buildSubjectSessions(shouldShuffle) {
+        var activeSubs = readFourSubjectInputs();
+        ensureQuestionsHaveSubjects();
+        var sessions = [];
+
+        for (var s = 0; s < activeSubs.length; s++) {
+          var subName = activeSubs[s];
+          var matching = [];
+          for (var q = 0; q < QUESTIONS.length; q++) {
+            if ((QUESTIONS[q].subject || activeSubs[0]) === subName) {
+              matching.push(QUESTIONS[q]);
+            }
+          }
+          if (matching.length > 0) {
+            var capped = matching.slice(0, MAX_QUESTIONS_PER_SUBJECT);
+            var prepared = cloneAndShuffleQuestions(capped, shouldShuffle);
+            var ansList = [];
+            for (var a = 0; a < prepared.length; a++) {
+              ansList.push(null);
+            }
+            sessions.push({
+              name: subName,
+              questions: prepared,
+              answers: ansList,
+              currentIdx: 0
+            });
+          }
+        }
+
+        if (!sessions.length && QUESTIONS.length > 0) {
+          var fallbackQs = cloneAndShuffleQuestions(QUESTIONS.slice(0, MAX_QUESTIONS_PER_SUBJECT), shouldShuffle);
+          var fallbackAns = [];
+          for (var f = 0; f < fallbackQs.length; f++) fallbackAns.push(null);
+          sessions.push({
+            name: activeSubs[0] || "Examination",
+            questions: fallbackQs,
+            answers: fallbackAns,
+            currentIdx: 0
+          });
+        }
+
+        return sessions;
+      }
+
+      function updateOverallProgressBadge() {
+        var totalAns = 0;
+        var totalQs = 0;
+        for (var s = 0; s < sessionSubjects.length; s++) {
+          totalQs += sessionSubjects[s].questions.length;
+          for (var a = 0; a < sessionSubjects[s].answers.length; a++) {
+            if (sessionSubjects[s].answers[a] !== null) totalAns++;
+          }
+        }
+        getEl("overallProgressBadge").textContent = "Answered: " + totalAns + " / " + totalQs;
+      }
+
+      function startExam() {
+        var nameVal = cleanSpaces(getEl("studentName").value);
+        var regVal = cleanSpaces(getEl("candidateRegNo").value);
+        var schoolVal = cleanSpaces(getEl("mainSchoolHeading").textContent) || "PCE-CBT";
+        var mins = getAdminTimerMinutes();
+        var shouldShuffle = getEl("adminShuffleCheckbox").checked;
+
+        if (!nameVal) {
+          showError("Please enter Candidate Full Name before starting.");
+          return;
+        }
+
+        var builtSessions = buildSubjectSessions(shouldShuffle);
+        if (!builtSessions.length) {
+          showError("No questions are currently loaded in the CBT question bank.");
+          return;
+        }
+
+        showError("");
+        pendingAutoSubmit = false;
+        examInProgress = true;
+        studentInfo = { name: nameVal, regNo: regVal, school: schoolVal };
+        sessionSubjects = builtSessions;
+        activeSubjectIdx = 0;
+
+        getEl("dispName").textContent = studentInfo.name;
+        getEl("dispRegBadge").innerHTML = studentInfo.regNo ? " (<strong>Reg:</strong> " + escapeHtml(studentInfo.regNo) + ")" : "";
+        getEl("dispSchool").textContent = studentInfo.school;
+
+        getEl("loginScreen").className = "section hidden";
+        getEl("resultScreen").className = "section hidden";
+        getEl("historyScreen").className = "section hidden";
+        getEl("examScreen").className = "section";
+        getEl("toggleCalcBtn").className = "calc-toggle-btn";
+        getEl("calcPanel").className = "calc-box hidden";
+
+        if (timerInterval) {
+          clearInterval(timerInterval);
+        }
+        var timerBadge = getEl("timerDisplay");
+        if (mins > 0) {
+          remainingSeconds = mins * 60;
+          timerBadge.textContent = formatTime(remainingSeconds);
+          timerBadge.className = "timer-badge";
+          timerInterval = setInterval(function () {
+            remainingSeconds--;
+            timerBadge.textContent = formatTime(remainingSeconds);
+            if (remainingSeconds <= 120 && remainingSeconds > 0) {
+              timerBadge.className = "timer-badge warning";
+            }
+            if (remainingSeconds <= 0) {
+              clearInterval(timerInterval);
+              finalizeExam(true);
+            }
+          }, 1000);
+        } else {
+          timerBadge.textContent = "Untimed";
+          timerBadge.className = "timer-badge";
+        }
+
+        renderSubjectTabs();
+        buildPaletteForActiveSubject();
+        renderQuestion();
+        window.scrollTo(0, 0);
+      }
+
+      function renderSubjectTabs() {
+        var tabsBar = getEl("subjectTabsBar");
+        tabsBar.innerHTML = "";
+
+        for (var i = 0; i < sessionSubjects.length; i++) {
+          var sub = sessionSubjects[i];
+          var answeredCount = 0;
+          for (var a = 0; a < sub.answers.length; a++) {
+            if (sub.answers[a] !== null) answeredCount++;
+          }
+
+          var clsList = ["subject-tab-btn"];
+          if (i === activeSubjectIdx) clsList.push("active");
+          if (answeredCount === sub.questions.length && sub.questions.length > 0) clsList.push("completed-tab");
+
+          var tabBtn = document.createElement("button");
+          tabBtn.type = "button";
+          tabBtn.className = clsList.join(" ");
+          tabBtn.setAttribute("data-sub-idx", i);
+          tabBtn.textContent = sub.name + " (" + answeredCount + "/" + sub.questions.length + ")";
+
+          onTap(tabBtn, function () {
+            var nextSubIdx = parseInt(this.getAttribute("data-sub-idx"), 10);
+            if (!isNaN(nextSubIdx) && nextSubIdx >= 0 && nextSubIdx < sessionSubjects.length) {
+              activeSubjectIdx = nextSubIdx;
+              renderSubjectTabs();
+              buildPaletteForActiveSubject();
+              renderQuestion();
+            }
+          });
+
+          tabsBar.appendChild(tabBtn);
+        }
+      }
+
+      function jumpToSubject(newSubIdx, targetQuestionIdx) {
+        if (newSubIdx < 0 || newSubIdx >= sessionSubjects.length) return;
+        activeSubjectIdx = newSubIdx;
+        var sub = sessionSubjects[activeSubjectIdx];
+        if (typeof targetQuestionIdx === "number") {
+          sub.currentIdx = Math.max(0, Math.min(targetQuestionIdx, sub.questions.length - 1));
+        }
+        renderSubjectTabs();
+        buildPaletteForActiveSubject();
+        renderQuestion();
+      }
+
+      function buildPaletteForActiveSubject() {
+        var sub = getCurrentSubjectSession();
+        var palette = getEl("questionPalette");
+        palette.innerHTML = "";
+        getEl("paletteHeading").textContent =
+          sub.name + " Question Navigator (Click any number to jump):";
+
+        for (var i = 0; i < sub.questions.length; i++) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "palette-item";
+          btn.textContent = i + 1;
+          btn.setAttribute("data-idx", i);
+          onTap(btn, function () {
+            sub.currentIdx = parseInt(this.getAttribute("data-idx"), 10);
+            renderQuestion();
+          });
+          palette.appendChild(btn);
+        }
+      }
+
+      function updatePaletteForActiveSubject() {
+        var sub = getCurrentSubjectSession();
+        var items = getEl("questionPalette").children;
+        for (var i = 0; i < items.length; i++) {
+          var clsName = "palette-item";
+          if (sub.answers[i] !== null) {
+            clsName += " answered";
+          }
+          if (i === sub.currentIdx) {
+            clsName += " current";
+          }
+          items[i].className = clsName;
+        }
+      }
+
+      function selectOptionForCurrent(optIdx) {
+        var sub = getCurrentSubjectSession();
+        var qIdx = sub.currentIdx;
+        if (optIdx >= 0 && optIdx < sub.questions[qIdx].options.length) {
+          sub.answers[qIdx] = optIdx;
+          renderSubjectTabs();
+          renderQuestion();
+        }
+      }
+
+      function renderQuestion() {
+        var sub = getCurrentSubjectSession();
+        var qIdx = sub.currentIdx;
+        var item = sub.questions[qIdx];
+
+        getEl("topicBadge").textContent = sub.name + " • " + item.topic;
+        getEl("questionCounter").textContent =
+          sub.name + " — Question " + (qIdx + 1) + " of " + sub.questions.length;
+        getEl("questionText").textContent = item.q;
+
+        var container = getEl("optionsContainer");
+        container.innerHTML = "";
+        var letters = ["A", "B", "C", "D"];
+
+        for (var i = 0; i < item.options.length; i++) {
+          var optBtn = document.createElement("button");
+          optBtn.type = "button";
+          optBtn.className = sub.answers[qIdx] === i ? "option-btn selected" : "option-btn";
+          var prefix = letters[i] || (i + 1);
+          optBtn.textContent = prefix + ". " + item.options[i];
+          optBtn.setAttribute("data-opt", i);
+          onTap(optBtn, function () {
+            var chosen = parseInt(this.getAttribute("data-opt"), 10);
+            selectOptionForCurrent(chosen);
+          });
+          container.appendChild(optBtn);
+        }
+
+        var atVeryFirst = (activeSubjectIdx === 0 && qIdx === 0);
+        var atVeryLast = (activeSubjectIdx === sessionSubjects.length - 1 && qIdx === sub.questions.length - 1);
+        getEl("prevBtn").disabled = atVeryFirst;
+        getEl("nextBtn").disabled = atVeryLast;
+        updatePaletteForActiveSubject();
+        updateOverallProgressBadge();
+      }
+
+      function getGrade(pct) {
+        if (pct >= 75) return "A1 (Distinction)";
+        if (pct >= 70) return "B2 (Very Good)";
+        if (pct >= 65) return "B3 (Good)";
+        if (pct >= 50) return "C (Credit)";
+        if (pct >= 40) return "D/E (Pass)";
+        return "F9 (Fail)";
+      }
+
+      function finalizeExam(autoSubmitted) {
+        examInProgress = false;
+        if (timerInterval) {
+          clearInterval(timerInterval);
+        }
+
+        var totalScore = 0;
+        var totalQuestions = 0;
+        var letters = ["A", "B", "C", "D"];
+        var reviewHtml = "";
+        var breakdownHtml = "";
+        var breakdownParts = [];
+
+        for (var s = 0; s < sessionSubjects.length; s++) {
+          var sub = sessionSubjects[s];
+          var subScore = 0;
+          reviewHtml +=
+            '<h4 style="margin: 16px 0 8px 0; color: #1e3a8a; border-bottom: 1px solid #cbd5e1; padding-bottom: 4px;">' +
+            escapeHtml(sub.name) + '</h4>';
+
+          for (var i = 0; i < sub.questions.length; i++) {
+            var qObj = sub.questions[i];
+            var chosen = sub.answers[i];
+            var isCorrect = (chosen === qObj.ans);
+            if (isCorrect) subScore++;
+
+            var chosenLabel = chosen !== null ? (letters[chosen] || (chosen + 1)) : "";
+            var ansLabel = letters[qObj.ans] || (qObj.ans + 1);
+            var yourText = chosen !== null ? (chosenLabel + ". " + qObj.options[chosen]) : "No Answer Selected";
+            var correctText = ansLabel + ". " + qObj.options[qObj.ans];
+
+            reviewHtml +=
+              '<div class="review-item ' + (isCorrect ? "review-correct" : "review-wrong") + '">' +
+                '<div style="font-weight: bold; margin-bottom: 4px;">(' + (i + 1) + ") " + escapeHtml(qObj.q) + '</div>' +
+                '<div>Candidate Answer: <strong>' + escapeHtml(yourText) + '</strong></div>' +
+                (!isCorrect ? '<div style="color: #15803d; margin-top: 2px;">Correct Answer: <strong>' + escapeHtml(correctText) + '</strong></div>' : '') +
+              '</div>';
+          }
+
+          totalScore += subScore;
+          totalQuestions += sub.questions.length;
+          var subPct = sub.questions.length > 0 ? Math.round((subScore / sub.questions.length) * 100) : 0;
+
+          breakdownHtml +=
+            '<div class="breakdown-box">' +
+              '<strong>' + escapeHtml(sub.name) + '</strong><br>' +
+              'Score: <strong>' + subScore + ' / ' + sub.questions.length + '</strong> (' + subPct + '%)' +
+            '</div>';
+          breakdownParts.push(sub.name + ": " + subScore + "/" + sub.questions.length);
+        }
+
+        var pct = totalQuestions > 0 ? Math.round((totalScore / totalQuestions) * 100) : 0;
+        var grade = getGrade(pct);
+        var examTitle = getEl("examSubtitle").textContent;
+        var dateStr = new Date().toLocaleString();
+        var regLine = studentInfo.regNo ? " | <strong>Reg. No:</strong> " + escapeHtml(studentInfo.regNo) : "";
+
+        getEl("finalScore").textContent = totalScore + " / " + totalQuestions;
+        getEl("finalPercent").textContent = pct + "% — Grade: " + grade;
+        getEl("resultMeta").innerHTML =
+          "<strong>Candidate:</strong> " + escapeHtml(studentInfo.name) +
+          regLine +
+          " | <strong>Institution:</strong> " + escapeHtml(studentInfo.school) +
+          "<br><small>Date Issued: " + escapeHtml(dateStr) +
+          (autoSubmitted ? " <em>(Auto-submitted upon time expiration)</em>" : "") + "</small>";
+        getEl("subjectBreakdown").innerHTML = breakdownHtml;
+        getEl("reviewContainer").innerHTML = reviewHtml;
+        getEl("resultShareStatus").textContent = "";
+
+        latestShareSummary =
+          getEl("mainSchoolHeading").textContent + " - Official CBT Result\n" +
+          "Exam: " + examTitle + "\n" +
+          "Candidate: " + studentInfo.name + (studentInfo.regNo ? " (" + studentInfo.regNo + ")" : "") + "\n" +
+          "Institution: " + studentInfo.school + "\n" +
+          "Subjects: " + breakdownParts.join(" | ") + "\n" +
+          "Aggregate Score: " + totalScore + " / " + totalQuestions + " (" + pct + "%)\n" +
+          "Grade: " + grade + "\n" +
+          "Date: " + dateStr;
+
+        saveScoreToHistory({
+          name: studentInfo.name,
+          regNo: studentInfo.regNo,
+          school: studentInfo.school,
+          examTitle: examTitle,
+          breakdownText: breakdownParts.join(" | "),
+          scoreText: totalScore + " / " + totalQuestions,
+          pct: pct,
+          grade: grade,
+          dateStr: dateStr
+        });
+
+        getEl("examScreen").className = "section hidden";
+        getEl("historyScreen").className = "section hidden";
+        getEl("resultScreen").className = "section";
+        getEl("toggleCalcBtn").className = "calc-toggle-btn hidden";
+        getEl("calcPanel").className = "calc-box hidden";
+        getEl("timerDisplay").className = "timer-badge hidden";
+        window.scrollTo(0, 0);
+      }
+
+      function requestSubmitExam() {
+        if (pendingAutoSubmit) {
+          finalizeExam(true);
+          return;
+        }
+        var unanswered = 0;
+        for (var s = 0; s < sessionSubjects.length; s++) {
+          for (var k = 0; k < sessionSubjects[s].answers.length; k++) {
+            if (sessionSubjects[s].answers[k] === null) unanswered++;
+          }
+        }
+        var proceed = true;
+        try {
+          var msg = unanswered > 0
+            ? "You still have " + unanswered + " unanswered question(s) across your subjects. Submit examination anyway?"
+            : "Confirm final submission of your examination?";
+          proceed = window.confirm(msg);
+        } catch (e) {
+          proceed = true;
+        }
+        if (proceed) {
+          finalizeExam(false);
+        }
+      }
+
+      function shareResultText() {
+        var statusEl = getEl("resultShareStatus");
+        if (!latestShareSummary) return;
+
+        try {
+          if (navigator.share) {
+            navigator.share({
+              title: "Official CBT Exam Result",
+              text: latestShareSummary
+            }).then(function () {
+              statusEl.style.color = "#15803d";
+              statusEl.textContent = "Result shared.";
+            }, function () {});
+            return;
+          }
+        } catch (e) {}
+
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(latestShareSummary).then(function () {
+              statusEl.style.color = "#15803d";
+              statusEl.textContent = "Official result copied to clipboard.";
+            }, function () {
+              statusEl.textContent = latestShareSummary;
+            });
+            return;
+          }
+        } catch (e2) {}
+
+        statusEl.textContent = latestShareSummary;
+      }
+
+      // =====================================================================
+      // NAVIGATION, KEYBOARD SHORTCUTS & BUTTON WIRING
+      // =====================================================================
+      function goPrevQuestion() {
+        var sub = getCurrentSubjectSession();
+        if (!sub) return;
+        if (sub.currentIdx > 0) {
+          sub.currentIdx--;
+          renderQuestion();
+        } else if (activeSubjectIdx > 0) {
+          var prevSub = sessionSubjects[activeSubjectIdx - 1];
+          jumpToSubject(activeSubjectIdx - 1, prevSub.questions.length - 1);
+        }
+      }
+
+      function goNextQuestion() {
+        var sub = getCurrentSubjectSession();
+        if (!sub) return;
+        if (sub.currentIdx < sub.questions.length - 1) {
+          sub.currentIdx++;
+          renderQuestion();
+        } else if (activeSubjectIdx < sessionSubjects.length - 1) {
+          jumpToSubject(activeSubjectIdx + 1, 0);
+        }
+      }
+
+      document.onkeydown = function (e) {
+        if (!examInProgress) return;
+        var key = (e.key || "").toUpperCase();
+        if (key === "A") selectOptionForCurrent(0);
+        else if (key === "B") selectOptionForCurrent(1);
+        else if (key === "C") selectOptionForCurrent(2);
+        else if (key === "D") selectOptionForCurrent(3);
+        else if (e.key === "ArrowLeft") goPrevQuestion();
+        else if (e.key === "ArrowRight") goNextQuestion();
+      };
+
+      onTap(getEl("startBtn"), startExam);
+      onTap(getEl("prevBtn"), goPrevQuestion);
+      onTap(getEl("nextBtn"), goNextQuestion);
+      onTap(getEl("submitBtn"), requestSubmitExam);
+
+      onTap(getEl("printResultBtn"), function () {
+        window.print();
+      });
+
+      onTap(getEl("retakeBtn"), function () {
+        getEl("resultScreen").className = "section hidden";
+        getEl("historyScreen").className = "section hidden";
+        getEl("examScreen").className = "section hidden";
+        getEl("loginScreen").className = "section";
+        getEl("studentName").value = "";
+        getEl("candidateRegNo").value = "";
+        refreshStudentExamNotice();
+        showError("");
+        window.scrollTo(0, 0);
+      });
+
+      onTap(getEl("shareResultBtn"), shareResultText);
+      onTap(getEl("shareAppBtn"), shareCbtFile);
+
+      onTap(getEl("historyBtn"), function () {
+        openHistoryScreen("loginScreen");
+      });
+
+      onTap(getEl("resultHistoryBtn"), function () {
+        openHistoryScreen("resultScreen");
+      });
+
+      onTap(getEl("closeHistoryBtn"), function () {
+        getEl("historyScreen").className = "section hidden";
+        getEl(previousScreenId).className = "section";
+        window.scrollTo(0, 0);
+      });
+
+      onTap(getEl("clearHistoryBtn"), function () {
+        getEl("confirmClearHistoryBox").className = "sub-box";
+        getEl("clearHistoryPassInput").value = "";
+        getEl("clearHistoryPassInput").focus();
+      });
+
+      onTap(getEl("cancelClearHistoryBtn"), function () {
+        getEl("confirmClearHistoryBox").className = "sub-box hidden";
+      });
+
+      onTap(getEl("confirmClearHistoryBtn"), confirmClearScoreHistory);
+
+      onTap(getEl("toggleTeacherBtn"), function () {
+        var panel = getEl("teacherPanel");
+        var authBox = getEl("adminAuthBox");
+        if (panel.className.indexOf("hidden") === -1) {
+          panel.className = "teacher-panel hidden";
+          return;
+        }
+        if (authBox.className.indexOf("hidden") === -1) {
+          authBox.className = "teacher-panel hidden";
+          return;
+        }
+        authBox.className = "teacher-panel";
+        getEl("adminPassInput").value = "";
+        getEl("adminPassInput").focus();
+      });
+
+      onTap(getEl("confirmAdminPassBtn"), function () {
+        var entered = getEl("adminPassInput").value;
+        var res = checkAdminPassword(entered);
+        if (res.locked) {
+          showError("Too many wrong admin attempts. Wait " + res.secsLeft + " seconds.");
+          return;
+        }
+        if (!res.ok) {
+          showError("Incorrect admin password.");
+          return;
+        }
+        showError("");
+        getEl("adminAuthBox").className = "teacher-panel hidden";
+        getEl("teacherPanel").className = "teacher-panel";
+        refreshTargetSubjectDropdown();
+      });
+
+      onTap(getEl("cancelAdminPassBtn"), function () {
+        getEl("adminAuthBox").className = "teacher-panel hidden";
+        getEl("adminPassInput").value = "";
+      });
+
+      onTap(getEl("openChangePassBtn"), toggleChangePasswordPopup);
+      onTap(getEl("cancelChangePassBtn"), function () {
+        getEl("changePassBox").className = "sub-box hidden";
+      });
+      onTap(getEl("changeAdminPassBtn"), handleChangeAdminPassword);
+      onTap(getEl("applyAdminSettingsBtn"), applyAdminSettings);
+      onTap(getEl("convertNowBtn"), convertQuestionsInApp);
+      onTap(getEl("clearSubjectQsBtn"), clearSelectedSubjectQuestions);
+      onTap(getEl("downloadNewHtmlBtn"), downloadShareableHtml);
+
+      onTap(getEl("toggleCalcBtn"), function () {
+        var panel = getEl("calcPanel");
+        panel.className = (panel.className.indexOf("hidden") !== -1) ? "calc-box" : "calc-box hidden";
+      });
+
+      onTap(getEl("closeCalcBtn"), function () {
+        getEl("calcPanel").className = "calc-box hidden";
+      });
+
+      var calcButtons = document.querySelectorAll(".calc-btn, .calc-const-btn");
+      for (var b = 0; b < calcButtons.length; b++) {
+        onTap(calcButtons[b], function () {
+          var ins = this.getAttribute("data-insert");
+          var fn = this.getAttribute("data-fn");
+          var act = this.getAttribute("data-act");
+          if (ins !== null) appendToCalc(ins);
+          else if (fn !== null) appendToCalc(fn);
+          else if (act !== null) runCalcAction(act);
+        });
+      }
+
+      // Initialize portal state
+      ensureQuestionsHaveSubjects();
+      writeFourSubjectInputs(EXAM_SUBJECTS);
+    })();
+  </script>
+
 </body></html></template>
 
   <script>
     (function () {
-      var FILE_NAME = "pce_cbt_first_term_examination_gsm_repair.html";
+      var CBT_FILES = {
+        gsm: {
+          fileName: "pce_cbt_first_term_examination_gsm_repair.html",
+          templateId: "embeddedGsmCbtSource"
+        },
+        jamb: {
+          fileName: "athen_star_blessed_academy_computer_based_examination_offline_for_jamb.html",
+          templateId: "embeddedJambCbtSource"
+        }
+      };
 
-      function getExactCbtHtml() {
-        var tpl = document.getElementById("embeddedCbtSource");
+      function getExactCbtHtml(templateId) {
+        var tpl = document.getElementById(templateId);
         if (!tpl) return "";
         return tpl.innerHTML;
       }
 
-      function triggerCbtDownload() {
-        var htmlContent = getExactCbtHtml();
+      function triggerCbtDownload(targetKey) {
+        var config = CBT_FILES[targetKey] || CBT_FILES.gsm;
+        var htmlContent = getExactCbtHtml(config.templateId);
         var toast = document.getElementById("downloadToast");
+        var fileNameLabel = document.getElementById("downloadedFileNameLabel");
+
+        if (fileNameLabel) {
+          fileNameLabel.textContent = config.fileName;
+        }
 
         try {
           var blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
@@ -2700,7 +7135,7 @@
 
           var link = document.createElement("a");
           link.href = blobUrl;
-          link.download = FILE_NAME;
+          link.download = config.fileName;
           link.style.display = "none";
           document.body.appendChild(link);
           link.click();
@@ -2716,11 +7151,10 @@
             toast.classList.remove("hidden");
           }
         } catch (e) {
-          // Fallback to Data URL if Blob URL is restricted
           var dataUrl = "data:text/html;charset=utf-8," + encodeURIComponent(htmlContent);
           var fallbackLink = document.createElement("a");
           fallbackLink.href = dataUrl;
-          fallbackLink.download = FILE_NAME;
+          fallbackLink.download = config.fileName;
           document.body.appendChild(fallbackLink);
           fallbackLink.click();
           document.body.removeChild(fallbackLink);
@@ -2731,9 +7165,12 @@
         }
       }
 
-      var downloadButtons = document.querySelectorAll('[data-download-trigger="true"]');
+      var downloadButtons = document.querySelectorAll("[data-download-target]");
       for (var i = 0; i < downloadButtons.length; i++) {
-        downloadButtons[i].addEventListener("click", triggerCbtDownload);
+        downloadButtons[i].addEventListener("click", function () {
+          var targetKey = this.getAttribute("data-download-target");
+          triggerCbtDownload(targetKey);
+        });
       }
     })();
   </script>
